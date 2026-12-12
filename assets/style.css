@@ -231,3 +231,30 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
 .vision-close{margin-top:2.2rem;font-size:clamp(1.25rem,2.8vw,1.9rem);font-weight:800}
 .method .qcard p strong{color:var(--ink)}
 @media(max-height:760px){.vision{gap:.6rem;margin-top:1.3rem}.vision-close{margin-top:1.3rem}}
+
+/* limpeza 12/12: hierarquia, respiro, um sistema só */
+.slide{padding:2.6rem clamp(1.4rem,7vw,7rem)}
+.slide>*{width:min(1120px,100%);margin-inline:auto}
+.cover .cover-inner,.divider>*{margin-inline:0}
+h2.mid{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:2.1rem;letter-spacing:-.025em}
+.rows{gap:0;max-width:1020px}
+.row{grid-template-columns:minmax(190px,280px) 1fr;gap:2rem;padding:1.15rem 0;align-items:baseline}
+.row strong{font-size:1.18rem}
+.row p{font-size:1.08rem;color:#3d3d3d}
+.row.explainable{padding-bottom:2.5rem}
+.card{padding:1.5rem;background:#fff}
+.grid3{gap:1.2rem}
+.checks li{padding:.7rem 0 .7rem 2.1rem}
+.note{margin-top:2rem;font-size:1.02rem}
+.chips{gap:.7rem}
+.chips span{padding:.62rem 1.15rem}
+.tbl th,.tbl td{padding:.95rem 1.1rem}
+.transition{border-left:12px solid var(--red)}
+.transition h2{margin-top:.6rem}
+.explain-hint{text-transform:none;letter-spacing:.02em;font-size:.78rem;font-weight:700;padding:.3rem .75rem}
+.vision{gap:1.15rem}
+.qcard{padding:1.6rem}
+.front{padding:2rem}
+.fstep{padding:1.5rem 1rem}
+#chapters button{font-size:.76rem;padding:.3rem .7rem}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:.3rem}.slide>*{width:100%}}

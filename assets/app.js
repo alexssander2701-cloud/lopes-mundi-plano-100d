@@ -18,7 +18,7 @@ function buildMenu(){
     const h=document.createElement('h4');h.textContent=c;menuList.appendChild(h);
     slides.forEach((s,idx)=>{
       if(s.dataset.chapter!==c)return;
-      const t=(s.querySelector('h1,h2,.kicker')?.textContent||'Slide '+(idx+1)).trim();
+      const t=(s.querySelector('h1,h2')?.textContent||'Slide '+(idx+1)).trim();
       const b=document.createElement('button');
       b.textContent=(idx+1)+'. '+t.slice(0,72);
       if(idx===i)b.classList.add('on');
@@ -95,7 +95,7 @@ document.addEventListener('touchend',e=>{
 // Linha do tempo interativa
 const TL=[
  {t:'D1 · 15/12/2026 — o plano começa',p:'Apresentação do plano, levantamento do ponto de partida e primeiras decisões na fila. Frente A e Frente B andando juntas desde o primeiro dia.'},
- {t:'D30 · 15/01/2027 — setor estruturado',p:'Comercial estruturado, 2 consultores integrados, SDR operando com a IA. PCCS, comissão e reserva definidos. A partir daqui, cobrança por vendas. Venda antes disso é bônus.'},
+ {t:'D30 · 15/01/2027 — setor estruturado',p:'Comercial estruturado, 2 consultores integrados, SDR operando com a IA. PCCS, comissão e reserva definidos.'},
  {t:'D60 · fevereiro/2027 — vendendo com processo',p:'Reativação em ritmo, playbook próprio v1, site/redes corrigidos, indicadores medidos e metas revisadas com dado real.'},
  {t:'D100 · 24/03/2027 — escala e autonomia',p:'Equipe no tamanho dos gatilhos, IA ampliada, PCCS revisado com conversão real e plano do próximo ciclo apresentado.'}
 ];
@@ -120,7 +120,7 @@ let exReturnFocus=null;
 function openExplain(key,el){
   const src=document.getElementById('ex-'+key);
   if(!src)return;
-  exKicker.textContent=src.dataset.kicker||'Explicação';
+  exKicker.textContent=src.dataset.kicker||'';exKicker.style.display=exKicker.textContent?'':'none';
   exTitle.textContent=src.dataset.title||'';
   exBody.innerHTML=src.innerHTML;
   exReturnFocus=el||document.activeElement;
@@ -139,7 +139,7 @@ document.querySelectorAll('[data-explain]').forEach(el=>{
   el.setAttribute('aria-haspopup','dialog');
   const hint=document.createElement('span');
   hint.className='explain-hint';
-  hint.textContent='clique para entender';
+  hint.textContent='Clique aqui';
   if(el.tagName==='TABLE'){hint.classList.add('after');el.after(hint);}
   else el.appendChild(hint);
   el.addEventListener('click',e=>{e.stopPropagation();openExplain(el.dataset.explain,el);});

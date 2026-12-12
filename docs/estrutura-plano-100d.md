@@ -11,7 +11,7 @@ O plano apresentado em 15/12/2026 responde a quatro perguntas. Abaixo, o que já
 **Falta levantar:** preços aprovados dos "Consulte-nos"; parceiros por país; acessos de site, redes e Meta (HubSpot já confirmado); quem são os consultores e a SDR; arquivos oficiais de marca.
 
 ## 3. Pra onde vamos?
-**Já temos:** destino em três marcos — 15/01/2027 setor comercial estruturado, 2 consultores integrados, SDR operando, cobrança por vendas a partir daí; meados de fevereiro operação vendendo com processo medido; 24/03/2027 (D100) escala por gatilhos e autonomia. Modelo-alvo: IA no volume, SDR humana supervisionando, consultor só fechando. Trilha de carreira e metas do plano do coordenador como régua.
+**Já temos:** destino em três marcos — 15/01/2027 setor comercial estruturado, 2 consultores integrados, SDR operando; meados de fevereiro operação vendendo com processo medido; 24/03/2027 (D100) escala por gatilhos e autonomia. Modelo-alvo: IA no volume, SDR humana supervisionando, consultor só fechando. Trilha de carreira e metas do plano do coordenador como régua.
 **Falta levantar:** o que é sucesso no D100 na visão do Oscar; envelope de custo aprovado; leitura correta das metas do plano de carreiras; países no escopo definitivo.
 
 ## 4. O que faremos pra chegar lá?

@@ -64,7 +64,6 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 - Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti (cliente de cidadania, intenção migratória alta, cuidado redobrado para não colar imóvel a visto).
 - Tamanho da base: desconhecido `[Passo 0]`. Consentimento: existe — leads vieram de impulsionamento nas redes sociais. Mesmo assim, reativação exige identificação, contexto e opt-out claro (LGPD e proteção do número).
 - Quem recebe reunião até janeiro/2027: **Alex sozinho** (os 2 consultores chegam em janeiro). A capacidade dele dimensiona o ritmo de reativação (seção 6).
-- Venda antes de 15/01/2027 é bônus. A cobrança por vendas começa no marco de 15/01.
 
 **Frente B — Estruturar tudo do zero (organizar, estruturar e criar)**
 - Mapear o que já existe antes de propor mudança (Passo 0 — princípio do Alex: não chegar oferecendo mudança sem saber o que já está pronto).
@@ -77,7 +76,6 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 |---|---|---|
 | **D1** | 15/12/2026 (terça) | Início oficial do plano. Decisões de desenho tomadas (modelo comercial, cadência) e Frente A em preparação |
 | **Primeiro grande entregável** | 15/01/2027 (sexta) | Setor comercial totalmente estruturado: processo, funil, playbook v1, atendimento rodando, **2 consultores integrados e SDR operando**. É 31 dias após o D1 (o "D31" do Alex; na contagem inclusiva é o D32 — usar a data, não o número, para não confundir) |
-| **Cobrança por vendas** | a partir de 15/01/2027 | Antes é bônus; daqui em diante, meta e indicador cobram |
 | **D60** | 12/02/2027 | Fim da fase de operação com cobrança e ajuste fino |
 | **D100** | 24/03/2027 | Fim do plano: operação em escala, decisão do próximo closer por gatilho |
 
@@ -642,7 +640,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 - [ ] 2. **Catálogo real de hoje** — Portugal 22 / Itália 8 / EUA 0 visível, preços públicos × "Consulte-nos" e a leitura comercial dos dois produtos.
 - [ ] 3. **O desafio** — estruturar todo o comercial em todos os campos, vendendo ao mesmo tempo.
 - [ ] 4. **As duas frentes** — Frente A vendas na base parada; Frente B estruturação do zero; como uma alimenta a outra.
-- [ ] 5. **Plano de 100 dias** — D1 15/12/2026, entregável 15/01/2027, cobrança por vendas a partir daí, D100 24/03/2027, com as três fases.
+- [ ] 5. **Plano de 100 dias** — D1 15/12/2026, entregável 15/01/2027, D100 24/03/2027, com as três fases.
 
 ### Modelo e scripts
 

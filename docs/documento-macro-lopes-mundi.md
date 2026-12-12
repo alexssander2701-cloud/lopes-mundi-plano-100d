@@ -1,6 +1,6 @@
 # Lopes Mundi — Documento Macro do Comercial
 
-**Versão:** 1.0 · 11/12/2026 · **Dono:** Alex Thomé, coordenador comercial
+**Versão:** 1.1 · 11/12/2026 (fatos de ponto de partida confirmados por Alex às 22:17 -03: operação do zero, sem vendas; WhatsApp só número comercial, sem API; acesso ao HubSpot confirmado) · **Dono:** Alex Thomé, coordenador comercial
 **Natureza:** documento vivo de estudo, entendimento e apropriação. É a base para construir a apresentação do plano de 100 dias — **não é a apresentação**. Novas informações das imersões com o Oscar entram aqui primeiro, marcadas com `[IMERSÃO OSCAR — acrescentar aqui]`, e só depois viram slide.
 **Como ler:** cada seção abre com **"Em uma frase"** (a ideia central) e uma explicação breve em linguagem simples. Depois vem o conteúdo completo, com números, tabelas e decisões. Quem tem 10 minutos lê só os "Em uma frase". Quem vai apresentar lê tudo.
 **Regras que valem para o documento inteiro:**
@@ -8,7 +8,7 @@
 - Número sem fonte não entra. Premissa aparece rotulada como premissa; incógnita aparece como incógnita.
 - Nunca prometer rentabilidade, valorização, visto/residência ou financiamento garantido. Imóvel em Portugal **não dá visto** (Golden Visa imobiliário acabou em outubro/2023).
 - Não transferir números da matriz LPS Brasil (90 anos, B3, VGV do grupo) como se fossem da Lopes Mundi. A rede é respaldo; a prova da franquia ainda está em construção.
-- Ticket de referência de € 175 mil ≈ R$ 1,09 milhão (câmbio ~R$ 6,20/€ em 09/12/2026) é **referência não confirmada** — o ticket médio real é incógnita do Passo 0.
+- Ticket de referência de € 175 mil ≈ R$ 1,09 milhão (câmbio ~R$ 6,20/€ em 09/12/2026) é **premissa declarada** — confirmado por Alex em 11/12/2026 que não houve vendas: a operação é do zero, sem histórico nem ticket médio real. Metas e breakeven partem dessa premissa; a primeira venda é marco da operação e primeira calibragem real.
 - Preço em reais sempre com o câmbio do dia. Nunca usar câmbio fixo antigo (R$ 6,44/€) em material para cliente.
 
 **Fontes deste documento** (todas de dezembro/2026, na pasta do plano): manual de identidade da marca (usado só como especificação visual do anexo — não é conteúdo deste documento); anotações da reunião com Oscar Conti (11/12); análise crítica dos playbooks/roteiros/institucional; plano de cargos, carreira e salários; playbook de objeções (45 objeções); esteira completa de compra por país; desenho do atendimento no WhatsApp (ICP, fluxo, score); desenho do funil com IA; checklist do dia 1 e ficha de apropriação do Passo 0; estudo comercial de 09/12. Documentos originais da empresa: playbook de treinamento SDR (37 pp.), playbook de treinamento consultores (22 pp., set/2026), institucional (12 pp.), roteiro SDR e roteiro closer (HTML interativos).
@@ -246,9 +246,9 @@ Números de gatilho são sugestão inicial, a calibrar com os números reais do 
 
 ### 4.5 HubSpot × CRM próprio
 
-Recomendação registrada: **usar o HubSpot na primeira fase**. O que faz a roda girar não é a ferramenta, é o dicionário do funil e a disciplina de uso. CRM próprio agora consumiria exatamente o tempo e a energia da estruturação. Se na fase de escala a operação pedir o que o HubSpot não entrega, desenha-se o próprio com a operação rodando e sabendo o que precisa. Do HubSpot, o necessário é: acesso de leitura (estágios, campos, tamanho/origem da base, automações, usuários) e, depois, permissão para configurar o dicionário acima. Exportação ou print resolve a leitura se acesso não for possível.
+Recomendação registrada: **usar o HubSpot na primeira fase**. O que faz a roda girar não é a ferramenta, é o dicionário do funil e a disciplina de uso. CRM próprio agora consumiria exatamente o tempo e a energia da estruturação. Se na fase de escala a operação pedir o que o HubSpot não entrega, desenha-se o próprio com a operação rodando e sabendo o que precisa. Acesso ao HubSpot confirmado por Alex em 11/12/2026; análise do estado (estágios, campos, tamanho/origem da base, automações, usuários) em andamento via conector, pendente de conexão — resultado ainda não registrado. Depois da análise, permissão para configurar o dicionário acima.
 
-`[IMERSÃO OSCAR — acrescentar aqui: decisão HubSpot, acessos, quem alimenta o CRM hoje, automações existentes]`
+`[IMERSÃO OSCAR — acrescentar aqui: decisão HubSpot, resultado da análise do estado via conector, quem alimenta o CRM hoje, automações existentes]`
 
 ---
 ## 6. Atendimento no WhatsApp e base represada
@@ -296,7 +296,7 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 
 ### 5.4 Especificação técnica
 
-- **Canal:** API oficial do WhatsApp Business (Meta Cloud API) no número da empresa, perfil comercial verificado (nome, site, endereço, CRECI). Número divulgado hoje: (11) 95057-1534 `[confirmar se é o oficial e se já está em API; migrar número de app comum exige planejamento]`. Fora da janela de 24h, só template aprovado; dentro dela, conversa livre do agente.
+- **Canal:** API oficial do WhatsApp Business (Meta Cloud API) no número da empresa, perfil comercial verificado (nome, site, endereço, CRECI). Fato confirmado por Alex em 11/12/2026: **não há API** — hoje só existe o número de WhatsApp do comercial, em aplicativo comum (número divulgado: (11) 95057-1534). Contratar/migrar para a API oficial é **entregável explícito da Fase 1, com dono e prazo**; o piloto do agente depende disso, e migrar número de app comum exige planejamento (janela, histórico e perfil). Fora da janela de 24h, só template aprovado; dentro dela, conversa livre do agente.
 - **Templates para aprovação na Meta (7):** reativação base, reativação Gioppo, confirmação de reunião, lembrete com link, follow-up com informação nova, material curado, encerramento/opt-out. Todos sem promessa de rentabilidade/visto/financiamento.
 - **HubSpot:** agente lê o card antes de falar e escreve de volta estágio, campos, score, resumo, próxima ação + data, motivo de perda. Supressão central valendo para IA, SDR e consultores. Agendas integradas para oferta de horário real `[confirmar onde vivem as agendas]`.
 - **Base de treinamento versionada:** playbook de objeções, esteira de compra, catálogo aprovado com dono e validade, roteiros corrigidos, este desenho. Número novo só entra com dono + validade; conversa real revisada semanalmente vira ajuste (QA).
@@ -304,7 +304,7 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 - **Métricas:** tempo de 1ª resposta ≤5 min; taxa de resposta e de qualificação por lote (medir no piloto); agendamento ≥70% dos qualificados; show-up ≥70% (≥75% dispara acelerador da SDR); reuniões realizadas/mês 16/24/32 ligadas às faixas da SDR; qualidade aceita pelo consultor ≥75–85%; opt-out com alerta >2–3%; custo por reunião realizada desde o piloto. Revisão semanal Alex + SDR: funil por lote, conversas amostradas, objeções novas, ajuste de score e template.
 - **Roteiros prontos:** 13 mensagens-modelo no documento de desenho (abertura de reativação, lead novo, orçamento completo, intenção migratória, roteamento Itália/Portugal, oferta de reunião, fila sem vaga, confirmação, follow-up, desqualificação elegante, opt-out, handoff).
 
-`[IMERSÃO OSCAR — acrescentar aqui: número oficial e conta Meta Business, acesso HubSpot, capacidade semanal real do Alex até janeiro, catálogo aprovado com preços, quem é a SDR supervisora, base legal para usar a base Gioppo & Conti]`
+`[IMERSÃO OSCAR — acrescentar aqui: dono e prazo da contratação/migração da API oficial do WhatsApp e conta Meta Business, resultado da análise do HubSpot, capacidade semanal real do Alex até janeiro, catálogo aprovado com preços, quem é a SDR supervisora, base legal para usar a base Gioppo & Conti]`
 
 ---
 
@@ -447,13 +447,13 @@ Regras: override sempre da parte da casa, nunca do split do consultor; máximo d
 ### 9.5 Custo da estrutura e breakeven
 
 - Estrutura inicial (1 SDR + 2 consultores, todos assumidos no nível Pleno, com os fixos oficiais de Alex): **custo fixo de R$ 13.900/mês sem o coordenador; R$ 21.400/mês com o fixo L0 do Alex**. Premissas: SDR Pleno R$ 3.000, 2 consultores Pleno R$ 4.000, ajudas de custo R$ 900, ferramentas/IA estimadas R$ 2.000. Supervisor/gerente/diretor custam zero agora — só nascem nos gatilhos.
-- (Cenário de estudo entre parênteses, porque depende de comissão e bônus ainda não definidos: com bônus do SDR de estudo de 3% e 2 vendas na meta, comissão da casa de 4% no ticket de referência, o custo na meta seria ~R$ 16.516/mês sem o coordenador e ~R$ 24.016/mês com ele; a casa ficaria com 67% da comissão bruta — 100% menos split de estudo de 30% do Pleno e bônus de estudo de 3% do SDR — e o breakeven, a 4–5% de comissão da casa e ticket de referência, seria de ~1 venda a cada 1,2–1,5 mês para a estrutura completa, contra meta desenhada de 2 vendas/mês, ou seja, 2,4–3,0x o breakeven. Em mês sem venda, o custo cai pelo bônus que some.) Com mix pesado de Itália (ticket baixo), o breakeven exige mais vendas: ticket médio real e comissão por país são incógnitas críticas.
+- (Cenário de estudo entre parênteses, porque depende de comissão e bônus ainda não definidos: com bônus do SDR de estudo de 3% e 2 vendas na meta, comissão da casa de 4% no ticket de referência, o custo na meta seria ~R$ 16.516/mês sem o coordenador e ~R$ 24.016/mês com ele; a casa ficaria com 67% da comissão bruta — 100% menos split de estudo de 30% do Pleno e bônus de estudo de 3% do SDR — e o breakeven, a 4–5% de comissão da casa e ticket de referência, seria de ~1 venda a cada 1,2–1,5 mês para a estrutura completa, contra meta desenhada de 2 vendas/mês, ou seja, 2,4–3,0x o breakeven. Em mês sem venda, o custo cai pelo bônus que some.) Com mix pesado de Itália (ticket baixo), o breakeven exige mais vendas: não há ticket médio real (operação do zero, sem vendas — confirmado 11/12/2026) e a comissão por país segue incógnita crítica: o breakeven é cenário sobre premissa declarada até a primeira venda.
 
 ### 9.6 ⚠️ Alerta: as metas do plano do coordenador não fecham com o ticket
 
-O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por consultor de R$ 80 mil → R$ 500 mil, meta de equipe 10x (implica 10 consultores), fixo PJ de R$ 7.500 → R$ 13.000, variável de 0,20% → 0,35% sobre o faturamento efetivado da equipe, ciclo de 4 meses com meta batida em 3 de 4. O problema: **em nenhuma leitura essas metas reconciliam com o ticket de referência de R$ 1,09 mi**. Se a meta é VGV mensal, uma única venda paga ~13 meses da meta L0 por consultor (meta trivial). Se é comissão da casa, (cenário de estudo: a 4–5% de comissão) o L4 exigiria ~9–11 vendas/mês por consultor (meta impossível). É provável que o plano tenha sido desenhado para outro ticket — cidadania, por exemplo. Antes de apresentar qualquer número de meta, esclarecer com o Oscar: a meta é mensal? "Faturamento efetivado" é VGV assinado, comissão recebida ou escritura? Qual é o ticket médio real?
+O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por consultor de R$ 80 mil → R$ 500 mil, meta de equipe 10x (implica 10 consultores), fixo PJ de R$ 7.500 → R$ 13.000, variável de 0,20% → 0,35% sobre o faturamento efetivado da equipe, ciclo de 4 meses com meta batida em 3 de 4. O problema: **em nenhuma leitura essas metas reconciliam com o ticket de referência de R$ 1,09 mi**. Se a meta é VGV mensal, uma única venda paga ~13 meses da meta L0 por consultor (meta trivial). Se é comissão da casa, (cenário de estudo: a 4–5% de comissão) o L4 exigiria ~9–11 vendas/mês por consultor (meta impossível). É provável que o plano tenha sido desenhado para outro ticket — cidadania, por exemplo. Antes de apresentar qualquer número de meta, esclarecer com o Oscar: a meta é mensal? "Faturamento efetivado" é VGV assinado, comissão recebida ou escritura? E o alerta ganha força: confirmado em 11/12/2026 que não houve vendas — operação do zero, sem histórico para calibrar meta nenhuma; a primeira venda vira o marco e a primeira régua real.
 
-`[IMERSÃO OSCAR — acrescentar aqui: comissão real por país, ticket médio real, definição em reunião dos percentuais de split/bônus/override (hoje entre parênteses), esclarecimento das metas do coordenador, capital de giro para o custo fixo]`
+`[IMERSÃO OSCAR — acrescentar aqui: comissão real por país, definição em reunião dos percentuais de split/bônus/override (hoje entre parênteses), esclarecimento das metas do coordenador sem histórico de vendas para calibrar, capital de giro para o custo fixo]`
 
 ## 10. Playbook próprio — o que transfere, o que adapta, o que criar
 
@@ -534,10 +534,10 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 1. **Regra de remuneração/comissão** por país e tipo: quem paga, percentual, base, o que já está no preço, quando a casa recebe. Trava: conta aberta, split do consultor, breakeven.
 2. **Ficha de reserva:** valor, prazo, conta destino, regra de devolução, o que garante. Trava: fechamento.
 3. **Países efetivamente à venda** hoje (EUA/Espanha entram ou saem da comunicação) e catálogo aprovado com preços/faixas e validade. Trava: roteamento, anúncio, script.
-4. **Número oficial e API do WhatsApp:** confirmar (11) 95057-1534, conta Meta Business, migração se necessário. Trava: atendimento.
-5. **HubSpot:** acesso, configuração do dicionário do funil, aposentadoria da planilha paralela. Trava: medição.
+4. **API oficial do WhatsApp:** fato confirmado em 11/12/2026 — não há API, só o número comercial em aplicativo comum. Decisão: dono, prazo e caminho de contratação/migração (conta Meta Business incluída), como entregável da Fase 1. Trava: piloto do agente e atendimento em escala.
+5. **HubSpot:** acesso confirmado por Alex em 11/12/2026; análise do estado em andamento via conector. Decisão seguinte: configuração do dicionário do funil e aposentadoria da planilha paralela. Trava: medição.
 6. **SDR supervisora:** quem é, desde quando opera, escopo. Trava: supervisão da IA.
-7. **Metas do coordenador:** esclarecer a leitura das metas (seção 9.5) e o ticket médio real.
+7. **Metas do coordenador:** esclarecer a leitura das metas (seção 9.6) sabendo que não há histórico de vendas para calibrar — operação do zero.
 8. **Parceiros oficiais por país:** financiamento, jurídico, gestão, câmbio — e critérios de curadoria de incorporadoras.
 9. **Alçada de desconto/condição** do consultor e do coordenador.
 10. **Base Gioppo & Conti:** base legal e momento de usar para oferta de imóvel.
@@ -556,7 +556,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 - Comissão real por país/tipo, quem paga, base, quando a casa recebe → trava conta aberta, split, breakeven.
 - Ficha de reserva completa → trava fechamento.
-- Ticket médio real e VGV de 2026; ciclo médio até escritura e até recebimento → trava meta e breakeven.
+- ~~Ticket médio real e VGV de 2026~~ **Respondido em 11/12/2026: não houve vendas — operação do zero.** Sem histórico, meta e breakeven partem de premissa declarada (ticket de referência), o alerta das metas do coordenador ganha força e a primeira venda é o marco de calibragem. Ciclo médio até escritura e até recebimento segue desconhecido até a primeira operação.
 - Capital de giro para o custo fixo da estrutura (~R$ 26,1 mil/mês estimado) → trava ritmo de contratação.
 - Fluxo oficial de pagamentos por etapa; visita acompanhada existe? Condições? → trava script do closer.
 - Alçada de desconto/condição → trava negociação.
@@ -572,8 +572,8 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 ### 13.3 Base, CRM e atendimento
 
 - Tamanho, idade e origem da base Lopes e da base Gioppo; registro de consentimento por lead; lista de supressão.
-- HubSpot: estágios e campos atuais, automações, usuários, acesso de leitura/configuração.
-- Número oficial do WhatsApp e status de API; dono da conta Meta Business.
+- HubSpot: acesso confirmado por Alex em 11/12/2026; análise do estado (estágios e campos atuais, automações, usuários) em andamento via conector, pendente de conexão. Permissão de configuração do dicionário a confirmar após a análise.
+- ~~Status de API do WhatsApp~~ **Respondido em 11/12/2026: não há API — só o número comercial em aplicativo comum.** Contratação/migração para a API oficial vira entregável explícito da Fase 1, com dono e prazo; o piloto do agente depende disso. Dono da conta Meta Business segue a definir.
 - Onde vivem as agendas; capacidade semanal real de reuniões do Alex até janeiro; duração padrão da reunião.
 - Quem é a SDR supervisora e desde quando opera; os 2 consultores de janeiro: nomes, perfil, data de início.
 - Base legal para usar a base Gioppo & Conti em oferta de imóvel.
@@ -620,7 +620,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 - [ ] 15. **Fluxo de atendimento no WhatsApp** — reativação com LGPD, qualificação, score, oferta de reunião, handoff.
 - [ ] 16. **Score e cortes** — 0–100, ≥70 reunião / 45–69 nutrir / <45 desqualificar, cortes duros.
 - [ ] 17. **Ritmo pela capacidade** — fórmula do lote, piloto de 50–100 leads, fila saudável, proteção do número.
-- [ ] 18. **Especificação técnica** — API oficial, templates, HubSpot, guardrails, métricas e QA semanal.
+- [ ] 18. **Especificação técnica** — API oficial do WhatsApp como entregável da Fase 1 (hoje só número comercial, sem API), templates, HubSpot, guardrails, métricas e QA semanal.
 
 ### Produto e venda
 

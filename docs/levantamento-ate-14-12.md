@@ -6,10 +6,10 @@
 
 ### Ponto de partida (ordem de grandeza basta)
 - [ ] **Base de leads:** tamanho aproximado, origem e idade (Lopes Mundi; Gioppo & Conti se entrar). → Dimensiona a Frente A e o ritmo das fases.
-- [ ] **HubSpot:** existe e é usado? Quem tem acesso? Em que estado está (organizado ou abandonado)? → Define se a fase de funil é configurar ou reconstruir.
-- [ ] **WhatsApp:** número oficial existe? É aplicativo comum ou já tem API? → Define o prazo real da fase do agente de IA.
+- [x] **HubSpot:** acesso confirmado por Alex em 11/12/2026. Análise do estado em andamento via conector (pendente de conexão) → define se a fase de funil é configurar ou reconstruir.
+- [x] **WhatsApp:** respondido em 11/12/2026 — não há API, só o número comercial em aplicativo comum. → Contratação/migração para a API oficial entra como entregável da Fase 1, com dono e prazo; o piloto do agente depende disso.
 - [ ] **Catálogo à venda:** países no escopo do plano (Portugal/Itália; EUA/Espanha dentro ou fora) e se há preços utilizáveis. → Define o produto sobre o qual o plano opera.
-- [ ] **Histórico de vendas:** houve vendas em 2026? Quantas, ordem de grandeza do ticket? → Âncora mínima de meta; detalhe fino é entregável do plano.
+- [x] **Histórico de vendas:** respondido em 11/12/2026 — não houve vendas; a operação é do zero, sem ticket histórico. → Metas e breakeven partem de premissa declarada; a primeira venda é o marco e a primeira calibragem.
 
 ### Pessoas e governança
 - [ ] **Consultores de janeiro:** quantos, perfil aproximado, data de início. → O plano precisa de quem executa cada fase.
@@ -33,7 +33,7 @@
 - Ficha de reserva definida (valor, prazo, reembolso)
 - Scripts SDR/Closer implantados e equipe treinada
 - Dicionário do HubSpot aplicado (estágios, campos, SLAs) e base higienizada com consentimento
-- Agente de WhatsApp especificado, contratado/configurado e piloto rodando (50–100 leads)
+- API oficial do WhatsApp contratada/migrada (dono e prazo definidos; hoje só número comercial, sem API) e, na sequência, agente especificado/configurado com piloto rodando (50–100 leads) — o piloto depende da API
 - Preços "Consulte-nos" aprovados com dono e validade; catálogo limpo
 - Diagnóstico de site/redes concluído e correções priorizadas
 - 2 consultores integrados e SDR operando

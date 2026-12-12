@@ -497,3 +497,26 @@ h2.iros-title{margin-bottom:.9rem}
 .pccs-tbl th:nth-child(n+2),.pccs-tbl td:nth-child(n+2){text-align:center}
 .pccs-tbl td:nth-child(n+2){font-weight:600}
 .ind-tbl td:nth-child(n+2){font-variant-numeric:tabular-nums}
+
+/* Pirâmide da metodologia: base operacional larga, topo estratégico estreito.
+   Cor comunica a camada: base sálvia (ação), meio ardósia (medida),
+   topo rosé com fio vermelho (meta). Setas mostram o fluxo para cima. */
+.pyramid{display:flex;flex-direction:column;align-items:center;gap:.35rem;width:min(1020px,100%)}
+.pyr-layer{position:relative;text-align:center;border-radius:16px;
+  padding:1.15rem 2.6rem 1.15rem 1.6rem;border:1px solid var(--line)}
+.pyr-top{width:min(560px,100%);background:var(--tint-rose);border-top:5px solid var(--red)}
+.pyr-mid{width:min(780px,100%);background:var(--tint-slate);border-top:5px solid var(--acc-slate)}
+.pyr-base{width:100%;background:var(--tint-sage);border-top:5px solid var(--acc-sage)}
+.pyr-layer h3{font-size:clamp(1.15rem,2.4vw,1.5rem);letter-spacing:-.01em;margin-bottom:.35rem}
+.pyr-top h3{color:var(--acc-rose)}
+.pyr-mid h3{color:var(--acc-slate)}
+.pyr-base h3{color:var(--acc-sage)}
+.pyr-layer p{color:#3d3d3d;font-size:clamp(.98rem,1.8vw,1.08rem);line-height:1.5;max-width:62ch;margin-inline:auto}
+.pyr-tag{display:block;font-size:.72rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;opacity:.75;margin-bottom:.3rem}
+.pyr-top .pyr-tag{color:var(--acc-rose)}
+.pyr-mid .pyr-tag{color:var(--acc-slate)}
+.pyr-base .pyr-tag{color:var(--acc-sage)}
+.pyr-arrow{color:var(--red);font-size:1.05rem;line-height:1;opacity:.8}
+@media(max-width:760px){.pyr-layer{padding:1rem 2.2rem 1rem 1rem}}
+@media print{.pyr-layer{box-shadow:none!important}}

@@ -54,6 +54,11 @@ docs/               todos os documentos de trabalho (.md)
   com `data-chapter`. Para adicionar slide, copie um bloco e ajuste o capítulo.
 - **Cores/fontes:** variáveis no topo de `assets/style.css`.
 - **Linha do tempo:** textos no array `TL` em `assets/app.js`.
+- **Cache-busting (obrigatório a cada publicação):** o GitHub Pages e o navegador
+  guardam `assets/app.js` e `assets/style.css` em cache; sem trocar a versão, o
+  visitante recebe HTML novo com JS/CSS antigos e os cliques param de funcionar
+  (aconteceu em 11/12/2026). A cada publicação, atualize o `?v=AAAAMMDD-HHMM`
+  nas duas referências em `index.html` (`style.css?v=...` e `app.js?v=...`).
 
 ## Identidade visual — pendências de marca
 

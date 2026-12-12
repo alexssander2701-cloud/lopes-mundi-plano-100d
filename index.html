@@ -63,9 +63,9 @@
 <section class="slide" data-chapter="1 · Onde estamos?">
   <p class="kicker red">O diagnóstico em três frases</p>
   <div class="rows">
-    <div class="row"><strong>Base parada</strong><p>Leads de impulsionamentos represados, sem reativação nem cadência.</p></div>
-    <div class="row"><strong>Dois modelos</strong><p>Os materiais atuais misturam “SDR qualifica” com “consultor faz o primeiro contato”. Os dois não coexistem.</p></div>
-    <div class="row"><strong>Sem medição</strong><p>HubSpot sem dicionário de funil, sem SLA, sem indicadores — acesso já confirmado, análise do estado em andamento. Não dá para gerir o que não se mede.</p></div>
+    <div class="row" data-explain="base-parada"><strong>Base parada</strong><p>Leads de impulsionamentos represados, sem reativação nem cadência.</p></div>
+    <div class="row" data-explain="dois-modelos"><strong>Dois modelos</strong><p>Os materiais atuais misturam “SDR qualifica” com “consultor faz o primeiro contato”. Os dois não coexistem.</p></div>
+    <div class="row" data-explain="sem-medicao"><strong>Sem medição</strong><p>HubSpot sem dicionário de funil, sem SLA, sem indicadores — acesso já confirmado, análise do estado em andamento. Não dá para gerir o que não se mede.</p></div>
   </div>
 </section>
 
@@ -141,9 +141,9 @@
 <section class="slide" data-chapter="3 · Pra onde vamos?">
   <p class="kicker red">Modelo-alvo</p>
   <div class="flow">
-    <div class="fstep"><strong>IA</strong><span>volume 24/7<br>primeiro toque em minutos</span></div><div class="farrow">→</div>
-    <div class="fstep"><strong>SDR</strong><span>qualifica e agenda<br>humana supervisionando</span></div><div class="farrow">→</div>
-    <div class="fstep hot"><strong>Consultor</strong><span>só na reunião<br>fecha</span></div>
+    <div class="fstep" data-explain="modelo-ia"><strong>IA</strong><span>volume 24/7<br>primeiro toque em minutos</span></div><div class="farrow">→</div>
+    <div class="fstep" data-explain="modelo-sdr"><strong>SDR</strong><span>qualifica e agenda<br>humana supervisionando</span></div><div class="farrow">→</div>
+    <div class="fstep hot" data-explain="modelo-consultor"><strong>Consultor</strong><span>só na reunião<br>fecha</span></div>
   </div>
   <p class="note">Cadência: <strong>ligar até o lead dizer “chega”</strong> — até 3 tentativas/dia em janelas diferentes (manhã, tarde, fim de tarde); não atender não é recusa. WhatsApp moderado (1–2/dia): o número é único e sem API, bloqueio mata a operação. Recusa explícita para na hora. Quem qualifica não fecha; quem fecha não caça lead.</p>
 </section>
@@ -165,8 +165,8 @@
 
 <section class="slide" data-chapter="4 · O que faremos?">
   <div class="two">
-    <div class="front a"><span>Frente A</span><h3>Vender</h3><p>Reativar a base parada com qualificação séria e reunião marcada. Venda antes de 15/01 é bônus — bem-vindo.</p></div>
-    <div class="front b"><span>Frente B</span><h3>Estruturar</h3><p>Processo, scripts, funil, PCCS, agente de IA, playbook. Tudo do zero onde não existe; apropriado onde já existe.</p></div>
+    <div class="front a" data-explain="frente-a"><span>Frente A</span><h3>Vender</h3><p>Reativar a base parada com qualificação séria e reunião marcada. Venda antes de 15/01 é bônus — bem-vindo.</p></div>
+    <div class="front b" data-explain="frente-b"><span>Frente B</span><h3>Estruturar</h3><p>Processo, scripts, funil, PCCS, agente de IA, playbook. Tudo do zero onde não existe; apropriado onde já existe.</p></div>
   </div>
   <p class="note">Uma frente alimenta a outra: a base gera reunião e aprendizado; a estrutura transforma aprendizado em processo.</p>
 </section>
@@ -215,8 +215,8 @@
   <p class="kicker red">Scripts reestruturados</p>
   <h2 class="mid">O SDR pergunta para identificar<br><span class="hl">o perfil</span> — e se é <span class="hl">perfil de compra</span>.</h2>
   <div class="two">
-    <div class="card"><h3>Perfil</h3><p>Objetivo · país · moradia × investimento · intenção migratória perguntada cedo</p></div>
-    <div class="card"><h3>Perfil de compra</h3><p>Orçamento completo · prazo e gatilho · quem decide · condição prévia · origem dos recursos</p></div>
+    <div class="card" data-explain="perfil"><h3>Perfil</h3><p>Objetivo · país · moradia × investimento · intenção migratória perguntada cedo</p></div>
+    <div class="card" data-explain="perfil-compra"><h3>Perfil de compra</h3><p>Orçamento completo · prazo e gatilho · quem decide · condição prévia · origem dos recursos</p></div>
   </div>
   <p class="bridge">E como decidimos quem avança para a reunião? <span class="arr">Score de qualificação →</span></p>
 </section>
@@ -233,13 +233,13 @@
       <tr><td>Decisores acessíveis</td><td>15</td></tr>
       <tr><td>Condição prévia resolvida</td><td>15</td></tr>
     </table>
-    <div class="cuts">
+    <div class="cuts" data-explain="score-cortes">
       <div class="cut go"><strong>≥70</strong><span><b>Reunião agora</b> — SDR agenda e faz o handoff</span></div>
       <div class="cut mid"><strong>45–69</strong><span><b>Nutrição</b> — próximo passo com data marcada</span></div>
       <div class="cut no"><strong>&lt;45</strong><span><b>Desqualificação elegante</b> — sem gastar agenda do consultor</span></div>
     </div>
   </div>
-  <p class="hardcuts"><strong>Cortes duros — fora independente do score:</strong> visto via imóvel como objetivo único · orçamento inviável contando os custos · opt-out.</p>
+  <p class="hardcuts" data-explain="cortes-duros"><strong>Cortes duros — fora independente do score:</strong> visto via imóvel como objetivo único · orçamento inviável contando os custos · opt-out.</p>
 </section>
 
 <section class="slide transition" data-chapter="4 · O que faremos?">
@@ -252,12 +252,12 @@
 <section class="slide" data-chapter="4 · O que faremos?">
   <p class="kicker red">Funil com IA</p>
   <div class="flow small">
-    <div class="fstep"><strong>Atração</strong></div><div class="farrow">→</div>
-    <div class="fstep"><strong>Atendimento 24/7</strong></div><div class="farrow">→</div>
-    <div class="fstep"><strong>Qualificação</strong></div><div class="farrow">→</div>
-    <div class="fstep"><strong>Agendamento</strong></div><div class="farrow">→</div>
-    <div class="fstep hot"><strong>Fechamento humano</strong></div><div class="farrow">→</div>
-    <div class="fstep"><strong>Pós-venda</strong></div>
+    <div class="fstep" data-explain="funil-atracao"><strong>Atração</strong></div><div class="farrow">→</div>
+    <div class="fstep" data-explain="funil-atendimento"><strong>Atendimento 24/7</strong></div><div class="farrow">→</div>
+    <div class="fstep" data-explain="funil-qualificacao"><strong>Qualificação</strong></div><div class="farrow">→</div>
+    <div class="fstep" data-explain="funil-agendamento"><strong>Agendamento</strong></div><div class="farrow">→</div>
+    <div class="fstep hot" data-explain="funil-fechamento"><strong>Fechamento humano</strong></div><div class="farrow">→</div>
+    <div class="fstep" data-explain="funil-posvenda"><strong>Pós-venda</strong></div>
   </div>
   <p class="note">Hoje só há o número comercial, sem API. Contratar/migrar para a API oficial do WhatsApp é entregável da Fase 1, com dono e prazo — o piloto depende disso. Templates aprovados, LGPD com opt-in e opt-out. Nada de automação não oficial — número banido não vende.</p>
 </section>
@@ -271,7 +271,7 @@
 
 <section class="slide" data-chapter="4 · O que faremos?">
   <p class="kicker red">PCCS — fixos definidos</p>
-  <table class="tbl">
+  <table class="tbl" data-explain="pccs">
     <tr><th>Cargo</th><th>Júnior</th><th>Pleno</th><th>Sênior</th></tr>
     <tr><td>SDR</td><td>R$ 2.500</td><td>R$ 3.000</td><td>R$ 3.500</td></tr>
     <tr><td>Consultor</td><td>R$ 3.500</td><td>R$ 4.000</td><td>R$ 5.000</td></tr>
@@ -291,9 +291,9 @@
 <section class="slide" data-chapter="4 · O que faremos?">
   <p class="kicker red">Esteira da compra — segurança para fechar</p>
   <div class="grid3">
-    <div class="card"><h3>Portugal</h3><p>NIF → CPCV (sinal 10–20%) → escritura em 4–12 semanas. Custo total ~8,5–9,5%. IMT de não residente: 7,5% fixo desde 2026.</p></div>
-    <div class="card"><h3>Itália</h3><p>Codice fiscale → caparra → rogito em 2–5 meses. Usado ~8–12%, novo ~14–17% de custos.</p></div>
-    <div class="card"><h3>EUA</h3><p>Earnest 1–3%, closing em 10–21 dias à vista. Alertas: FIRPTA 15% e estate tax.</p></div>
+    <div class="card" data-explain="portugal"><h3>Portugal</h3><p>NIF → CPCV (sinal 10–20%) → escritura em 4–12 semanas. Custo total ~8,5–9,5%. IMT de não residente: 7,5% fixo desde 2026.</p></div>
+    <div class="card" data-explain="italia"><h3>Itália</h3><p>Codice fiscale → caparra → rogito em 2–5 meses. Usado ~8–12%, novo ~14–17% de custos.</p></div>
+    <div class="card" data-explain="eua"><h3>EUA</h3><p>Earnest 1–3%, closing em 10–21 dias à vista. Alertas: FIRPTA 15% e estate tax.</p></div>
   </div>
   <p class="note warn">Imóvel em Portugal <strong>não dá visto</strong>. Nunca prometemos rentabilidade, valorização ou financiamento.</p>
 </section>
@@ -308,10 +308,10 @@
 <section class="slide" data-chapter="4 · O que faremos?">
   <p class="kicker red">Objeções decisivas — preparadas</p>
   <div class="rows">
-    <div class="row"><strong>“Quem paga a comissão?”</strong><p>Conta aberta, sem fugir. É a pergunta de confiança nº 1.</p></div>
-    <div class="row"><strong>“Compro direto lá fora”</strong><p>Curadoria, esteira acompanhada e custo total na mesa.</p></div>
-    <div class="row"><strong>“E o visto?”</strong><p>Resposta honesta no primeiro contato, não na escritura.</p></div>
-    <div class="row"><strong>“Vou pensar”</strong><p>Próximo passo com data marcada, em qualquer cenário.</p></div>
+    <div class="row" data-explain="obj-comissao"><strong>“Quem paga a comissão?”</strong><p>Conta aberta, sem fugir. É a pergunta de confiança nº 1.</p></div>
+    <div class="row" data-explain="obj-direto"><strong>“Compro direto lá fora”</strong><p>Curadoria, esteira acompanhada e custo total na mesa.</p></div>
+    <div class="row" data-explain="obj-visto"><strong>“E o visto?”</strong><p>Resposta honesta no primeiro contato, não na escritura.</p></div>
+    <div class="row" data-explain="obj-pensar"><strong>“Vou pensar”</strong><p>Próximo passo com data marcada, em qualquer cenário.</p></div>
   </div>
   <p class="note">Playbook completo: 45 objeções por momento da jornada, em <code>/docs</code>.</p>
 </section>
@@ -327,8 +327,8 @@
   <p class="kicker red">Governança</p>
   <h2 class="mid">Imersão semanal com o sócio.<br><span class="hl">Fila de decisões</span> com dono e data.</h2>
   <div class="chips">
-    <span>Comissão</span><span>Ficha de reserva</span><span>Países e preços</span>
-    <span>API oficial do WhatsApp (Fase 1)</span><span>Dicionário do HubSpot</span><span>SDR supervisora</span>
+    <span data-explain="gov-comissao">Comissão</span><span data-explain="gov-reserva">Ficha de reserva</span><span data-explain="gov-paises">Países e preços</span>
+    <span data-explain="gov-api">API oficial do WhatsApp (Fase 1)</span><span data-explain="gov-hubspot">Dicionário do HubSpot</span><span data-explain="gov-sdr">SDR supervisora</span>
   </div>
   <p class="note">Decisão pendente não trava o plano: vira item da fila, com data para sair dela.</p>
 </section>
@@ -344,9 +344,9 @@
   <p class="kicker red">Disciplina 1 · Foco na MCI — Meta Crucialmente Importante</p>
   <h2 class="mid">Uma meta por fase.<br>De X para Y, <span class="hl">até quando</span>.</h2>
   <div class="rows">
-    <div class="row"><strong>D30 · 15/01/2027</strong><p>De estrutura inexistente para <strong>setor comercial estruturado e SDR operando</strong> com a IA.</p></div>
-    <div class="row"><strong>D60 · fevereiro/2027</strong><p>De piloto para <strong>reuniões qualificadas toda semana</strong>, em ritmo estável <em>[meta/semana — definir em reunião]</em>.</p></div>
-    <div class="row"><strong>D100 · 24/03/2027</strong><p>De <strong>0 vendas</strong> para <strong>[definir em reunião] vendas fechadas</strong>, com operação medida.</p></div>
+    <div class="row" data-explain="mci-d30"><strong>D30 · 15/01/2027</strong><p>De estrutura inexistente para <strong>setor comercial estruturado e SDR operando</strong> com a IA.</p></div>
+    <div class="row" data-explain="mci-d60"><strong>D60 · fevereiro/2027</strong><p>De piloto para <strong>reuniões qualificadas toda semana</strong>, em ritmo estável <em>[meta/semana — definir em reunião]</em>.</p></div>
+    <div class="row" data-explain="mci-d100"><strong>D100 · 24/03/2027</strong><p>De <strong>0 vendas</strong> para <strong>[definir em reunião] vendas fechadas</strong>, com operação medida.</p></div>
   </div>
   <p class="note">Proposta para validação com o Oscar: operação parte do zero, sem histórico — o Y de vendas se define em reunião, não se inventa. MCI é uma só por fase; o resto é rotina.</p>
 </section>
@@ -355,9 +355,9 @@
   <p class="kicker red">Disciplina 2 · Agir sobre as MDs — Medidas de Direção</p>
   <h2 class="mid">Não cobramos só o resultado.<br>Cobramos o que <span class="hl">produz</span> o resultado.</h2>
   <div class="rows">
-    <div class="row"><strong>SDR</strong><p>Tentativas de ligação nas 3 janelas/dia · conversas de qualificação/semana · reuniões agendadas/semana. <em>Quem bate a porta todo dia gera conversa; conversa gera reunião.</em></p></div>
-    <div class="row"><strong>Consultor</strong><p>Reuniões realizadas/semana · propostas apresentadas/semana. <em>Proposta na mesa é o passo anterior à reserva.</em></p></div>
-    <div class="row"><strong>Coordenador</strong><p>Decisões destravadas/semana · entregáveis da fase no prazo. <em>Decisão represada trava script, atendimento e fechamento ao mesmo tempo.</em></p></div>
+    <div class="row" data-explain="md-sdr"><strong>SDR</strong><p>Tentativas de ligação nas 3 janelas/dia · conversas de qualificação/semana · reuniões agendadas/semana. <em>Quem bate a porta todo dia gera conversa; conversa gera reunião.</em></p></div>
+    <div class="row" data-explain="md-consultor"><strong>Consultor</strong><p>Reuniões realizadas/semana · propostas apresentadas/semana. <em>Proposta na mesa é o passo anterior à reserva.</em></p></div>
+    <div class="row" data-explain="md-coordenador"><strong>Coordenador</strong><p>Decisões destravadas/semana · entregáveis da fase no prazo. <em>Decisão represada trava script, atendimento e fechamento ao mesmo tempo.</em></p></div>
   </div>
   <p class="note">MD boa é <strong>preditiva</strong> (antecipa a MCI) e <strong>influenciável</strong> por quem executa — ninguém controla a venda de hoje, todo mundo controla a ligação de hoje.</p>
 </section>
@@ -365,8 +365,8 @@
 <section class="slide" data-chapter="4 · O que faremos?">
   <p class="kicker red">Disciplinas 3 e 4 · Placar envolvente + cadência de responsabilidade</p>
   <div class="two">
-    <div class="card"><h3>Placar da semana</h3><p>Uma página: MCI da fase no topo, MDs da semana por função, verde / amarelo / vermelho. Fonte: HubSpot. Atualizado pela própria equipe. Em <strong>5 segundos</strong> qualquer um sabe se estamos ganhando ou perdendo.</p></div>
-    <div class="card"><h3>Reunião semanal de 30 min</h3><p>Equipe presta contas: placar, compromissos da semana passada, compromissos da próxima. É a cadência de <strong>execução</strong> — separada da imersão com o Oscar, que é a cadência de <strong>decisão</strong>.</p></div>
+    <div class="card" data-explain="placar"><h3>Placar da semana</h3><p>Uma página: MCI da fase no topo, MDs da semana por função, verde / amarelo / vermelho. Fonte: HubSpot. Atualizado pela própria equipe. Em <strong>5 segundos</strong> qualquer um sabe se estamos ganhando ou perdendo.</p></div>
+    <div class="card" data-explain="cadencia"><h3>Reunião semanal de 30 min</h3><p>Equipe presta contas: placar, compromissos da semana passada, compromissos da próxima. É a cadência de <strong>execução</strong> — separada da imersão com o Oscar, que é a cadência de <strong>decisão</strong>.</p></div>
   </div>
   <p class="note">Sem placar e sem cadência, MCI vira desejo. Com os dois, vira jogo semanal que a equipe quer ganhar.</p>
 </section>
@@ -389,9 +389,9 @@
 <section class="slide" data-chapter="Apêndice">
   <p class="kicker red">Apêndice · Indicadores e subida de nível</p>
   <div class="rows">
-    <div class="row"><strong>Consultor</strong><p>Show-up 65/70/75% · reunião→proposta 35/40/45% · proposta→fechamento 25/30/35% · vendas/ciclo 2/4/8 · CRM ≥95%</p></div>
-    <div class="row"><strong>SDR</strong><p>Reuniões realizadas 16/24/32 por mês · show-up ≥65/70/75% · qualidade aceita ≥75/80/85%</p></div>
-    <div class="row"><strong>Regra</strong><p>Ciclo de 4 meses · sobe com meta + gates · rebaixa abaixo de 70% em 2 ciclos</p></div>
+    <div class="row" data-explain="ap-consultor"><strong>Consultor</strong><p>Show-up 65/70/75% · reunião→proposta 35/40/45% · proposta→fechamento 25/30/35% · vendas/ciclo 2/4/8 · CRM ≥95%</p></div>
+    <div class="row" data-explain="ap-sdr"><strong>SDR</strong><p>Reuniões realizadas 16/24/32 por mês · show-up ≥65/70/75% · qualidade aceita ≥75/80/85%</p></div>
+    <div class="row" data-explain="ap-regra"><strong>Regra</strong><p>Ciclo de 4 meses · sobe com meta + gates · rebaixa abaixo de 70% em 2 ciclos</p></div>
   </div>
 </section>
 
@@ -408,6 +408,393 @@
 </section>
 
 </main>
+
+<!-- EXPLICAÇÕES CLICÁVEIS: painel lateral, linguagem simples -->
+<div id="explain-overlay" hidden>
+  <div id="explain-panel" role="dialog" aria-modal="true" aria-labelledby="explain-title">
+    <button id="explain-close" aria-label="Fechar explicação">×</button>
+    <p class="kicker red" id="explain-kicker"></p>
+    <h3 id="explain-title"></h3>
+    <div id="explain-body"></div>
+    <p class="explain-foot">Esc ou clique fora para voltar ao slide</p>
+  </div>
+</div>
+<div id="explain-sources" hidden>
+
+<article class="explain-src" id="ex-portugal" data-kicker="Esteira da compra · Portugal" data-title="Portugal, termo a termo">
+<p class="ex-lead">O caminho é: tirar o documento fiscal, assinar o compromisso com sinal, pagar impostos e escriturar. Brasileiro compra sem visto e sem viajar — com procuração. O que não pode é prometer visto: comprar imóvel em Portugal <strong>não dá visto</strong> (o Golden Visa imobiliário acabou em outubro/2023).</p>
+<h4>Os termos, em português claro</h4>
+<dl>
+<dt>NIF</dt><dd>É o “CPF português” (Número de Identificação Fiscal). Sem ele não há conta bancária, contrato nem escritura. Tira-se à distância, por procurador, com passaporte e comprovante de endereço no Brasil.</dd>
+<dt>CPCV</dt><dd>Contrato-promessa de compra e venda: o compromisso assinado antes da escritura. Fixa preço, imóvel, sinal e prazo — mas ainda <strong>não transfere a propriedade</strong>. É aqui que se amarra tudo por escrito, inclusive cláusula de proteção se o financiamento for recusado.</dd>
+<dt>Sinal de 10–20%</dt><dd>Valor pago na assinatura do CPCV. Se o comprador desistir sem justa causa, <strong>perde o sinal</strong>; se o vendedor desistir, <strong>devolve em dobro</strong>. Por isso só se assina depois da verificação jurídica do imóvel.</dd>
+<dt>Escritura (4–12 semanas)</dt><dd>O ato que transfere a propriedade, feito em notário ou balcão Casa Pronta, com registro em nome do comprador. O prazo típico entre CPCV e escritura é de 4 a 12 semanas em imóvel pronto; com financiamento, a aprovação do banco pode levar 1 a 3 meses.</dd>
+<dt>Custo total ~8,5–9,5%</dt><dd>É o que se paga <strong>além do preço</strong>, à vista: impostos + escritura/registro + advogado. Exemplo: imóvel de € 300 mil gera cerca de € 25 mil só de impostos e escritura, antes do advogado. Quem olha só o preço, erra o orçamento.</dd>
+<dt>IMT de não residente: 7,5% fixo</dt><dd>IMT é o imposto de transmissão (parecido com o ITBI brasileiro). Desde 25/05/2026, quem <strong>não é residente fiscal</strong> em Portugal paga 7,5% sobre o valor todo, sem isenção nem tabela progressiva — mais 0,8% de Imposto do Selo. Tabelas menores que circulam na internet são para residentes. Há exceções (virar residente em 2 anos, aluguel a renda moderada), a confirmar caso a caso.</dd>
+</dl>
+<h4>O que o cliente precisa saber</h4>
+<ul>
+<li>Dá para comprar 100% à distância, com procuração apostilada no Brasil.</li>
+<li>Financiamento para não residente existe (tipicamente 60–70% do valor), mas é decisão do banco — <strong>nunca garantido</strong>.</li>
+<li>Todo ano há IMI (o “IPTU” português): 0,3–0,45% sobre o valor patrimonial, mais condomínio.</li>
+<li>Aluguel de temporada (Alojamento Local) depende de licença por endereço — Lisboa e Porto têm zonas sem novos registros. Nunca vender prometendo licença.</li>
+</ul>
+<p class="ex-alert">Nunca prometemos rentabilidade, valorização, visto ou financiamento. Mostramos custo total, imposto e regra — a decisão é do cliente, com número verificado.</p>
+</article>
+
+<article class="explain-src" id="ex-italia" data-kicker="Esteira da compra · Itália" data-title="Itália, termo a termo">
+<p class="ex-lead">O caminho é: tirar o documento fiscal, assinar o compromisso com sinal e escriturar no tabelião. Brasileiro pode comprar imóvel urbano sem morar lá e sem cidadania — mas comprar <strong>não dá visto nem residência</strong>.</p>
+<h4>Os termos, em português claro</h4>
+<dl>
+<dt>Codice fiscale</dt><dd>É o “CPF italiano”. Obrigatório para assinar, pagar e registrar. Gratuito, pede-se no consulado italiano no Brasil — e precisa estar em mãos <strong>antes</strong> do compromisso, por isso começamos 6 a 8 semanas antes.</dd>
+<dt>Compromesso e caparra</dt><dd>O <em>compromesso</em> é o contrato preliminar que obriga as partes a fechar a compra. A <em>caparra</em> é o sinal, tipicamente 10–20% do preço: comprador que desiste <strong>perde a caparra</strong>; vendedor que desiste <strong>devolve em dobro</strong>. O compromisso é registrado em até 30 dias.</dd>
+<dt>Rogito (2–5 meses)</dt><dd>É a escritura definitiva, lavrada pelo <em>notaio</em> — o tabelião italiano, oficial imparcial escolhido e pago pelo comprador. Ele verifica título, dívidas do imóvel e impostos, e registra a compra. Ponta a ponta: cerca de 2–4 meses à vista, 3–5 com financiamento.</dd>
+<dt>Usado ~8–12% de custos</dt><dd>Além do preço. O imposto principal é de 9% — mas calculado sobre o <em>valor catastale</em> (valor fiscal do imóvel, geralmente bem menor que o preço), não sobre o preço cheio. Somam-se agência imobiliária (2–4% + IVA, negociável) e tabelião.</dd>
+<dt>Novo ~14–17% de custos</dt><dd>Comprando de construtora, incide IVA de 10% sobre o <strong>preço cheio</strong> — por isso o custo total sobe. Imóvel de luxo paga IVA de 22%.</dd>
+<dt>“Prima casa” não vale aqui</dt><dd>O imposto reduzido de primeira casa exige transferir a residência para a cidade do imóvel em até 18 meses e morar lá. Quem não vai morar não pede o benefício — descumprir gera multa e cobrança da diferença.</dd>
+</dl>
+<h4>O que o cliente precisa saber</h4>
+<ul>
+<li>Dá para fechar sem viajar, com procuração especial feita no Brasil (apostila + tradução) ou no consulado.</li>
+<li>Financiamento para não residente existe, mas é seletivo: tipicamente 50–60% do valor, análise longa, <strong>nunca garantido</strong>.</li>
+<li>Todo ano há IMU (o “IPTU” italiano) de segunda casa, taxa de lixo e condomínio.</li>
+<li>Aluguel de temporada exige código nacional (CIN) e regras da cidade; a partir do 3º imóvel vira atividade empresarial.</li>
+</ul>
+<p class="ex-alert">Nunca prometemos rentabilidade, valorização, visto ou financiamento. A conta exata de custos se fecha com os dados do imóvel específico, antes da proposta.</p>
+</article>
+
+<article class="explain-src" id="ex-eua" data-kicker="Esteira da compra · EUA" data-title="EUA, termo a termo">
+<p class="ex-lead">Nos EUA não há “escritura em cartório” como no Brasil: o equivalente é o <em>closing</em> com registro do título no condado. Brasileiro compra só com passaporte — e comprar <strong>não dá visto nem green card</strong> (EB-5 é outro programa, de investimento em empresa).</p>
+<h4>Os termos, em português claro</h4>
+<dl>
+<dt>Earnest money (1–3%)</dt><dd>Sinal de boa-fé pago ao assinar o contrato. Fica guardado com um terceiro neutro (<em>escrow</em>), é abatido no fechamento e pode ser perdido se o comprador desistir fora das condições de saída previstas no contrato (inspeção, avaliação, financiamento).</dd>
+<dt>Closing (10–21 dias à vista)</dt><dd>É o fechamento: assinam-se os documentos, o dinheiro é liberado ao vendedor e o <em>deed</em> (documento de transferência) é registrado no condado — é esse registro que prova a propriedade. À vista leva tipicamente 10–21 dias; financiado, 30–45 dias. Custos de fechamento: planejar 2–5% do preço além da entrada.</dd>
+<dt>FIRPTA (15%)</dt><dd>Não é custo da compra — é da <strong>venda futura</strong>. Quando o estrangeiro vende, retêm-se 15% do <strong>preço bruto</strong> como antecipação de imposto. Não é o imposto final: apura-se depois na declaração americana e o excesso é reembolsado. O cliente precisa saber disso antes de comprar, não na hora de vender.</dd>
+<dt>Estate tax</dt><dd>Imposto americano sobre herança. Para não residente, a isenção é de apenas <strong>US$ 60 mil</strong> sobre bens nos EUA — acima disso, alíquota de até 40%. É o alerta mais importante da compra americana: estrutura e sucessão se decidem <strong>antes</strong> de assinar, com advogado especializado. LLC simples não resolve.</dd>
+</dl>
+<h4>O que o cliente precisa saber</h4>
+<ul>
+<li>Dá para assinar e fechar sem viajar, se o banco e a empresa de título aceitarem assinatura remota — confirma-se antes da oferta.</li>
+<li>Financiamento para não residente existe, com entrada típica de 25–40% e reservas; aprovação <strong>nunca garantida</strong>.</li>
+<li>Todo ano: imposto do condado, seguro (na Flórida, caro), condomínio/HOA. Aluguel de temporada só se condomínio, cidade e licença estadual permitirem naquele endereço.</li>
+<li>Aluguel tem imposto americano próprio (30% do bruto ou, com eleição e número fiscal, sobre o líquido).</li>
+</ul>
+<p class="ex-alert">Nunca prometemos rentabilidade, valorização, visto ou financiamento. E nunca vendemos imóvel como “pode Airbnb” sem checar endereço e condomínio por escrito.</p>
+</article>
+
+<article class="explain-src" id="ex-base-parada" data-kicker="Diagnóstico" data-title="Base parada">
+<p class="ex-lead">Já existe demanda paga e represada: leads que chegaram por impulsionamentos e nunca foram trabalhados com cadência.</p>
+<ul>
+<li>É o ativo mais rápido da Frente A: não precisa gerar demanda nova para começar a vender.</li>
+<li>Antes de abordar: higienizar a base, confirmar consentimento (LGPD) e registrar opt-out de quem pedir para sair.</li>
+<li>O tamanho, a idade e o consentimento dessa base são a incógnita que o levantamento até 14/12 fecha.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-dois-modelos" data-kicker="Diagnóstico" data-title="Dois modelos que não coexistem">
+<p class="ex-lead">Os materiais atuais misturam duas lógicas: num documento o SDR qualifica e agenda; no outro, o consultor faz o primeiro contato e caça lead.</p>
+<ul>
+<li>Com dois modelos, ninguém sabe quem é dono de cada etapa — e lead sem dono esfria.</li>
+<li>Decisão do plano: IA carrega o volume, SDR humana qualifica e agenda, consultor só entra na reunião e fecha.</li>
+<li>Quem qualifica não fecha; quem fecha não caça lead.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-sem-medicao" data-kicker="Diagnóstico" data-title="Sem medição">
+<p class="ex-lead">O HubSpot existe e o acesso já está confirmado, mas sem dicionário de funil: estágio sem critério, sem prazo máximo e sem indicador.</p>
+<dl>
+<dt>Dicionário de funil</dt><dd>A regra escrita de cada etapa: o que significa estar nela, o que precisa acontecer para avançar e qual campo é obrigatório.</dd>
+<dt>SLA</dt><dd>Prazo máximo de resposta em cada etapa — por exemplo, primeiro toque em minutos para lead novo. Estourou o SLA, o sistema acusa.</dd>
+</dl>
+<p>Sem isso, não dá para saber onde o lead trava nem cobrar o processo. A análise do estado atual do HubSpot já está em andamento via conector.</p>
+</article>
+
+<article class="explain-src" id="ex-modelo-ia" data-kicker="Modelo-alvo" data-title="IA — volume 24/7">
+<p class="ex-lead">O agente de IA faz o trabalho repetitivo e imediato: primeiro toque em minutos, a qualquer hora, reativação da base e perguntas de qualificação.</p>
+<ul>
+<li>IA não fecha venda nem promete condição: ela qualifica, agenda e passa o bastão com briefing.</li>
+<li>Hoje ainda não há API oficial do WhatsApp — só o número comercial. Contratar/migrar é entregável da Fase 1; sem API, nada de automação não oficial, que risca banir o número.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-modelo-sdr" data-kicker="Modelo-alvo" data-title="SDR — qualifica e agenda">
+<p class="ex-lead">SDR é quem conversa com o lead antes da reunião: identifica perfil, perfil de compra e só agenda quem tem chance real.</p>
+<ul>
+<li>A SDR humana supervisiona a IA, assume conversa quente e faz as ligações da cadência.</li>
+<li>Cadência: ligar até o lead dizer “chega” — até 3 tentativas/dia em janelas diferentes. Não atender não é recusa; recusa explícita para na hora.</li>
+<li>O bônus da SDR é atrelado ao fechamento: se o corretor só recebe com o negócio fechado, a SDR também.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-modelo-consultor" data-kicker="Modelo-alvo" data-title="Consultor — só na reunião, fecha">
+<p class="ex-lead">O consultor é o fechador: entra só com lead qualificado e briefing na mão.</p>
+<ul>
+<li>Na reunião: diagnóstico, curadoria de imóveis, conta aberta de custos e esteira da compra explicada com segurança.</li>
+<li>Agenda do consultor é o recurso escasso da operação — o score de qualificação existe para protegê-la.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-frente-a" data-kicker="Duas frentes" data-title="Frente A — Vender">
+<p class="ex-lead">Gerar reunião e venda a partir do que já existe: a base parada.</p>
+<ul>
+<li>Reativação com qualificação séria, score e reunião marcada — em ritmo que a agenda comporta.</li>
+<li>Venda antes de 15/01 é bônus bem-vindo; a cobrança por vendas começa no marco do D30.</li>
+<li>Cada conversa da Frente A ensina a Frente B: objeção real vira script, playbook e processo.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-frente-b" data-kicker="Duas frentes" data-title="Frente B — Estruturar">
+<p class="ex-lead">Construir a máquina comercial: processo, scripts, funil, PCCS, agente de IA e playbook.</p>
+<ul>
+<li>Onde já existe material bom, apropriamos e reestruturamos; onde não existe, criamos do zero.</li>
+<li>Entregáveis têm dono e data por fase — número que ainda não existe entra como entregável, nunca como fato.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-perfil" data-kicker="Bloco 4.1 · Scripts" data-title="Identificar o perfil">
+<p class="ex-lead">Antes de falar de imóvel, o SDR descobre quem é a pessoa e o que ela quer resolver.</p>
+<ul>
+<li><strong>Objetivo:</strong> morar, renda, patrimônio/plano B, estudo dos filhos?</li>
+<li><strong>País e uso:</strong> Portugal ou Itália, moradia ou investimento, pronto ou planta?</li>
+<li><strong>Intenção migratória perguntada cedo:</strong> se o objetivo é visto, a resposta honesta vem no primeiro contato — imóvel não dá visto.</li>
+</ul>
+<p>Perfil errado na reunião é agenda queimada e cliente frustrado.</p>
+</article>
+
+<article class="explain-src" id="ex-perfil-compra" data-kicker="Bloco 4.1 · Scripts" data-title="Identificar se é perfil de compra">
+<p class="ex-lead">Querer não basta: o SDR confirma se a pessoa consegue e está pronta para comprar.</p>
+<ul>
+<li><strong>Orçamento completo:</strong> preço + custos da esteira + entrada, não só o preço do anúncio.</li>
+<li><strong>Prazo e gatilho:</strong> quando decide e o que ancora essa data.</li>
+<li><strong>Quem decide:</strong> cônjuge/sócio participa da reunião ou vira trava depois?</li>
+<li><strong>Condição prévia e origem dos recursos:</strong> precisa vender algo antes? O dinheiro está líquido e documentável?</li>
+</ul>
+<p>É dessas respostas que nasce o score do próximo slide.</p>
+</article>
+
+<article class="explain-src" id="ex-score-cortes" data-kicker="Bloco 4.1 · Scripts" data-title="Os cortes do score">
+<p class="ex-lead">Score é uma nota de 0 a 100 que resume a qualificação. Ele decide o destino do lead sem achismo:</p>
+<ul>
+<li><strong>≥70 — reunião agora:</strong> agenda do consultor liberada, com briefing do SDR.</li>
+<li><strong>45–69 — nutrição:</strong> ainda não é hora; próximo passo com data marcada, não “depois eu ligo”.</li>
+<li><strong>&lt;45 — desqualificação elegante:</strong> encerra sem queimar a relação nem a agenda.</li>
+</ul>
+<p>O maior peso é orçamento completo (30 pontos): quem não fecha a conta preço + custos não compra, por mais animado que esteja.</p>
+</article>
+
+<article class="explain-src" id="ex-cortes-duros" data-kicker="Bloco 4.1 · Scripts" data-title="Cortes duros">
+<p class="ex-lead">Três situações encerram a abordagem independente da nota:</p>
+<ul>
+<li><strong>Visto via imóvel como objetivo único:</strong> não vendemos promessa que a lei não entrega.</li>
+<li><strong>Orçamento inviável contando os custos:</strong> insistir só gera frustração e risco.</li>
+<li><strong>Opt-out:</strong> pediu para parar, para na hora e fica registrado — LGPD e proteção do número.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-funil-atracao" data-kicker="Bloco 4.2 · Funil com IA" data-title="Atração">
+<p class="ex-lead">Como o lead chega: base represada de impulsionamentos, site, redes e indicação.</p>
+<p>Nos 100 dias, a prioridade é a base que já existe — demanda já paga. Atração nova entra com site/redes corrigidos e cadência de conteúdo na Fase 2.</p>
+</article>
+
+<article class="explain-src" id="ex-funil-atendimento" data-kicker="Bloco 4.2 · Funil com IA" data-title="Atendimento 24/7">
+<p class="ex-lead">Primeiro toque em minutos, a qualquer hora, pelo agente de IA no WhatsApp oficial.</p>
+<ul>
+<li>Velocidade importa: lead respondido na hora conversa; lead respondido amanhã some.</li>
+<li>Pré-requisito: API oficial do WhatsApp (hoje só há o número comercial). É entregável da Fase 1, com dono e prazo.</li>
+<li>Mensagens por templates aprovados, com opt-in e opt-out — nada de automação não oficial.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-funil-qualificacao" data-kicker="Bloco 4.2 · Funil com IA" data-title="Qualificação">
+<p class="ex-lead">A conversa que identifica perfil e perfil de compra, com score de 0 a 100.</p>
+<p>A IA pergunta e pontua; a SDR humana supervisiona e assume quando a conversa esquenta ou foge do roteiro.</p>
+</article>
+
+<article class="explain-src" id="ex-funil-agendamento" data-kicker="Bloco 4.2 · Funil com IA" data-title="Agendamento">
+<p class="ex-lead">Lead com score ≥70 vira reunião marcada na agenda do consultor, com briefing completo.</p>
+<ul>
+<li>Confirmação anti-falta: lembrete e reconfirmação antes da reunião.</li>
+<li>Ritmo pela capacidade: não gerar mais reunião do que a agenda atende.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-funil-fechamento" data-kicker="Bloco 4.2 · Funil com IA" data-title="Fechamento humano">
+<p class="ex-lead">A reunião com o consultor: diagnóstico, curadoria, conta aberta e esteira da compra.</p>
+<p>É a única etapa 100% humana por desenho — confiança e ticket alto não se fecham por robô. Próximo passo sai sempre com data, em qualquer cenário.</p>
+</article>
+
+<article class="explain-src" id="ex-funil-posvenda" data-kicker="Bloco 4.2 · Funil com IA" data-title="Pós-venda">
+<p class="ex-lead">Depois da reserva: acompanhamento da esteira até a escritura, gestão do imóvel e relacionamento.</p>
+<p>Cliente bem atendido no pós-venda indica — e indicação é o canal mais barato que existe. IA ampliada para follow-up e pós-venda entra na Fase 3.</p>
+</article>
+
+<article class="explain-src" id="ex-pccs" data-kicker="Bloco 4.3 · PCCS" data-title="O que é o PCCS">
+<p class="ex-lead">PCCS é o Plano de Cargos, Carreiras e Salários: quem faz o quê, quanto ganha e o que precisa alcançar para subir de nível.</p>
+<ul>
+<li>SDR, consultor e supervisor têm três níveis (Júnior, Pleno, Sênior) com fixo definido e critérios objetivos de subida.</li>
+<li>Coordenador segue o plano de carreiras próprio; gerente e diretor nascem por gatilho de tamanho de equipe, não por calendário.</li>
+<li>Comissões e bonificações estão entre parênteses — <em>(definir em reunião)</em> — porque os valores de estudo foram considerados superdimensionados.</li>
+<li>Cada função tem job description completa no documento, pronta para contratar e integrar.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-obj-comissao" data-kicker="Bloco 4.5 · Objeções" data-title="“Quem paga a comissão?”">
+<p class="ex-lead">É a pergunta de confiança nº 1 — e a resposta é conta aberta, sem fugir.</p>
+<p>O cliente vê na simulação quanto custa o imóvel, quanto custam impostos e escritura e como a Lopes Mundi é remunerada. A regra de comissão por país é entregável da Fase 1, definida em reunião com o sócio; até lá, ninguém inventa percentual na conversa.</p>
+</article>
+
+<article class="explain-src" id="ex-obj-direto" data-kicker="Bloco 4.5 · Objeções" data-title="“Compro direto lá fora”">
+<p class="ex-lead">Pode comprar — a pergunta é a que custo de risco.</p>
+<ul>
+<li>Curadoria: imóvel verificado, não anúncio solto da internet.</li>
+<li>Esteira acompanhada: documento, sinal, imposto, escritura e registro com parceiro local.</li>
+<li>Custo total na mesa antes de assinar qualquer compromisso.</li>
+</ul>
+<p>Quem compra direto sozinho descobre o IMT de 7,5%, a caparra perdida ou o estate tax depois. Nosso trabalho é mostrar antes.</p>
+</article>
+
+<article class="explain-src" id="ex-obj-visto" data-kicker="Bloco 4.5 · Objeções" data-title="“E o visto?”">
+<p class="ex-lead">Resposta honesta no primeiro contato: comprar imóvel não dá visto em Portugal, Itália nem EUA.</p>
+<ul>
+<li>Portugal encerrou o Golden Visa imobiliário em outubro/2023.</li>
+<li>Quem quer morar fora precisa de visto pela via própria (renda, trabalho, estudo, família) — processo separado, com advogado de imigração.</li>
+<li>Descobrir isso na escritura destrói confiança; descobrir na qualificação constrói.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-obj-pensar" data-kicker="Bloco 4.5 · Objeções" data-title="“Vou pensar”">
+<p class="ex-lead">“Vou pensar” sem data é um não educado. O script transforma em próximo passo concreto:</p>
+<ul>
+<li>O que falta ficar claro para decidir? (pergunta direta, sem pressão)</li>
+<li>Próxima conversa com data e hora marcadas — em qualquer cenário: sim, não ou pensar.</li>
+<li>Material de apoio enviado entre uma conversa e outra, com a conta completa.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-gov-comissao" data-kicker="Bloco 4.6 · Governança" data-title="Decisão: comissão">
+<p class="ex-lead">Definir a regra de remuneração por país: percentual, quem paga e quando a casa recebe.</p>
+<p>Sem isso não há conta aberta no script, split do PCCS nem breakeven fechado. É decisão da imersão com o sócio, entregável da Fase 1 — não pré-requisito para apresentar o plano.</p>
+</article>
+
+<article class="explain-src" id="ex-gov-reserva" data-kicker="Bloco 4.6 · Governança" data-title="Decisão: ficha de reserva">
+<p class="ex-lead">Definir como o cliente reserva o imóvel: valor, prazo de validade, o que a reserva garante e regra de reembolso.</p>
+<p>Sem ficha de reserva, o script do closer não tem fechamento. Também é entregável da Fase 1, com dono e data na fila de decisões.</p>
+</article>
+
+<article class="explain-src" id="ex-gov-paises" data-kicker="Bloco 4.6 · Governança" data-title="Decisão: países e preços">
+<p class="ex-lead">Confirmar o que está efetivamente à venda e por quanto pode ser falado.</p>
+<ul>
+<li>Portugal e Itália são o catálogo real de hoje; EUA não aparece no site e Espanha está “em breve”.</li>
+<li>Quase todo Portugal está “Consulte-nos”: preço aprovado, com dono e validade, é entregável da Fase 1.</li>
+<li>Sem preço falável, SDR e IA não podem falar preço — e conversa sem preço não vira reunião.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-gov-api" data-kicker="Bloco 4.6 · Governança" data-title="Decisão: API oficial do WhatsApp">
+<p class="ex-lead">Hoje só existe o número comercial no aplicativo comum, sem API.</p>
+<p>Contratar/migrar para a API oficial do WhatsApp é o que destrava o agente de IA com templates aprovados e registro no CRM. Automação não oficial risca banir o único número da operação — por isso não entra no plano.</p>
+</article>
+
+<article class="explain-src" id="ex-gov-hubspot" data-kicker="Bloco 4.6 · Governança" data-title="Decisão: dicionário do HubSpot">
+<p class="ex-lead">Aplicar no HubSpot a regra de cada etapa do funil: critério de entrada/saída, prazo máximo (SLA) e campo obrigatório.</p>
+<p>Acesso já confirmado e análise do estado em andamento. É o HubSpot que alimenta o placar semanal da FranklinCovey — sem dicionário, placar vira opinião.</p>
+</article>
+
+<article class="explain-src" id="ex-gov-sdr" data-kicker="Bloco 4.6 · Governança" data-title="Decisão: SDR supervisora">
+<p class="ex-lead">Definir quem é a SDR humana que supervisiona a IA e assume as conversas quentes.</p>
+<p>É a pessoa que garante qualidade da qualificação, faz as ligações da cadência e protege o número comercial. Sem ela, IA vira robô solto.</p>
+</article>
+
+<article class="explain-src" id="ex-mci-d30" data-kicker="Bloco 4.7 · MCI e MD" data-title="MCI do D30">
+<p class="ex-lead">MCI é a Meta Crucialmente Importante: uma só por fase, no formato “de X para Y até quando”.</p>
+<p>No D30, a MCI é estrutura: setor comercial estruturado e SDR operando com a IA até 15/01/2027. É o marco a partir do qual começa a cobrança por vendas.</p>
+</article>
+
+<article class="explain-src" id="ex-mci-d60" data-kicker="Bloco 4.7 · MCI e MD" data-title="MCI do D60">
+<p class="ex-lead">No D60, a MCI muda de estrutura para ritmo: reuniões qualificadas toda semana, de forma estável.</p>
+<p>A meta de reuniões por semana fica como <em>[definir em reunião]</em> — operação do zero, sem histórico para calibrar. Número inventado aqui viraria cobrança injusta depois.</p>
+</article>
+
+<article class="explain-src" id="ex-mci-d100" data-kicker="Bloco 4.7 · MCI e MD" data-title="MCI do D100">
+<p class="ex-lead">No D100, a MCI é resultado: sair de 0 vendas para um número de vendas fechadas até 24/03/2027, com a operação medida.</p>
+<p>O Y de vendas se define em reunião com o sócio. A FranklinCovey manda focar numa meta só — o resto é rotina que sustenta essa meta.</p>
+</article>
+
+<article class="explain-src" id="ex-md-sdr" data-kicker="Bloco 4.7 · MCI e MD" data-title="MDs da SDR">
+<p class="ex-lead">MD é Medida de Direção: o que a pessoa controla todo dia e que prevê o resultado.</p>
+<ul>
+<li>Tentativas de ligação nas 3 janelas do dia — quem bate a porta gera conversa.</li>
+<li>Conversas de qualificação por semana — conversa gera score.</li>
+<li>Reuniões agendadas por semana — o produto final da SDR.</li>
+</ul>
+<p>Ninguém controla a venda de hoje; a SDR controla a ligação de hoje. É isso que se cobra.</p>
+</article>
+
+<article class="explain-src" id="ex-md-consultor" data-kicker="Bloco 4.7 · MCI e MD" data-title="MDs do consultor">
+<p class="ex-lead">O consultor é cobrado pelo que produz venda, não só pela venda:</p>
+<ul>
+<li>Reuniões realizadas por semana — agenda cheia com lead qualificado.</li>
+<li>Propostas apresentadas por semana — proposta na mesa é o passo anterior à reserva.</li>
+</ul>
+<p>Venda é medida de resultado: só aparece no fim. MD aparece toda semana e permite corrigir a rota.</p>
+</article>
+
+<article class="explain-src" id="ex-md-coordenador" data-kicker="Bloco 4.7 · MCI e MD" data-title="MDs do coordenador">
+<p class="ex-lead">O coordenador também tem MD — não só a equipe:</p>
+<ul>
+<li>Decisões destravadas por semana: comissão, reserva, preços, API — decisão represada trava tudo ao mesmo tempo.</li>
+<li>Entregáveis da fase no prazo: PCCS, scripts implantados, dicionário do HubSpot, piloto do agente.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-placar" data-kicker="Bloco 4.7 · MCI e MD" data-title="Placar envolvente">
+<p class="ex-lead">Disciplina 3 da FranklinCovey: um placar simples, visível e atualizado pela própria equipe.</p>
+<ul>
+<li>MCI da fase no topo; MDs da semana por função, meta × realizado, verde/amarelo/vermelho.</li>
+<li>Fonte: HubSpot. Sem dado no CRM, não entra no placar.</li>
+<li>Teste dos 5 segundos: qualquer um olha e sabe se estamos ganhando ou perdendo a semana.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-cadencia" data-kicker="Bloco 4.7 · MCI e MD" data-title="Cadência de responsabilidade">
+<p class="ex-lead">Disciplina 4: reunião semanal curta de prestação de contas.</p>
+<ul>
+<li>Placar da semana, compromissos assumidos na semana passada e compromissos da próxima.</li>
+<li>É a cadência de <strong>execução</strong> da equipe — separada da imersão com o sócio, que é a cadência de <strong>decisão</strong>.</li>
+<li>Sem cadência, MCI vira desejo de ano-novo. Com cadência, vira compromisso público semanal.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-ap-consultor" data-kicker="Apêndice · Indicadores" data-title="Indicadores do consultor">
+<p class="ex-lead">Os percentuais são por nível (Júnior/Pleno/Sênior) e medem a qualidade do funil do consultor:</p>
+<dl>
+<dt>Show-up</dt><dd>De cada 10 reuniões agendadas, quantas realmente acontecem. Meta: 65% → 70% → 75%.</dd>
+<dt>Reunião → proposta</dt><dd>De cada 10 reuniões, quantas viram proposta apresentada. Meta: 35% → 40% → 45%.</dd>
+<dt>Proposta → fechamento</dt><dd>De cada 10 propostas, quantas fecham. Meta: 25% → 30% → 35%.</dd>
+<dt>Vendas/ciclo e CRM</dt><dd>2/4/8 vendas por ciclo de 4 meses e 95% dos registros completos no CRM — sem registro, não conta.</dd>
+</dl>
+</article>
+
+<article class="explain-src" id="ex-ap-sdr" data-kicker="Apêndice · Indicadores" data-title="Indicadores da SDR">
+<p class="ex-lead">A SDR sobe de nível pelo que ela controla, não pelo bônus:</p>
+<ul>
+<li><strong>Reuniões realizadas:</strong> 16/24/32 por mês (Júnior/Pleno/Sênior) — reunião que aconteceu, não só agendada.</li>
+<li><strong>Show-up:</strong> 65/70/75% das reuniões dela acontecem de fato.</li>
+<li><strong>Qualidade aceita:</strong> 75/80/85% das reuniões são aceitas pelo consultor como bem qualificadas.</li>
+</ul>
+</article>
+
+<article class="explain-src" id="ex-ap-regra" data-kicker="Apêndice · Indicadores" data-title="Regra de subida de nível">
+<p class="ex-lead">Carreira com critério objetivo, em ciclo de 4 meses:</p>
+<ul>
+<li>Sobe quem bate a meta do nível <strong>e</strong> passa nos gates de qualidade (show-up, conversão, CRM).</li>
+<li>Quem fica abaixo de 70% da meta em 2 ciclos seguidos rebaixa de nível.</li>
+<li>Sem favoritismo: o número decide, a conversa explica.</li>
+</ul>
+</article>
+
+</div>
+
 <footer id="bottombar">
   <button id="btn-prev">← Anterior</button>
   <span id="counter"></span>

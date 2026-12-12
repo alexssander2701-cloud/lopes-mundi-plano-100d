@@ -63,6 +63,16 @@ function toggleFull(){
   else document.documentElement.requestFullscreen?.();
 }
 document.addEventListener('keydown',e=>{
+  const exOpen=!document.getElementById('explain-overlay').hidden;
+  if(exOpen){
+    if(e.key==='Escape')closeExplain();
+    if(['ArrowRight','ArrowLeft',' ','PageDown','PageUp','Home','End'].includes(e.key))e.preventDefault();
+    return;
+  }
+  const focused=document.activeElement;
+  if((e.key==='Enter'||e.key===' ')&&focused?.dataset?.explain){
+    e.preventDefault();openExplain(focused.dataset.explain,focused);return;
+  }
   if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();next();}
   else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();prev();}
   else if(e.key==='Home')go(0);
@@ -76,6 +86,7 @@ let tx=null;
 document.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
 document.addEventListener('touchend',e=>{
   if(tx===null)return;
+  if(!document.getElementById('explain-overlay').hidden){tx=null;return;}
   const dx=e.changedTouches[0].clientX-tx;
   if(Math.abs(dx)>60)(dx<0?next:prev)();
   tx=null;
@@ -97,3 +108,41 @@ document.querySelectorAll('.tl-dot').forEach(d=>
   d.addEventListener('click',e=>{e.stopPropagation();setTL(+d.dataset.tl);}));
 setTL(0);
 go(i);
+
+// Explicações clicáveis: painel lateral em linguagem simples
+const exOverlay=document.getElementById('explain-overlay');
+const exPanel=document.getElementById('explain-panel');
+const exKicker=document.getElementById('explain-kicker');
+const exTitle=document.getElementById('explain-title');
+const exBody=document.getElementById('explain-body');
+const exClose=document.getElementById('explain-close');
+let exReturnFocus=null;
+function openExplain(key,el){
+  const src=document.getElementById('ex-'+key);
+  if(!src)return;
+  exKicker.textContent=src.dataset.kicker||'Explicação';
+  exTitle.textContent=src.dataset.title||'';
+  exBody.innerHTML=src.innerHTML;
+  exReturnFocus=el||document.activeElement;
+  exOverlay.hidden=false;
+  exPanel.scrollTop=0;
+  exClose.focus();
+}
+function closeExplain(){
+  exOverlay.hidden=true;
+  exReturnFocus?.focus?.();
+}
+document.querySelectorAll('[data-explain]').forEach(el=>{
+  el.classList.add('explainable');
+  el.setAttribute('tabindex','0');
+  el.setAttribute('role','button');
+  el.setAttribute('aria-haspopup','dialog');
+  const hint=document.createElement('span');
+  hint.className='explain-hint';
+  hint.textContent='clique para entender';
+  if(el.tagName==='TABLE'){hint.classList.add('after');el.after(hint);}
+  else el.appendChild(hint);
+  el.addEventListener('click',e=>{e.stopPropagation();openExplain(el.dataset.explain,el);});
+});
+exClose.onclick=closeExplain;
+exOverlay.addEventListener('click',e=>{if(e.target===exOverlay)closeExplain();});

@@ -64,7 +64,7 @@ Residente fiscal no Brasil é tributado sobre a renda mundial e declara o bem aq
 Responde: Como compro? Como pago? Como acesso o imóvel? Como escrituro?
 
 > **AVISOS INEGOCIÁVEIS**
-> - **Comprar imóvel em Portugal NÃO dá visto nem residência.** A via imobiliária do Golden Visa (ARI) foi encerrada para novos pedidos pela Lei n.º 56/2023, com efeitos a 7/10/2023. Quem quer morar em Portugal precisa de visto pela via própria (renda, trabalho, estudo, família) — confirmar com advogado de imigração. Fonte: Lei 56/2023; Conexão Europa Imóveis, out/2026.
+> - **Comprar imóvel em Portugal NÃO dá visto nem residência.** A via imobiliária do Golden Visa (ARI) foi encerrada para novos pedidos pela Lei n.º 56/2023, com efeitos a 7/10/2023. Quem quer morar em Portugal precisa de visto pela via própria (renda, trabalho, estudo, família) — processo separado, com a Gioppo & Conti. Fonte: Lei 56/2023; Conexão Europa Imóveis, out/2026.
 > - **Proibido prometer** rentabilidade, valorização, visto ou financiamento garantido. Financiamento é decisão do banco; aluguel depende de licença, condomínio e mercado.
 > - Valores marcados **"confirmar com parceiro local"** variam por banco/município/perfil e devem ser validados antes de fechar número com o cliente.
 

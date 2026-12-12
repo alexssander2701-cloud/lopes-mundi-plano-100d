@@ -192,7 +192,7 @@ Fixos definidos por Alex em 11/12/2026 (R$ 2.500 / R$ 3.000 / R$ 3.500). Ancorag
 | Higiene de CRM / dados de qualificação completos | ≥ 95% | ≥ 95% | ≥ 98% |
 | QA das conversas da IA (amostra auditada sem erro grave) | ≥ 90% | ≥ 95% | ≥ 95% + propõe melhoria de roteiro |
 
-A meta de reuniões do SDR é a soma da necessidade dos consultores: 2 consultores Pleno pedem ~20–24 reuniões realizadas/mês → **SDR Pleno é o nível de entrada correto para a estrutura inicial**. Quando entrar o 3º consultor, ou o SDR sobe para Sênior ou entra o segundo SDR — gatilho objetivo, não achismo.
+A meta de reuniões do SDR é a soma da necessidade dos consultores: 2 consultores Pleno pedem ~20–24 reuniões realizadas/mês → **SDR Pleno é o nível de entrada correto para a estrutura inicial**. Quando entrar o 3º consultor, ou o SDR sobe para Sênior ou entra o segundo SDR — critério objetivo de dimensionamento.
 
 #### Critérios objetivos de subida de nível
 

@@ -466,3 +466,17 @@ h2.iros-title{margin-bottom:.9rem}
   .sb-tbl th,.sb-tbl td{padding:.55rem .5rem}
 }
 @media print{.scoreboard{box-shadow:none}}
+
+/* Indicadores e subida de nível: tabelas por função, colunas por nível */
+.ind-wrap{display:grid;gap:1.4rem;width:min(980px,100%)}
+.ind-tbl{max-width:none;font-size:clamp(1rem,1.9vw,1.18rem)}
+.ind-tbl th,.ind-tbl td{padding:.62rem 1rem}
+.ind-tbl th:nth-child(n+2),.ind-tbl td:nth-child(n+2){text-align:center;width:17%}
+.ind-tbl td:nth-child(n+2){font-weight:700}
+.ind-tbl td:first-child{font-weight:600;width:49%}
+.ind-sdr th{background:var(--acc-slate)}
+.ind-rule{background:var(--tint-sand);border-left:5px solid var(--acc-sand);
+  border-radius:12px;padding:1rem 2.4rem 1rem 1.3rem}
+.ind-rule strong{color:var(--acc-sand);font-size:1.12rem}
+.ind-rule p{margin-top:.25rem;color:#3d3d3d;font-size:1.05rem;line-height:1.5}
+@media(max-width:760px){.ind-tbl th,.ind-tbl td{padding:.5rem .45rem}}

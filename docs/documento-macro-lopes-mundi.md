@@ -92,7 +92,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 Anotações do Alex, transcritas com leituras incertas marcadas: mapear toda a estrutura comercial; imersão com o Oscar na semana `[frequência a confirmar]`; pesquisar o mercado imobiliário europeu (mercado, modelo de negócio, formas de compra/financiamento `[+ 2 palavras a confirmar]`); diagnóstico do site junto com as redes sociais; diagnóstico do comercial (indicadores, `[ganhos?]` a confirmar, equipe); acessar os vídeos do Oscar para desenhar `[o quê? — processo/pitch, a confirmar]`; colocar o SDR para atuar; "PECS do comercial" `[termo a confirmar]`; mapear regiões dos imóveis.
 
-Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência 1 ligação + WhatsApp/dia com opt-out (crítica 3 aceita), construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
+Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência por lead de no máximo 1 tentativa de ligação + 1 WhatsApp/dia com opt-out (crítica 3 aceita; o limite é por lead — o SDR trabalha dezenas em paralelo), construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
 
 `[IMERSÃO OSCAR — acrescentar aqui: confirmação das leituras incertas das anotações, frequência da imersão, vídeos e o que desenhar a partir deles, significado de "PECS do comercial"]`
 
@@ -116,7 +116,7 @@ Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagn�
 ### 3.2 Regras do modelo
 
 - **Humano decide, IA sugere.** Nada de IA se passando por humano no fechamento.
-- **Cadência aprovada:** 1 ligação + WhatsApp por dia de contato, horários variados, máximo de 5 toques em 10 dias para base fria, opt-out explícito. A cadência antiga (3 ligações por discadora antes de cada WhatsApp, por 5 dias) foi descartada: incompatível com posicionamento consultivo premium, risco de bloqueio do número e desgaste de marca.
+- **Cadência aprovada (por lead):** no máximo 1 tentativa de ligação + 1 WhatsApp por dia de contato **para cada lead** — não é 1 ligação por dia no total; o SDR trabalha dezenas de leads em paralelo e o limite protege cada lead de spam. Horários variados, máximo de 5 toques em 10 dias para base fria, opt-out explícito. A cadência antiga (3 ligações por discadora antes de cada WhatsApp, por 5 dias) foi descartada: incompatível com posicionamento consultivo premium, risco de bloqueio do número e desgaste de marca.
 - **Velocidade:** lead novo interrompe a rotina — primeiro toque em até 5 minutos em horário comercial; fora de horário, a IA responde na hora porque o lead chamou. A rotina antiga colocava lead novo em 4º lugar; em lead de anúncio, minutos decidem contato.
 - **Confirmação de reunião:** véspera (reunião de manhã) ou manhã (reunião à tarde), link 30 min antes, **horário mantido mesmo sem confirmação** (contradição antiga resolvida assim: o custo de esperar 10 min é menor que perder o cliente que só não viu a mensagem). Reagendamento em 1 toque, sem culpa.
 - **Duração e nome da reunião:** uma só, consultiva, 45–60 min `[definir o padrão exato]`. Nada de vender "apresentação de 30 min" e entregar outra coisa — rebaixa o posicionamento e quebra expectativa.
@@ -140,7 +140,7 @@ Síntese da crítica aos materiais existentes (detalhe na análise de playbooks/
 - **Dois modelos incompatíveis no mesmo setor.** O roteiro SDR diz que a SDR qualifica e agenda; o roteiro closer diz que o consultor faz o primeiro contato e que "não existe personagem qualificador". Quem contrata, treina e cobra não sabe qual modelo vale. Resolvido pela decisão de 11/12 (seção 3) — os scripts novos escrevem um modelo só.
 - **Sem script de reativação.** A maior massa de oportunidade é a base represada, e nenhum roteiro diz como reabrir conversa com quem pediu informação meses atrás: identificação, origem, reconhecimento da demora, opt-out, LGPD. O script novo nasce da reativação, não do lead quente.
 - **Qualificação com furos.** Faltava intenção migratória (descoberta só na reunião = agenda queimada), orçamento era perguntado sem custos/entrada/fluxo/moeda, decisores não eram mapeados, e não havia critério objetivo de quem merece reunião — agenda do closer viraria loteria.
-- **Cadência incompatível com o posicionamento.** Três ligações por discadora antes de cada WhatsApp, por 5 dias: pressão de telemarketing num produto consultivo premium, com risco de bloqueio do número. Substituída por 1 ligação + WhatsApp/dia com opt-out.
+- **Cadência incompatível com o posicionamento.** Três ligações por discadora antes de cada WhatsApp, por 5 dias: pressão de telemarketing num produto consultivo premium, com risco de bloqueio do número. Substituída pela cadência por lead: no máximo 1 tentativa de ligação + 1 WhatsApp/dia para cada lead, com opt-out.
 - **Fechamento sem ficha de reserva.** O closer pede sinal sem documento que defina valor, prazo, conta, regra de devolução e o que a reserva garante. Sem ficha aprovada, não se pede reserva — o script novo tem o passo, mas travado até a decisão da casa.
 - **Promessas e números sem dono.** Rentabilidade de terceiro, selo sem comprovação, números da matriz como prova da franquia, câmbio fixo antigo. Script novo só cita número com dono e validade; o resto é frase de ponte + registro.
 
@@ -471,7 +471,7 @@ O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por 
 ### 10.2 O que adapta (manter corrigindo)
 
 - Roteiros SDR e closer → versões reestruturadas (seção 4), um modelo só.
-- Cadência → 1 ligação + WhatsApp/dia com opt-out, teto de 5 toques/10 dias na base fria.
+- Cadência → por lead: no máximo 1 tentativa de ligação + 1 WhatsApp/dia para cada lead, com opt-out, teto de 5 toques/10 dias na base fria.
 - Institucional → prova própria da Lopes Mundi no lugar de números da matriz; correção na imersão com o Oscar.
 - Simulações → IMT 7,5% do não residente, câmbio do dia, custo total além do preço.
 - Colchetes em script → dado pessoal preenche; preço/prova só com dono e validade; `[definir]` vira frase de ponte + registro.
@@ -607,7 +607,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 - [ ] 6. **Modelo comercial decidido** — IA no volume, SDR humana supervisionando, consultor só na reunião; por que os dois modelos antigos não coexistem.
 - [ ] 7. **Reestruturação dos scripts SDR e Closer** — por que os atuais não servem; SDR identificando perfil × perfil de compra com score e cortes; closer em estrutura (diagnóstico → curadoria → conta aberta → esteira → objeções → reserva). Documentos completos como backup.
-- [ ] 8. **Cadência e regras de contato** — 1 ligação + WhatsApp/dia com opt-out, primeiro toque em 5 min, confirmação anti-no-show.
+- [ ] 8. **Cadência e regras de contato** — por lead: no máximo 1 tentativa de ligação + 1 WhatsApp/dia para cada lead (SDR em dezenas em paralelo), opt-out, primeiro toque em 5 min, confirmação anti-no-show.
 
 ### Funil, atendimento e base
 

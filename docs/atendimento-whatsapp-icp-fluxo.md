@@ -250,7 +250,7 @@ Todos com opt-out claro onde couber e sem promessa de rentabilidade/visto/financ
 2. Esteira de compra por país (como compra/paga/escritura/acessa, custos, prazos) — `esteira-compra-imovel-exterior.md`; respostas curtas e seguras da seção 6 de cada país.
 3. Catálogo aprovado com preço/disponibilidade **com dono e data de validade** (§1; hoje só Itália + 2 unidades de Portugal têm preço público).
 4. Roteiros de qualificação e cadência corrigidos (análise dos playbooks (manuais), §2) e este documento (ICP, score, fluxo).
-5. Institucional corrigido (prova da rede × prova da franquia separadas) — pendente da imersão com Oscar; até lá, o agente não cita número institucional além do que está no site com fonte.
+5. Institucional corrigido (prova da rede × prova da franquia separadas) — pendente da reunião de alinhamento com a diretoria; até lá, o agente não cita número institucional além do que está no site com fonte.
 
 Atualização: qualquer número novo (preço, condição, disponibilidade) só entra com dono + validade; conversa real revisada semanalmente vira ajuste de roteiro (QA).
 

@@ -14,7 +14,7 @@
 ### Pessoas e governança
 - [ ] **Consultores de janeiro:** quantos, perfil aproximado, data de início. → O plano precisa de quem executa cada fase.
 - [ ] **SDR (qualificador) atual/supervisora:** existe? Quem é? → Define o desenho IA + humana na fase 1.
-- [ ] **Imersão semanal com o Oscar:** dia e hora fixos, e quem decide o quê (comissão, reserva, preços, contratações). → O plano é uma fila de decisões com dono e data.
+- [ ] **Reunião de alinhamento semanal com a diretoria:** dia e hora fixos, e quem decide o quê (comissão, reserva, preços, contratações). → O plano é uma fila de decisões com dono e data.
 - [ ] **Sua capacidade semanal de reuniões** até os consultores entrarem. → Ritmo da Frente A na fase 1.
 
 ### Restrições e destino

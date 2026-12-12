@@ -137,11 +137,6 @@ document.querySelectorAll('[data-explain]').forEach(el=>{
   el.setAttribute('tabindex','0');
   el.setAttribute('role','button');
   el.setAttribute('aria-haspopup','dialog');
-  const hint=document.createElement('span');
-  hint.className='explain-hint';
-  hint.textContent='Clique aqui';
-  if(el.tagName==='TABLE'){hint.classList.add('after');el.after(hint);}
-  else el.appendChild(hint);
   el.addEventListener('click',e=>{e.stopPropagation();openExplain(el.dataset.explain,el);});
 });
 exClose.onclick=closeExplain;

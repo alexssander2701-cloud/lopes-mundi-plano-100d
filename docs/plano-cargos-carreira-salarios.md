@@ -392,8 +392,8 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.8 Coordenador Comercial (Alex)
 
 - **Missão:** estruturar e operar o comercial inteiro — funil, IA, equipe, indicadores — e responder pelo resultado perante o sócio.
-- **Responsabilidades:** desenho e evolução do funil/processos/playbook; contratação, integração e desenvolvimento da equipe; metas, indicadores e reunião de resultado; qualidade do atendimento (QA, guardrails da IA); relação com parceiros (jurídico, câmbio, gestão, incorporadoras); forecast e breakeven da operação; imersão semanal com o sócio.
-- **Rotina típica:** dia — destraves, reuniões-chave (enquanto não há consultores, recebe as reuniões), fila de decisões; semana — reunião de indicadores, QA amostral, pipeline review, imersão com Oscar; ciclo — avaliação de níveis, plano de contratação por gatilho, revisão do PCCS.
+- **Responsabilidades:** desenho e evolução do funil/processos/playbook; contratação, integração e desenvolvimento da equipe; metas, indicadores e reunião de resultado; qualidade do atendimento (QA, guardrails da IA); relação com parceiros (jurídico, câmbio, gestão, incorporadoras); forecast e breakeven da operação; reunião de alinhamento semanal com a diretoria.
+- **Rotina típica:** dia — destraves, reuniões-chave (enquanto não há consultores, recebe as reuniões), fila de decisões; semana — reunião de indicadores, QA amostral, pipeline review, reunião de alinhamento com a diretoria; ciclo — avaliação de níveis, plano de contratação por gatilho, revisão do PCCS.
 - **Entregáveis:** operação estruturada e vendendo, equipe formada e promovendo, forecast do ciclo, documentos vivos (playbook, scripts (roteiros), esteira) atualizados.
 - **Interfaces:** sócio Oscar (resultado, decisões); equipe/supervisores (lidera); agente de IA (dono dos guardrails e do roteiro, via SDR Sênior); parceiros e matriz Lopes; marketing (demanda e cadência).
 - **Competências/perfil:** construção de operação do zero, gestão de funil e indicadores, contratação e formação de closers, repertório de venda consultiva de ticket alto, firmeza ética comercial.

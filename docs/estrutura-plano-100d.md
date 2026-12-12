@@ -15,7 +15,7 @@ O plano apresentado em 15/12/2026 responde a quatro perguntas. Abaixo, o que já
 **Falta levantar:** o que é sucesso no D100 na visão do Oscar; envelope de custo aprovado; leitura correta das metas do plano de carreiras; países no escopo definitivo.
 
 ## 4. O que faremos para chegar lá?
-**Já temos:** duas frentes simultâneas (A: vender na base parada; B: estruturar do zero); fases com entregáveis e datas (D30 estrutura e decisões — PCCS fechado, comissão, reserva, scripts implantados, HubSpot aplicado, API oficial do WhatsApp contratada/migrada e piloto do agente na sequência; D60 operação em ritmo e playbook próprio; D100 escala); governança por imersão semanal com fila de decisões com dono e data; contratação por gatilho, não por calendário.
-**Falta levantar:** dia/hora da imersão e direitos de decisão; capacidade semanal de reuniões do Alex; checklist (lista) de apresentação flagado por ele.
+**Já temos:** duas frentes simultâneas (A: vender na base parada; B: estruturar do zero); fases com entregáveis e datas (D30 estrutura e decisões — PCCS fechado, comissão, reserva, scripts implantados, HubSpot aplicado, API oficial do WhatsApp contratada/migrada e piloto do agente na sequência; D60 operação em ritmo e playbook próprio; D100 escala); governança por reunião de alinhamento semanal com a diretoria com fila de decisões com dono e data; contratação por gatilho, não por calendário.
+**Falta levantar:** dia/hora da reunião de alinhamento com a diretoria e direitos de decisão; capacidade semanal de reuniões do Alex; checklist (lista) de apresentação flagado por ele.
 
 **Regra:** número que ainda não existe entra como entregável com data para existir — nunca como fato.

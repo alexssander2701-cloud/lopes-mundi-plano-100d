@@ -90,7 +90,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 Anotações do Alex, transcritas com leituras incertas marcadas: mapear toda a estrutura comercial; imersão com o Oscar na semana `[frequência a confirmar]`; pesquisar o mercado imobiliário europeu (mercado, modelo de negócio, formas de compra/financiamento `[+ 2 palavras a confirmar]`); diagnóstico do site junto com as redes sociais; diagnóstico do comercial (indicadores, `[ganhos?]` a confirmar, equipe); acessar os vídeos do Oscar para desenhar `[o quê? — processo/pitch, a confirmar]`; colocar o SDR para atuar; "PECS do comercial" `[termo a confirmar]`; mapear regiões dos imóveis.
 
-Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência revisada em 11/12/2026: até 3 tentativas de ligação por dia em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada, WhatsApp moderado de 1–2/dia pelo risco do número único sem API oficial, encerramento imediato na recusa explícita, construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM (sistema) próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
+Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) reunião de alinhamento semanal com a diretoria como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência revisada em 11/12/2026: até 3 tentativas de ligação por dia em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada, WhatsApp moderado de 1–2/dia pelo risco do número único sem API oficial, encerramento imediato na recusa explícita, construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na reunião de alinhamento com a diretoria (item 8), e a dúvida HubSpot × CRM (sistema) próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
 
 `[IMERSÃO OSCAR — acrescentar aqui: confirmação das leituras incertas das anotações, frequência da imersão, vídeos e o que desenhar a partir deles, significado de "PECS do comercial"]`
 
@@ -472,7 +472,7 @@ O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por 
 
 - Roteiros SDR e closer → versões reestruturadas (seção 4), um modelo só.
 - Cadência → até 3 tentativas de ligação por dia em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada + WhatsApp 1–2/dia, ciclo intensivo de 10 dias úteis, encerramento imediato na recusa explícita/opt-out.
-- Institucional → prova própria da Lopes Mundi no lugar de números da matriz; correção na imersão com o Oscar.
+- Institucional → prova própria da Lopes Mundi no lugar de números da matriz; correção na reunião de alinhamento com a diretoria.
 - Simulações → IMT 7,5% do não residente, câmbio do dia, custo total além do preço.
 - Colchetes em script → dado pessoal preenche; preço/prova só com dono e validade; `[definir]` vira frase de ponte + registro.
 
@@ -494,7 +494,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 **Em uma frase:** a presença digital existe, mas vaza conversão — catálogo sem preço, formulário sem qualificação, blog parado e canais sem cadência; corrigir isso é parte da estruturação, não projeto paralelo.
 
-**Explicação breve:** diagnóstico conhecido do estudo de 09/12/2026 e do levantamento de catálogo de 11/12 — verificar atualidade antes de apresentar como fato. O institucional fica para a imersão com o Oscar, por decisão do Alex; aqui entram as lacunas operacionais que afetam o comercial diretamente: lead que chega sem preço para se autoqualificar, sem pergunta de objetivo/orçamento e sem resposta rápida vira base de leads não atendidos de novo.
+**Explicação breve:** diagnóstico conhecido do estudo de 09/12/2026 e do levantamento de catálogo de 11/12 — verificar atualidade antes de apresentar como fato. O institucional fica para a reunião de alinhamento com a diretoria, por decisão do Alex; aqui entram as lacunas operacionais que afetam o comercial diretamente: lead que chega sem preço para se autoqualificar, sem pergunta de objetivo/orçamento e sem resposta rápida vira base de leads não atendidos de novo.
 
 ### 11.1 Diagnóstico conhecido
 
@@ -519,13 +519,13 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 ## 12. Governança
 
-**Em uma frase:** imersão semanal com o Oscar decide o que só o sócio decide; o resto o coordenador executa com indicadores definidos.
+**Em uma frase:** reunião de alinhamento semanal com a diretoria decide o que só a diretoria decide; o resto o coordenador executa com indicadores definidos.
 
-**Explicação breve:** estruturação morre de decisão represada, não de falta de ideia. Comissão, reserva, países à venda e preços "Consulte-nos" travam script, atendimento e fechamento ao mesmo tempo. A governança separa: decisão de sócio (Oscar, com Alex), decisão de coordenação (Alex) e execução (SDR, consultores, IA). Cada imersão sai com decisão registrada e dono — e este documento macro é atualizado com o que foi decidido.
+**Explicação breve:** estruturação morre de decisão represada, não de falta de ideia. Comissão, reserva, países à venda e preços "Consulte-nos" travam script, atendimento e fechamento ao mesmo tempo. A governança separa: decisão da diretoria, decisão de coordenação (Alex) e execução (SDR, consultores, IA). Cada reunião sai com decisão registrada e dono — e este documento macro é atualizado com o que foi decidido.
 
 ### 12.1 Rito
 
-- **Imersão semanal com Oscar** `[dia/hora a fixar]`: pauta curta — indicadores da semana, decisões pendentes (lista abaixo), objeções reais, próximo lote/entrega. Decisão registrada neste documento, com data.
+- **Reunião de alinhamento semanal com a diretoria** `[dia/hora a fixar]`: pauta curta — indicadores da semana, decisões pendentes (lista abaixo), objeções reais, próximo lote/entrega. Decisão registrada neste documento, com data.
 - **Reunião semanal de indicadores** (Alex + SDR + consultores, a partir de janeiro): funil por lote, show-up, qualidade, conversas amostradas, ajuste de script/score.
 - **Revisão de conversas (QA):** amostra semanal de conversas da IA e dos humanos; objeção nova entra no playbook; número sem dono sai do discurso.
 
@@ -580,7 +580,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 #### Disciplina 4 — Cadência de responsabilidade
 
 - **Reunião semanal de execução (30 min, equipe):** placar da semana, compromissos assumidos na semana anterior (feito/não feito, sem desculpa longa), compromissos da próxima semana — cada pessoa sai com 1–3 compromissos que movem a sua MD.
-- **Separação de cadências:** a imersão semanal com Oscar (seção 12.1) é a cadência de **decisão**; esta reunião é a cadência de **execução** da equipe. Ela absorve a "reunião semanal de indicadores" prevista na seção 12.1 — indicador entra pelo placar, não por relatório separado. QA de conversas continua como pauta quinzenal ou anexo.
+- **Separação de cadências:** a reunião de alinhamento semanal com a diretoria (seção 12.1) é a cadência de **decisão**; esta reunião é a cadência de **execução** da equipe. Ela absorve a "reunião semanal de indicadores" prevista na seção 12.1 — indicador entra pelo placar, não por relatório separado. QA de conversas continua como pauta quinzenal ou anexo.
 - **Regra de ouro:** compromisso assumido é público no placar; não cumpriu, diz na reunião e reprograma com data. Cadência que vira reunião de status morre em um mês.
 
 `[IMERSÃO OSCAR — acrescentar aqui: MCI validada por fase com os Y definidos, metas semanais das MDs calibradas, foto do placar e ata da cadência]`
@@ -622,9 +622,9 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 ### 13.4 Marca, canais e governança
 
 - Contatos oficiais únicos (telefone, e-mail, handle, domínio) e padronização em todos os canais.
-- Dono e acessos de site/redes; cadência atual de conteúdo; correção do institucional (imersão).
+- Dono e acessos de site/redes; cadência atual de conteúdo; correção do institucional (reunião de alinhamento com a diretoria).
 - Significado de "PECS do comercial"; leituras incertas das anotações de 11/12; acesso aos vídeos do Oscar e o que desenhar a partir deles.
-- Frequência/dia da imersão semanal; leitura correta das metas do plano do coordenador.
+- Frequência/dia da reunião de alinhamento semanal com a diretoria; leitura correta das metas do plano do coordenador.
 - Arquivos de logo/fonte e códigos de cor para produzir peça sem errar (ver anexo).
 
 `[IMERSÃO OSCAR — acrescentar aqui: cada incógnita respondida sai desta lista e entra na seção correspondente, com data]`
@@ -686,8 +686,8 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 - [ ] 30. **Playbook próprio** — o que transfere, o que adapta, o que criar; esqueleto em 12 capítulos e entrega v1 até 15/01/2027.
 - [ ] 31. **Site e redes — diagnóstico** — "Consulte-nos", formulário sem qualificação, blog parado, canais sem cadência.
 - [ ] 32. **Site e redes — correções** — preço aprovado, formulário qualificador, página de custo total, prova própria, padronização de contatos.
-- [ ] 33. **Governança** — imersão semanal com Oscar, reunião de indicadores, QA de conversas.
-- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas a definir em reunião), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot e reunião semanal de responsabilidade de 30 min, separada da imersão de decisão.
+- [ ] 33. **Governança** — reunião de alinhamento semanal com a diretoria, reunião de indicadores, QA de conversas.
+- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas a definir em reunião), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
 - [ ] 34. **Fila de decisão do sócio** — comissão, reserva, países/preços, número/API, HubSpot, SDR supervisora e demais itens.
 - [ ] 35. **Incógnitas do Passo 0** — lista consolidada do que ainda não sabemos, com o impacto de cada uma.
 - [ ] 36. **Riscos e guardrails** — nunca prometer rentabilidade/visto/financiamento; imóvel em Portugal não dá visto; prova da matriz não é prova da franquia.
@@ -742,11 +742,11 @@ Paleta nomeada nas pranchas, **sem códigos** (hex/CMYK/Pantone não constam no 
 
 ### Observações de layout (conflitos entre o manual e os materiais atuais)
 
-1. As pranchas trazem dados de outra configuração: cartão em nome de "Oscar Lima Neto, sócio-diretor", unidade "Lopes Praiamar", domínio mundi.lopes.com.br e e-mails @mundi.lopes.com.br; papel timbrado com dados da LPS Brasil (matriz). **Não copiar contato, nome ou unidade do manual para a apresentação** — usar só os dados atuais validados (Oscar Conti; lopesmundi.com.br; contatos oficiais a confirmar na imersão).
+1. As pranchas trazem dados de outra configuração: cartão em nome de "Oscar Lima Neto, sócio-diretor", unidade "Lopes Praiamar", domínio mundi.lopes.com.br e e-mails @mundi.lopes.com.br; papel timbrado com dados da LPS Brasil (matriz). **Não copiar contato, nome ou unidade do manual para a apresentação** — usar só os dados atuais validados (Oscar Conti; lopesmundi.com.br; contatos oficiais a confirmar na reunião de alinhamento com a diretoria).
 2. O Instagram de exemplo nas pranchas é o da matriz (@lopesimoveis), não o da unidade (@lopesmundi).
 3. As ilustrações mostram o mundo inteiro (França, Egito, Índia, China, Austrália…), bem além do catálogo real de hoje (Portugal + Itália). Em slide de produto/catálogo, evitar ilustração que sugira país que não está à venda; em capa/divisória, o território visual é da marca e pode ser usado.
 4. Sem códigos de cor, grade de construção nem regras escritas no manual, o layout deve se apoiar no que as pranchas mostram: vermelho dominante, branco de respiro, Lopes Sans forte nos títulos, acento de cor só em destaque.
 
 ---
 
-*Documento vivo — versão 1.0, 11/12/2026. Atualizar a cada imersão com o Oscar: decisão tomada entra na seção correspondente com data, incógnita respondida sai da seção 13, e o checklist da seção 14 é revisado antes de montar a apresentação.*
+*Documento vivo — versão 1.0, 11/12/2026. Atualizar a cada reunião de alinhamento com a diretoria: decisão tomada entra na seção correspondente com data, incógnita respondida sai da seção 13, e o checklist da seção 14 é revisado antes de montar a apresentação.*

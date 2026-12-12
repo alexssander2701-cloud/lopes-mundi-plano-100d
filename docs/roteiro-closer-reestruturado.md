@@ -1,6 +1,6 @@
-# Lopes Mundi — Roteiro Closer (fechador) reestruturado
+# Lopes Mundi — Roteiro Closer reestruturado
 
-**Versão:** 1.0 · 11/12/2026 · **Uso:** reunião consultiva por vídeo ou presencial · **Modelo aprovado:** SDR (qualificador) (IA no volume + humana supervisionando) qualifica e agenda; consultor entra somente na reunião, aprofunda o diagnóstico, apresenta curadoria, explica a esteira e pede a decisão. Até janeiro/2027, Alex conduz as reuniões; depois, Alex e os dois consultores.
+**Versão:** 1.0 · 11/12/2026 · **Uso:** reunião consultiva por vídeo ou presencial · **Modelo aprovado:** SDR (IA no volume + humana supervisionando) qualifica e agenda; consultor entra somente na reunião, aprofunda o diagnóstico, apresenta curadoria, explica a esteira e pede a decisão. Até janeiro/2027, Alex conduz as reuniões; depois, Alex e os dois consultores.
 
 > **Função do closer:** confirmar se o perfil e o perfil de compra levantados pelo SDR são reais, apresentar somente opções coerentes com esse diagnóstico, abrir todos os números e o caminho jurídico/operacional, tratar as objeções decisivas e sair com uma decisão ou próximo passo datado. Fechamento é consequência de diagnóstico, conta aberta e segurança — não pressão.
 
@@ -8,11 +8,11 @@
 
 ## 1. Regras da reunião
 
-1. **Não repetir o interrogatório do SDR.** Confirmar, aprofundar e corrigir o briefing (resumo); nunca fingir que ele não existe.
+1. **Não repetir o interrogatório do SDR.** Confirmar, aprofundar e corrigir o briefing; nunca fingir que ele não existe.
 2. **Curadoria, não catálogo.** Apresentar 2–3 opções no máximo, cada uma como hipótese ligada ao objetivo, com trade-offs explícitos.
 3. **Conta completa.** Preço, entrada, parcelas, custos de compra, câmbio do dia, custos recorrentes e remuneração da Lopes Mundi **[definir regra]** entram na conversa antes do pedido de decisão.
 4. **Nenhuma promessa indevida.** Não prometer rentabilidade, valorização, visto/residência, financiamento aprovado, desconto, disponibilidade ou data de entrega sem confirmação.
-5. **Imóvel não dá visto.** Em Portugal, o Golden Visa (visto) imobiliário acabou em outubro/2023. Caminho migratório é separado, sem promessa.
+5. **Imóvel não dá visto.** Em Portugal, o Golden Visa imobiliário acabou em outubro/2023. Caminho migratório é separado, sem promessa.
 6. **Preço e disponibilidade só validados.** Unidade, preço, condição e prazo precisam de dono e data de validade. Sem validação, não apresentar como fato.
 7. **Objeção é informação.** Método: **Ouvir → Explorar → Confirmar → Responder → Avançar**.
 8. **Toda reunião termina com próximo passo datado:** reserva, nova reunião com decisor, documentos/simulação complementar, retorno em data certa ou encerramento elegante.
@@ -33,7 +33,7 @@ Antes da reunião, revisar no HubSpot:
 - Orçamento completo: disponível hoje, reserva para custos, fluxo mensal, moeda e financiamento pretendido.
 - Prazo, gatilho, condição prévia e decisores.
 - Experiência/comparação, medo principal, objeções e critério de decisão.
-- Score (pontuação) por componente e produto/direção indicada pelo SDR.
+- Score por componente e produto/direção indicada pelo SDR.
 - O que foi prometido/enviado antes — material, simulação-tipo, horários e expectativas.
 
 Se faltar informação essencial, pedir complemento ao SDR antes da reunião ou abrir a reunião confirmando apenas o ponto faltante. Não transformar a reunião em nova qualificação do zero.
@@ -43,7 +43,7 @@ Se faltar informação essencial, pedir complemento ao SDR antes da reunião ou 
 Para cada opção, preparar:
 
 - Por que combina com objetivo, país/região, uso e fluxo do cliente.
-- Trade-off principal: localização × tamanho, pronto × planta, ticket (valor) × liquidez, uso × renda, preço × reforma.
+- Trade-off principal: localização × tamanho, pronto × planta, ticket × liquidez, uso × renda, preço × reforma.
 - Preço e disponibilidade validados, com data da validação.
 - Plano de pagamento por etapa e datas estimadas, sem prometer entrega.
 - Custos de compra e custos recorrentes estimados por país.
@@ -81,7 +81,7 @@ EUA só entra como produto apresentado se houver oferta real confirmada **[defin
 
 - Link testado, câmera/áudio, apresentação/simulação aberta e documentos de apoio separados.
 - Mapa, planta, fotos/vídeo e andamento de obra somente se forem atuais e autorizados.
-- Esteira do país, checklist (lista) documental e ficha de reserva **[definir]** à mão.
+- Esteira do país, checklist documental e ficha de reserva **[definir]** à mão.
 - Nada de case, prova social ou número institucional sem fonte, autorização, dono e validade.
 
 ---
@@ -257,7 +257,7 @@ Explicar somente o país da opção escolhida, em linguagem simples, com respons
 - **Compro:** passaporte e origem de fundos; offer/Purchase Agreement; earnest money típico de 1–3% em escrow; contingências conforme contrato. Estrutura em nome próprio × LLC (empresa) exige advogado/CPA antes do contrato.
 - **Pago:** wire (transferência) para escrow com confirmação antifraude das instruções; planta pode exigir depósitos relevantes antes do closing (fechamento); foreign national loan pode existir com entrada típica de 25–40%, sem garantia.
 - **Escrituro:** closing, deed (escritura) registrado no County, title policy e settlement (liquidação) statement.
-- **Acesso/uso:** HOA (condomínio), property tax (imposto), seguro/flood, gestão e regras de short-term variam por endereço e precisam de confirmação.
+- **Acesso/uso:** HOA (condomínio), property tax, seguro/flood, gestão e regras de short-term variam por endereço e precisam de confirmação.
 - **Alertas:** FIRPTA (retenção) pode reter 15% do preço bruto na venda como antecipação; estate tax (herança) tem isenção de apenas US$ 60 mil para não residente — alerta obrigatório e encaminhamento especializado.
 
 ### 7.4 Dinheiro saindo do Brasil
@@ -396,7 +396,7 @@ Não receber valor em conta pessoal, não prometer devolução sem regra escrita
 
 ---
 
-## 10. Pós-reunião, follow-up (acompanhamento) e passagem para a esteira
+## 10. Pós-reunião, follow-up e passagem para a esteira
 
 ### 10.1 Registro imediato no HubSpot
 

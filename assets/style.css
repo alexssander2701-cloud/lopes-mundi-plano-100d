@@ -93,7 +93,7 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
 .card h3{margin-bottom:.5rem}
 .card p{color:var(--muted);line-height:1.55}
 .chips{display:flex;flex-wrap:wrap;gap:.6rem;max-width:950px}
-.chips span{border:1.5px solid var(--red);color:var(--red-dark);border-radius:999px;padding:.5rem 1rem;font-weight:600}
+.chips>span{border:1.5px solid var(--red);color:var(--red-dark);border-radius:999px;padding:.5rem 1rem;font-weight:600}
 .checks{list-style:none;max-width:900px}
 .checks li{padding:.55rem 0 .55rem 2rem;position:relative;font-size:clamp(1rem,1.9vw,1.25rem);line-height:1.45}
 .checks li::before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:800}
@@ -185,10 +185,10 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
   letter-spacing:.1em;text-transform:uppercase;color:var(--red);background:#fff;
   border:1.5px solid var(--red);border-radius:999px;padding:.22rem .6rem;pointer-events:none;white-space:nowrap}
 .front .explain-hint{color:#fff;border-color:#fff;background:transparent}
-.fstep.explainable,.chips span.explainable{position:relative}
-.fstep .explain-hint,.chips span .explain-hint{position:static;display:block;margin-top:.55rem;
+.fstep.explainable,.chips>span.explainable{position:relative}
+.fstep .explain-hint,.chips>span .explain-hint{position:static;display:block;margin-top:.55rem;
   font-size:.6rem;text-align:center}
-.chips span.explainable{padding-bottom:.55rem}
+.chips>span.explainable{padding-bottom:.55rem}
 .cuts .explain-hint{position:static;justify-self:end}
 .explain-hint.after{position:static;display:inline-block;margin-top:.7rem;align-self:flex-end}
 .tbl.explainable:hover{box-shadow:0 0 0 2px var(--red)}
@@ -247,7 +247,7 @@ h2.mid{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:2.1rem;letter-spacing:-.
 .checks li{padding:.7rem 0 .7rem 2.1rem}
 .note{margin-top:2rem;font-size:1.02rem}
 .chips{gap:.7rem}
-.chips span{padding:.62rem 1.15rem}
+.chips>span{padding:.62rem 1.15rem}
 .tbl th,.tbl td{padding:.95rem 1.1rem}
 .transition{border-left:12px solid var(--red)}
 .transition h2{margin-top:.6rem}
@@ -325,10 +325,10 @@ h2.mid{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:2.1rem;letter-spacing:-.
 .flow .fstep.hot{background:linear-gradient(160deg,#E02626,var(--red-dark));border-color:var(--red-dark)}
 .farrow{color:#C9A9A4}
 /* chips e checks */
-.chips span{background:var(--tint-rose)}
-.chips span:nth-child(4n+2){border-color:var(--acc-slate);color:var(--acc-slate);background:var(--tint-slate)}
-.chips span:nth-child(4n+3){border-color:var(--acc-sand);color:var(--acc-sand);background:var(--tint-sand)}
-.chips span:nth-child(4n+4){border-color:var(--acc-sage);color:var(--acc-sage);background:var(--tint-sage)}
+.chips>span{background:var(--tint-rose)}
+.chips>span:nth-child(4n+2){border-color:var(--acc-slate);color:var(--acc-slate);background:var(--tint-slate)}
+.chips>span:nth-child(4n+3){border-color:var(--acc-sand);color:var(--acc-sand);background:var(--tint-sand)}
+.chips>span:nth-child(4n+4){border-color:var(--acc-sage);color:var(--acc-sage);background:var(--tint-sage)}
 .checks li:nth-child(4n+2)::before{color:var(--acc-slate)}
 .checks li:nth-child(4n+3)::before{color:var(--acc-sand)}
 .checks li:nth-child(4n+4)::before{color:var(--acc-sage)}
@@ -367,7 +367,7 @@ h2.iros-title{margin-bottom:.9rem}
 .iros-axes .card:nth-child(2) h3{color:var(--acc-slate)}
 
 /* Explicação em português de termo em inglês: discreta, menor que o termo */
-.en-gloss{font-size:.8em;font-weight:400;opacity:.72;white-space:nowrap}
+.en-gloss{font-size:.86em;font-weight:400;opacity:.72;white-space:nowrap;border:0;background:none;padding:0}
 
 /* Glossário técnico (apêndice): dicionário em duas colunas, tints do sistema */
 .gloss-slide h2.mid{margin-bottom:1.4rem}
@@ -398,7 +398,7 @@ h2.iros-title{margin-bottom:.9rem}
 /* Blocos clicáveis 12/12: retângulo inteiro clicável, sem caixinha interna.
    Hover acende (eleva + sombra + tint mais vivo); seta discreta indica
    interatividade também no toque, onde não há hover. */
-.chips span{border-radius:14px}
+.chips>span{border-radius:14px}
 .explainable{position:relative;cursor:pointer;
   transition:transform .18s ease,box-shadow .18s ease,filter .18s ease,border-color .18s ease}
 .card.explainable{padding:1.5rem 2.3rem 1.5rem 1.5rem}
@@ -408,13 +408,13 @@ h2.iros-title{margin-bottom:.9rem}
 .hardcuts.explainable{padding:1rem 2.4rem 1rem 1.3rem}
 .cuts.explainable{border-radius:14px}
 .row.explainable{border-radius:12px;padding:1.15rem 2.4rem 1.15rem .9rem;margin-inline:-.9rem}
-.chips span.explainable{display:inline-flex;align-items:center;min-height:54px;
+.chips>span.explainable{display:inline-flex;align-items:center;min-height:54px;
   padding:.8rem 2.1rem .8rem 1.15rem}
 .explainable::after{content:"›";position:absolute;top:.45rem;right:.85rem;
   font-size:1.45rem;line-height:1;font-weight:800;color:var(--red);opacity:.45;
   pointer-events:none;transition:opacity .18s ease,transform .18s ease}
 .row.explainable::after{top:50%;transform:translateY(-50%)}
-.chips span.explainable::after{top:50%;transform:translateY(-54%)}
+.chips>span.explainable::after{top:50%;transform:translateY(-54%)}
 .front.explainable::after,.fstep.hot.explainable::after{color:#fff}
 .tbl.explainable::after{content:none}
 .explainable:hover{transform:translateY(-3px);
@@ -422,7 +422,7 @@ h2.iros-title{margin-bottom:.9rem}
   filter:brightness(1.04) saturate(1.14)}
 .row.explainable:hover{background:var(--tint-rose)}
 .explainable:hover::after{opacity:1}
-.row.explainable:hover::after,.chips span.explainable:hover::after{transform:translateY(-50%) translateX(2px)}
+.row.explainable:hover::after,.chips>span.explainable:hover::after{transform:translateY(-50%) translateX(2px)}
 .explainable:active{transform:translateY(-1px) scale(.995)}
 .explainable:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;
   box-shadow:0 12px 26px rgba(20,20,20,.16),0 0 0 2px var(--red)}

@@ -1,10 +1,10 @@
 # Lopes Mundi — Atendimento consultivo no WhatsApp com agente de IA
 
-**Desenho pronto para implantar · 11/12/2026 · Frente A (base de leads (contatos) não atendidos) + lead (contato) novo**
-Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti. CRM (sistema): HubSpot (base já está lá).
+**Desenho pronto para implantar · 11/12/2026 · Frente A (base de leads não atendidos) + lead novo**
+Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti. CRM: HubSpot (base já está lá).
 Reuniões: Alex sozinho até os 2 consultores chegarem em janeiro/2027 — a capacidade dele dimensiona o ritmo.
 
-> **Modelo (decisão do Alex, 11/12/2026):** agente de IA no volume + SDR (qualificador) humana supervisionando e assumindo atendimento prioritário; consultor entra só na reunião. IA qualifica e agenda; humano fecha. Nada de automação não oficial (QR em número comum) — risco de banimento do número da empresa.
+> **Modelo (decisão do Alex, 11/12/2026):** agente de IA no volume + SDR humana supervisionando e assumindo atendimento prioritário; consultor entra só na reunião. IA qualifica e agenda; humano fecha. Nada de automação não oficial (QR em número comum) — risco de banimento do número da empresa.
 
 ---
 
@@ -26,7 +26,7 @@ Fonte: lopesmundi.com.br (home + página /imoveis, página 1 de 2 — 30 imóvei
 | Bonsant | Lisboa (Campolide) | T2–T3 | 83–126 m² | T2 a partir de **€ 770.000**; T3 Consulte-nos |
 | **Alameda das Cavadas** (destaque da home) | Rio Tinto, Gondomar (Grande Porto) | Apto 42 m² c/ sacada | 42 m² | **€ 175.000**, entrada € 8.750 (5%), fluxo 5/10/10/5 + 30 parcelas de € 1.750 + 40% na escritura (financiamento possível) |
 
-Leitura comercial: Portugal é o produto de ticket (valor) médio/alto e fluxo parcelado na planta. Só dois preços são públicos (€ 175 mil e € 770 mil) — **o agente não tem preço para citar nas outras 20 unidades**; trabalha com faixa de entrada/fluxo apenas onde houver número aprovado com dono e validade (regra anti-placeholder da análise dos roteiros). O roteiro SDR atual cobre só Grande Porto (Alameda das Cavadas e Jardim das Flores, este último não localizado na página 1 do site).
+Leitura comercial: Portugal é o produto de ticket médio/alto e fluxo parcelado na planta. Só dois preços são públicos (€ 175 mil e € 770 mil) — **o agente não tem preço para citar nas outras 20 unidades**; trabalha com faixa de entrada/fluxo apenas onde houver número aprovado com dono e validade (regra anti-placeholder da análise dos roteiros). O roteiro SDR atual cobre só Grande Porto (Alameda das Cavadas e Jardim das Flores, este último não localizado na página 1 do site).
 
 ### 1.2 Itália — 8 dos 30 imóveis, todos com preço (Sicília e Calábria)
 
@@ -60,7 +60,7 @@ Persona principal + secundária (cliente real mistura). Orçamento sempre **comp
 |---|---|---|---|---|---|---|
 | 1 | **Investidor renda em euro** | Aluguel em moeda forte, gestão à distância | € 150 mil+ (entrada + fluxo) | Portugal planta (Alameda das Cavadas e similares) | Fluxo parcelado sem juros na obra, simulação completa, gestão de arrendamento | Espera rentabilidade garantida/percentual prometido; precisa da renda já no mês 1 |
 | 2 | **Patrimônio / plano B** | Proteção em euro, diversificação, uso ocasional, legado | € 100–800 mil | Portugal (Porto, Aveiro, Coimbra, Setúbal, Lisboa) conforme faixa | Patrimônio fora do real com processo acompanhado até a escritura | Quer liquidez imediata; não aceita custo de manter |
-| 3 | **Mudança / moradia futura** | Morar fora em prazo definido | € 175 mil+ | Portugal cidade de moradia (Porto/Grande Porto, Aveiro, Coimbra, Setúbal) | Escolha por qualidade de vida + esteira completa; caminho migratório à parte com Gioppo & Conti | Objetivo real é o visto via imóvel (não dá — Golden Visa (visto) imobiliário acabou em 2023); prazo de mudança incompatível com obra |
+| 3 | **Mudança / moradia futura** | Morar fora em prazo definido | € 175 mil+ | Portugal cidade de moradia (Porto/Grande Porto, Aveiro, Coimbra, Setúbal) | Escolha por qualidade de vida + esteira completa; caminho migratório à parte com Gioppo & Conti | Objetivo real é o visto via imóvel (não dá — Golden Visa imobiliário acabou em 2023); prazo de mudança incompatível com obra |
 | 4 | **Entrada em euro (ticket baixo)** | Primeiro imóvel fora, pouco capital, uso/renda futura | € 30–90 mil à vista + reforma | Itália Sicília/Calábria (€ 27–74 mil) | Entrar em euro com ticket acessível, conta aberta de custos e reforma | Não tem reserva para reforma/custos; espera liquidez de capital europeia; quer renda alta imediata |
 | 5 | **Estudante / base familiar** | Base para estudo próprio ou de filho | € 100–300 mil | Coimbra (Heritage) / Porto / Lisboa conforme universidade | Moradia + patrimônio, aluguel nos períodos vagos | Curso começa antes da entrega da obra e não aceita pronto/alternativa |
 | 6 | **Cliente Gioppo & Conti** | Cidadania em andamento + imóvel como complemento | Variado | Conforme objetivo (1–5), com registro da intenção migratória | Uma casa só: jurídico da cidadania + imóvel, sem promessa cruzada | Acredita que comprar acelera/garante cidadania ou visto |
@@ -86,7 +86,7 @@ Persona principal + secundária (cliente real mistura). Orçamento sempre **comp
 - Uma pergunta por vez; nunca perguntar o que o lead já informou (ler o card do HubSpot antes).
 - Consultivo premium: sem "rapidinho", sem urgência inventada, sem despejar catálogo.
 - Objeção: IA acolhe com 1 frase de ponte, registra e agenda (playbook de objeções, etiquetas [SDR/IA] × [SDR ponte → Consultor] × [Consultor]).
-- **Cadência (decisão de 11/12/2026, substituindo a anterior): até 3 tentativas de ligação por dia, em janelas diferentes** (manhã/tarde/fim de tarde; não atender não é recusa; se atender ocupado, reagendar ou tentar novamente no mesmo dia), até o contato ser estabelecido ou a recusa ser manifestada, + WhatsApp moderado de 1–2 mensagens/dia com identificação e saída fácil. Guardrail: o número é o único comercial e está sem API (integração) oficial — denúncia ou bloqueio compromete a operação; por isso, a persistência fica nas ligações e o WhatsApp permanece moderado. Recusa explícita/opt-out encerra o contato imediatamente, com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de 10 dias úteis; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos.
+- **Cadência (decisão de 11/12/2026, substituindo a anterior): até 3 tentativas de ligação por dia, em janelas diferentes** (manhã/tarde/fim de tarde; não atender não é recusa; se atender ocupado, reagendar ou tentar novamente no mesmo dia), até o contato ser estabelecido ou a recusa ser manifestada, + WhatsApp moderado de 1–2 mensagens/dia com identificação e saída fácil. Guardrail: o número é o único comercial e está sem API oficial — denúncia ou bloqueio compromete a operação; por isso, a persistência fica nas ligações e o WhatsApp permanece moderado. Recusa explícita/opt-out encerra o contato imediatamente, com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de 10 dias úteis; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos.
 - Opt-out (recusa) executado na hora, supressão central no HubSpot valendo para IA, SDR e consultores.
 
 ### 3.2 Etapa 0 — Preparação da base (antes do primeiro toque)
@@ -94,11 +94,11 @@ Persona principal + secundária (cliente real mistura). Orçamento sempre **comp
 1. **Higienização no HubSpot:** deduplicar, validar telefone (formato +55, WhatsApp ativo), separar Lopes Mundi × Gioppo & Conti, registrar origem e data do consentimento (impulsionamento em redes sociais) por lead. Lead sem origem/consentimento registrado não entra no lote.
 2. **Segmentação por recência e sinal:** (a) quem pediu informação de empreendimento/país específico; (b) quem só clicou no anúncio genérico; (c) base Gioppo com cidadania em andamento. Lotes começam por (a), mais recentes primeiro.
 3. **Supressão prévia:** quem já pediu remoção, já é cliente em atendimento ativo ou já tem reunião — fora do lote.
-4. **Template (modelo) aprovado na Meta** para a abertura (fora da janela de 24h só template; conversa livre só dentro da janela que a resposta do lead abre).
+4. **Template aprovado na Meta** para a abertura (fora da janela de 24h só template; conversa livre só dentro da janela que a resposta do lead abre).
 
 ### 3.3 Etapa 1 — Reativação (abertura)
 
-Template de marketing (divulgação)/utilidade aprovado, com identificação, origem, reconhecimento da demora e saída fácil (roteiro completo no §6). Quem responde abre a janela de 24h e cai na qualificação. Quem pede SAIR é suprimido e confirmado em uma frase. Silêncio não é recusa: segue o ciclo intensivo de 10 dias úteis (até 3 tentativas de ligação/dia em janelas diferentes + 1–2 WhatsApp/dia, cada toque com motivo novo — pergunta binária, informação real de disponibilidade/condição — e saída fácil sempre visível). Recusa explícita/opt-out encerra na hora.
+Template de marketing/utilidade aprovado, com identificação, origem, reconhecimento da demora e saída fácil (roteiro completo no §6). Quem responde abre a janela de 24h e cai na qualificação. Quem pede SAIR é suprimido e confirmado em uma frase. Silêncio não é recusa: segue o ciclo intensivo de 10 dias úteis (até 3 tentativas de ligação/dia em janelas diferentes + 1–2 WhatsApp/dia, cada toque com motivo novo — pergunta binária, informação real de disponibilidade/condição — e saída fácil sempre visível). Recusa explícita/opt-out encerra na hora.
 
 Lead novo (impulsionamento ativo) não espera lote: **primeiro toque em até 5 minutos** em horário comercial; fora de horário, a IA responde na hora e qualifica — velocidade é o indicador que a rotina atual erra (lead novo em 4º lugar).
 
@@ -113,7 +113,7 @@ Lead novo (impulsionamento ativo) não espera lote: **primeiro toque em até 5 m
 7. **Decisores** — quem decide junto; decisor entra na reunião ou há compromisso de levar a simulação.
 8. **Triagem fiscal/origem (nível raso)** — residência fiscal, recursos no Brasil ou fora; sem consultoria, só viabilidade e prazo.
 
-### 3.5 Score (pontuação) de qualificação e cortes
+### 3.5 Score de qualificação e cortes
 
 Score 0–100 calculado pelo agente a cada resposta, registrado no HubSpot:
 
@@ -135,17 +135,17 @@ Score 0–100 calculado pelo agente a cada resposta, registrado no HubSpot:
 
 - Só para score ≥ 70 (ou 60–69 com prazo ≤ 30 dias e decisor presente — exceção registrada).
 - Duas opções concretas de horário, duração padrão única **[definir: 45–60 min consultiva — hoje os documentos divergem entre 30 e 60]** , vídeo, pauta declarada: simulação completa em euro e real, custos totais, esteira da compra e conta aberta de como a Lopes Mundi é remunerada.
-- Convite padronizado com link do card do HubSpot; briefing (resumo) único gerado pelo agente (persona, objetivo, país, orçamento completo, prazo, decisores, objeções levantadas nas palavras do cliente, score).
+- Convite padronizado com link do card do HubSpot; briefing único gerado pelo agente (persona, objetivo, país, orçamento completo, prazo, decisores, objeções levantadas nas palavras do cliente, score).
 - Sem vaga na agenda (Alex sozinho): entra na **fila priorizada por score** com expectativa honesta de prazo e nutrição ativa — nunca promessa de horário que não existe (§4).
 
 ### 3.7 Etapa 4 — Confirmação anti-no-show
 
-Rotina do playbook SDR, com a contradição resolvida assim: confirmação na véspera (reunião de manhã) ou na manhã (reunião à tarde); link 30 min antes; **sem confirmação, o horário é mantido e o consultor entra** — não liberar automaticamente (o custo de um consultor esperando 10 min é menor que o de perder o cliente que só não viu a mensagem); reagendamento em 1 toque, sem culpa. No-show (falta) → cadência curta de recuperação (3 toques em 7 dias, cada um com informação nova) e re-score.
+Rotina do playbook SDR, com a contradição resolvida assim: confirmação na véspera (reunião de manhã) ou na manhã (reunião à tarde); link 30 min antes; **sem confirmação, o horário é mantido e o consultor entra** — não liberar automaticamente (o custo de um consultor esperando 10 min é menor que o de perder o cliente que só não viu a mensagem); reagendamento em 1 toque, sem culpa. No-show → cadência curta de recuperação (3 toques em 7 dias, cada um com informação nova) e re-score.
 
-### 3.8 Etapa 5 — Follow-up (acompanhamento) e nutrição
+### 3.8 Etapa 5 — Follow-up e nutrição
 
 - Qualificado sem reunião (fila ou prazo): toque a cada 7–10 dias com informação nova real (disponibilidade, condição, conteúdo da esteira, câmbio do dia na simulação) — nunca "viu minha mensagem?".
-- Pós-reunião: cadência do consultor (5 contatos/7 dias com informação nova, roteiro closer (fechador)); IA só executa lembrete/documento a pedido do consultor.
+- Pós-reunião: cadência do consultor (5 contatos/7 dias com informação nova, roteiro closer); IA só executa lembrete/documento a pedido do consultor.
 - Nutrição longa (45–69 e desqualificados por prazo): mensal/trimestral com consentimento, sempre com saída fácil.
 
 ### 3.9 Handoff (passagem) para humano — quando a IA para
@@ -223,7 +223,7 @@ Premissas explícitas (calibrar com o piloto; são estimativas de desenho, não 
 - Nada de automação não oficial (Evolution API/QR) no número da empresa nem em número pessoal de vendedor.
 - Janela de 24h: fora dela, só template aprovado; dentro dela (lead respondeu), conversa livre conduzida pelo agente.
 
-### 5.2 Templates (modelos) para aprovação na Meta (categoria e variáveis)
+### 5.2 Templates para aprovação na Meta (categoria e variáveis)
 
 | Template | Uso | Variáveis |
 |---|---|---|
@@ -249,7 +249,7 @@ Todos com opt-out claro onde couber e sem promessa de rentabilidade/visto/financ
 1. Playbook de objeções (45 objeções, etiquetas de responsabilidade) — `playbook-objecoes.md`.
 2. Esteira de compra por país (como compra/paga/escritura/acessa, custos, prazos) — `esteira-compra-imovel-exterior.md`; respostas curtas e seguras da seção 6 de cada país.
 3. Catálogo aprovado com preço/disponibilidade **com dono e data de validade** (§1; hoje só Itália + 2 unidades de Portugal têm preço público).
-4. Roteiros de qualificação e cadência corrigidos (análise dos playbooks (manuais), §2) e este documento (ICP, score, fluxo).
+4. Roteiros de qualificação e cadência corrigidos (análise dos playbooks, §2) e este documento (ICP, score, fluxo).
 5. Institucional corrigido (prova da rede × prova da franquia separadas) — pendente da reunião de alinhamento com a diretoria; até lá, o agente não cita número institucional além do que está no site com fonte.
 
 Atualização: qualquer número novo (preço, condição, disponibilidade) só entra com dono + validade; conversa real revisada semanalmente vira ajuste de roteiro (QA).

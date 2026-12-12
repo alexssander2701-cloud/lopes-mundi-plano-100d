@@ -6,7 +6,7 @@ Responde às quatro perguntas que fecham a venda: **Como compro? Como pago? Como
 
 > **Regras inegociáveis do discurso de venda**
 > - Nunca prometer rentabilidade, valorização, visto/residência ou financiamento garantido.
-> - Comprar imóvel **não dá visto** em nenhum dos três países. Em Portugal, o Golden Visa (visto) imobiliário acabou em outubro/2023. Nos EUA, EB-5 é investimento em empresa, não compra de imóvel.
+> - Comprar imóvel **não dá visto** em nenhum dos três países. Em Portugal, o Golden Visa imobiliário acabou em outubro/2023. Nos EUA, EB-5 é investimento em empresa, não compra de imóvel.
 > - Onde o documento diz **"confirmar com parceiro local"**, o consultor não afirma ao cliente antes da confirmação (advogado/notário, banco, construtora, HOA (condomínio)/condado).
 > - Este documento é informação operacional, não aconselhamento jurídico/fiscal. Caso concreto se valida com advogado/contador nos dois países.
 
@@ -22,7 +22,7 @@ Responde às quatro perguntas que fecham a venda: **Como compro? Como pago? Como
 | Escritura | Escritura pública/Casa Pronta + registo predial | Rogito no notaio + trascrizione | Closing (fechamento) + deed (escritura) registrado no County + title policy |
 | Prazo compromisso → chaves | 4–12 semanas (com crédito, aprovação 1–3 meses) | À vista 2–4 meses; com financiamento 3–5 meses | À vista 10–21 dias; financiado 30–45 dias |
 | Comprar sem viajar | Sim, procuração apostilada | Sim, procura speciale | Em geral sim, assinatura eletrônica/RON (confirmar lender/title) |
-| Custo recorrente principal | IMI 0,3–0,45%/ano s/ VPT | IMU 0,76–1,06% (2ª casa) + TARI | Property tax (imposto) ~0,8–2,2%/ano + HOA + seguro |
+| Custo recorrente principal | IMI 0,3–0,45%/ano s/ VPT | IMU 0,76–1,06% (2ª casa) + TARI | Property tax ~0,8–2,2%/ano + HOA + seguro |
 | Imposto sobre aluguel (local) | IRS 25% s/ renda líquida | Cedolare secca 21% (26% no 2º imóvel de temporada) | 30% s/ bruto, ou líquido via 1040-NR com ITIN |
 | Alerta maior | IMT 7,5% novo invalida simulação antiga; AL com zonas de contenção | Prima casa não vale p/ não residente; conformidade urbanística ≠ cadastral | Estate tax (herança): isenção de só US$ 60 mil p/ não residente; FIRPTA (retenção) retém 15% do preço na venda |
 
@@ -497,7 +497,7 @@ Benefício (registro 2% ou IVA 4%) exige, entre outros: imóvel não-luxo (fora 
 
 > **Regra de uso:** responder com segurança, sem prometer rentabilidade, valorização, visto/green card ou financiamento garantido. Onde variar por estado, condado, HOA, banco ou perfil: **“confirmar com parceiro local”** (realtor licenciado no estado, title/escrow company, attorney e CPA nos EUA). Este documento não é aconselhamento jurídico/fiscal.
 
-> **Alerta central — visto:** Comprar imóvel nos EUA **não dá visto, residência permanente nem green card (residência)**, e não autoriza morar/trabalhar lá. EB-5 é outro programa: investimento em empresa nova que cria ≥10 empregos full-time — US$ 1.050.000, ou US$ 800.000 em Targeted Employment Area/infraestrutura (valores USCIS vigentes em 2026; ajuste por inflação previsto a partir de 01/01/2027). Comprar casa para uso próprio, isoladamente, não é EB-5. Fonte: USCIS via Haute Living, atualizado 19/11/2026; Repit, checado 05/12/2026 contra USCIS.
+> **Alerta central — visto:** Comprar imóvel nos EUA **não dá visto, residência permanente nem green card**, e não autoriza morar/trabalhar lá. EB-5 é outro programa: investimento em empresa nova que cria ≥10 empregos full-time — US$ 1.050.000, ou US$ 800.000 em Targeted Employment Area/infraestrutura (valores USCIS vigentes em 2026; ajuste por inflação previsto a partir de 01/01/2027). Comprar casa para uso próprio, isoladamente, não é EB-5. Fonte: USCIS via Haute Living, atualizado 19/11/2026; Repit, checado 05/12/2026 contra USCIS.
 
 ---
 
@@ -508,7 +508,7 @@ Benefício (registro 2% ou IVA 4%) exige, entre outros: imóvel não-luxo (fora 
 - Documento-base: **passaporte válido**. À vista: passaporte + prova de fundos (proof of funds) + origem dos recursos. Financiado: somam-se documentos do banco (abaixo).
 - **SSN:** brasileiro não residente normalmente não tem e **não precisa para comprar/ser dono**.
 - **ITIN (Individual Taxpayer Identification Number, IRS Form W-7):** número fiscal, **não é visto nem autorização de trabalho**. **Não é exigido só para ter o título** na compra à vista. Passa a ser necessário/prático quando: (a) vai alugar e eleger tributação sobre renda líquida (Form W-8ECI + 1040-NR); (b) vai vender e tratar FIRPTA/redução/reembolso; (c) alguns programas de financiamento ITIN-loan (perfil diferente: quem já tem ITIN/renda nos EUA); (d) abrir certas contas/serviços que peçam TIN — varia. Não prometer prazo de emissão; planejar antes do aluguel/venda.
-- Fontes: Taxes for Expats, atualizado 09/10/2026; Miami Real Group/NAR 2025; AD Mortgage (financiamento), dez/2026 (48% dos compradores estrangeiros pagaram à vista, abr/2025–mar/2026, NAR).
+- Fontes: Taxes for Expats, atualizado 09/10/2026; Miami Real Group/NAR 2025; AD Mortgage, dez/2026 (48% dos compradores estrangeiros pagaram à vista, abr/2025–mar/2026, NAR).
 
 ### 1.2 Nome próprio vs LLC (empresa) — não recomendar sem advogado/CPA
 |  | Nome próprio | LLC de um sócio (single-member) |
@@ -540,11 +540,11 @@ Estruturas com corporation estrangeira/blocker podem mudar estate tax, mas criam
 - **Escrow/title company:** terceiro neutro que guarda depósito, pesquisa título, prepara settlement (liquidação), recebe wires, paga vendedor/banco/impostos, registra deed/mortgage e emite title insurance. Não é “cartório” brasileiro nem substitui advogado do comprador.
 - **Prazos típicos contrato→closing:** financiado **30–45 dias** (podendo ir a 60); à vista, frequentemente **10–21 dias** se título limpo. Não é garantia: banco, título, HOA e wire internacional podem alongar. Fontes: Quill TC 2026; NowTB Flórida 2026; Kelley Grant Law 2026; Freddie Mac citado 2026.
 
-### 1.5 Realtor (corretor) e attorney (advogado) — varia por estado
+### 1.5 Realtor e attorney — varia por estado
 - **Attorney states** (~14; ex.: NY, MA, GA, SC, NC, CT): attorney conduz/supervisiona o closing por lei/costume forte.
 - **Title-company states** (22; inclui **Flórida**, TX, CO, OH): title company conduz; attorney é opcional — mas recomendável para estrangeiro, LLC, contrato de incorporadora, imóvel de maior valor ou qualquer cláusula fora do padrão. No sul da Flórida, closing attorney é costume frequente, não exigência estadual.
 - **Escrow states** (ex.: CA, AZ, OR, NV): escrow officer neutro conduz.
-- Realtor: licenciado no estado do imóvel, representa comprador ou vendedor conforme acordo; comissão negociável (desde 2024, compensação do buyer’s broker (corretor) é negociada separadamente e deve constar em acordo). Confirmar quem paga o quê **no contrato**, nunca presumir.
+- Realtor: licenciado no estado do imóvel, representa comprador ou vendedor conforme acordo; comissão negociável (desde 2024, compensação do buyer’s broker é negociada separadamente e deve constar em acordo). Confirmar quem paga o quê **no contrato**, nunca presumir.
 
 ### 1.6 Comprar sem viajar? Sim, em geral — com confirmação prévia
 - **Assinatura eletrônica** do contrato/aditivos: usual.

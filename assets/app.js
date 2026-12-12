@@ -145,7 +145,7 @@ exOverlay.addEventListener('click',e=>{if(e.target===exOverlay)closeExplain();})
 
 // Exceção de clareza: só termos técnicos menos comuns ganham uma palavra
 // em português entre parênteses. Termos do dia a dia ficam sem explicação;
-// o glossário técnico do apêndice cobre todos.
+// os demais termos são explicados ao longo da apresentação.
 const EN_GLOSS=[
  ['earnest money','sinal'],['estate tax','herança'],
  ['handoff','passagem'],['show-up','comparecimento'],

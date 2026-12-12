@@ -435,3 +435,34 @@ h2.iros-title{margin-bottom:.9rem}
   .explainable{box-shadow:none!important;transform:none!important;filter:none!important}
   .explainable::after{content:none!important}
 }
+
+/* Modelo de placar semanal: MCI no topo, MDs por função, semáforo */
+.scoreboard{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;
+  box-shadow:0 10px 30px rgba(20,20,20,.07)}
+.sb-mci{position:relative;background:linear-gradient(120deg,var(--tint-rose),var(--tint-sand));
+  padding:1.15rem 1.5rem;border-bottom:3px solid var(--red)}
+.sb-tag{display:block;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red-dark)}
+.sb-mci p{font-size:clamp(1.15rem,2.2vw,1.5rem);font-weight:600;margin-top:.3rem;max-width:52ch}
+.sb-mci em{color:var(--muted);font-weight:500}
+.sb-example{position:absolute;top:1rem;right:2.6rem;font-size:.72rem;font-weight:800;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--acc-sand);border:1.5px dashed var(--acc-sand);
+  border-radius:999px;padding:.28rem .7rem;background:rgba(255,255,255,.65)}
+.sb-tbl{width:100%;border-collapse:collapse;font-size:clamp(.95rem,1.6vw,1.08rem)}
+.sb-tbl th{background:var(--ink);color:#fff;text-align:left;padding:.7rem 1rem;font-size:.82rem;
+  letter-spacing:.08em;text-transform:uppercase}
+.sb-tbl td{padding:.72rem 1rem;border-bottom:1px solid var(--line);vertical-align:middle}
+.sb-tbl td:nth-child(3),.sb-tbl td:nth-child(4){text-align:center;font-weight:700;font-size:1.12em}
+.sb-tbl th:nth-child(3),.sb-tbl th:nth-child(4){text-align:center}
+.sb-tbl td:last-child{font-weight:800;white-space:nowrap}
+.sb-sdr td:first-child{background:var(--tint-rose);color:var(--acc-rose)}
+.sb-cons td:first-child{background:var(--tint-slate);color:var(--acc-slate)}
+.sb-coord td:first-child{background:var(--tint-sage);color:var(--acc-sage)}
+.sb-tbl tbody tr:nth-child(even) td:not(:first-child){background:#FCF6F1}
+.sem{display:inline-block;width:.85em;height:.85em;border-radius:50%;margin-right:.5em;vertical-align:-.08em}
+.sem.go{background:#2E7D52}.sem.mid{background:#E8A13A}.sem.no{background:var(--red)}
+.sb-foot{padding:.8rem 1.5rem;color:var(--muted);font-size:.86rem;background:var(--soft)}
+@media(max-width:760px){
+  .sb-example{position:static;display:inline-block;margin-top:.6rem}
+  .sb-tbl th,.sb-tbl td{padding:.55rem .5rem}
+}
+@media print{.scoreboard{box-shadow:none}}

@@ -529,3 +529,19 @@ h2.iros-title{margin-bottom:.9rem}
   .final-grid{margin-top:1.2rem}.final-item{padding:1rem}
   .final-ask{margin-top:.9rem;padding:1rem 1.25rem}.final-foot{margin-top:1.1rem}
 }
+
+/* Fechamento espelhando a subcapa D100: mesma imagem, como compromisso */
+.final-mirror{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.75fr);
+  gap:2.4rem;align-items:start;margin-top:1.7rem}
+.final-vision{margin-top:0;gap:.8rem}
+.final-vision li{font-size:clamp(1rem,1.75vw,1.22rem)}
+.final-vision-close{margin-top:1.4rem;font-size:clamp(1.15rem,2.2vw,1.55rem)}
+.final-side{display:grid;gap:1.2rem}
+.final-side .final-ask{margin-top:0}
+.final-side .final-next{line-height:1.45}
+.final-side .final-brand{align-items:flex-start;flex-direction:column;gap:1rem;margin-top:.4rem}
+@media(max-width:900px){.final-mirror{grid-template-columns:1fr;gap:1.4rem}}
+@media(max-height:760px){
+  .final-mirror{margin-top:1.1rem}.final-vision{gap:.55rem}
+  .final-vision-close{margin-top:.9rem}.final-side{gap:.9rem}
+}

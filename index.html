@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lopes Mundi — Plano de 100 Dias</title>
 <meta name="description" content="Plano de 100 dias da área comercial da Lopes Mundi: onde estamos, o que temos, para onde vamos e o que faremos para chegar lá.">
-<link rel="stylesheet" href="assets/style.css?v=20261212-1148">
+<link rel="stylesheet" href="assets/style.css?v=20261212-1150">
 </head>
 <body>
 <div id="progress"></div>
@@ -302,7 +302,7 @@
 
 <section class="slide" data-chapter="4 · O que faremos?">
   <h2 class="mid">PCCS</h2>
-  <table class="tbl" data-explain="pccs">
+  <table class="tbl pccs-tbl" data-explain="pccs">
     <tr><th>Cargo</th><th>Júnior</th><th>Pleno</th><th>Sênior</th></tr>
     <tr><td>SDR</td><td>R$ 2.500</td><td>R$ 3.000</td><td>R$ 3.500</td></tr>
     <tr><td>Consultor</td><td>R$ 3.500</td><td>R$ 4.000</td><td>R$ 5.000</td></tr>
@@ -402,18 +402,19 @@
       <span class="sb-example">exemplo ilustrativo</span>
     </div>
     <table class="sb-tbl">
-      <thead><tr><th>Função</th><th>MD da semana</th><th>Meta</th><th>Realizado</th><th>Situação</th></tr></thead>
+      <colgroup><col class="sb-col-fn"><col><col class="sb-col-num"><col class="sb-col-num"><col class="sb-col-status"></colgroup>
+      <thead><tr><th>Função</th><th>MD da semana</th><th class="num">Meta</th><th class="num">Realizado</th><th class="sb-status">Situação</th></tr></thead>
       <tbody>
-        <tr class="sb-sdr"><td rowspan="3"><strong>SDR</strong></td>
-          <td>Janelas de ligação cumpridas (3/dia)</td><td>15</td><td>13</td><td><span class="sem mid" aria-label="amarelo"></span>87%</td></tr>
-        <tr class="sb-sdr"><td>Conversas de qualificação</td><td>25</td><td>27</td><td><span class="sem go" aria-label="verde"></span>108%</td></tr>
-        <tr class="sb-sdr"><td>Reuniões agendadas</td><td>6</td><td>4</td><td><span class="sem no" aria-label="vermelho"></span>67%</td></tr>
-        <tr class="sb-cons"><td rowspan="2"><strong>Consultor</strong></td>
-          <td>Reuniões realizadas</td><td>4</td><td>4</td><td><span class="sem go" aria-label="verde"></span>100%</td></tr>
-        <tr class="sb-cons"><td>Propostas apresentadas</td><td>2</td><td>1</td><td><span class="sem no" aria-label="vermelho"></span>50%</td></tr>
-        <tr class="sb-coord"><td rowspan="2"><strong>Coordenador</strong></td>
-          <td>Decisões destravadas</td><td>5</td><td>5</td><td><span class="sem go" aria-label="verde"></span>100%</td></tr>
-        <tr class="sb-coord"><td>Entregáveis da fase no prazo</td><td>4</td><td>3</td><td><span class="sem mid" aria-label="amarelo"></span>75%</td></tr>
+        <tr class="sb-sdr sb-group-first"><td class="sb-fn" rowspan="3"><strong>SDR</strong></td>
+          <td class="sb-md">Janelas de ligação cumpridas (3/dia)</td><td class="num">15</td><td class="num">13</td><td class="sb-status is-mid"><span class="sem mid" aria-label="amarelo"></span>87%</td></tr>
+        <tr class="sb-sdr"><td class="sb-md">Conversas de qualificação</td><td class="num">25</td><td class="num">27</td><td class="sb-status is-go"><span class="sem go" aria-label="verde"></span>108%</td></tr>
+        <tr class="sb-sdr"><td class="sb-md">Reuniões agendadas</td><td class="num">6</td><td class="num">4</td><td class="sb-status is-no"><span class="sem no" aria-label="vermelho"></span>67%</td></tr>
+        <tr class="sb-cons sb-group-first"><td class="sb-fn" rowspan="2"><strong>Consultor</strong></td>
+          <td class="sb-md">Reuniões realizadas</td><td class="num">4</td><td class="num">4</td><td class="sb-status is-go"><span class="sem go" aria-label="verde"></span>100%</td></tr>
+        <tr class="sb-cons"><td class="sb-md">Propostas apresentadas</td><td class="num">2</td><td class="num">1</td><td class="sb-status is-no"><span class="sem no" aria-label="vermelho"></span>50%</td></tr>
+        <tr class="sb-coord sb-group-first"><td class="sb-fn" rowspan="2"><strong>Coordenador</strong></td>
+          <td class="sb-md">Decisões destravadas</td><td class="num">5</td><td class="num">5</td><td class="sb-status is-go"><span class="sem go" aria-label="verde"></span>100%</td></tr>
+        <tr class="sb-coord"><td class="sb-md">Entregáveis da fase no prazo</td><td class="num">4</td><td class="num">3</td><td class="sb-status is-mid"><span class="sem mid" aria-label="amarelo"></span>75%</td></tr>
       </tbody>
     </table>
     <p class="sb-foot">Fonte: HubSpot · atualizado pela própria equipe · números apenas ilustrativos — a operação parte do zero</p>
@@ -923,6 +924,6 @@
   <span id="counter"></span>
   <button id="btn-next">Próximo →</button>
 </footer>
-<script src="assets/app.js?v=20261212-1148"></script>
+<script src="assets/app.js?v=20261212-1150"></script>
 </body>
 </html>

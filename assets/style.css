@@ -447,17 +447,28 @@ h2.iros-title{margin-bottom:.9rem}
 .sb-example{position:absolute;top:1rem;right:2.6rem;font-size:.72rem;font-weight:800;letter-spacing:.1em;
   text-transform:uppercase;color:var(--acc-sand);border:1.5px dashed var(--acc-sand);
   border-radius:999px;padding:.28rem .7rem;background:rgba(255,255,255,.65)}
-.sb-tbl{width:100%;border-collapse:collapse;font-size:clamp(.95rem,1.6vw,1.08rem)}
+.sb-tbl{width:100%;border-collapse:collapse;table-layout:fixed;
+  font-size:clamp(.95rem,1.6vw,1.08rem);font-variant-numeric:tabular-nums}
+.sb-col-fn{width:19%}.sb-col-num{width:13%}.sb-col-status{width:17%}
 .sb-tbl th{background:var(--ink);color:#fff;text-align:left;padding:.7rem 1rem;font-size:.82rem;
   letter-spacing:.08em;text-transform:uppercase}
-.sb-tbl td{padding:.72rem 1rem;border-bottom:1px solid var(--line);vertical-align:middle}
-.sb-tbl td:nth-child(3),.sb-tbl td:nth-child(4){text-align:center;font-weight:700;font-size:1.12em}
-.sb-tbl th:nth-child(3),.sb-tbl th:nth-child(4){text-align:center}
-.sb-tbl td:last-child{font-weight:800;white-space:nowrap}
-.sb-sdr td:first-child{background:var(--tint-rose);color:var(--acc-rose)}
-.sb-cons td:first-child{background:var(--tint-slate);color:var(--acc-slate)}
-.sb-coord td:first-child{background:var(--tint-sage);color:var(--acc-sage)}
-.sb-tbl tbody tr:nth-child(even) td:not(:first-child){background:#FCF6F1}
+.sb-tbl td{padding:.72rem 1rem;border-bottom:1px solid var(--line);vertical-align:middle;background:#fff}
+/* cor só onde comunica: função identificada na própria coluna, MD em neutro,
+   semáforo (ponto + percentual) na Situação. Classes por célula — nth-child
+   quebra com rowspan e vazava a cor da função para o texto da MD. */
+.sb-tbl .sb-md{color:var(--ink);font-weight:500}
+.sb-tbl .num{text-align:center;font-weight:700;font-size:1.12em;color:var(--ink)}
+.sb-tbl th.num{text-align:center}
+.sb-tbl .sb-status{text-align:left;font-weight:800;white-space:nowrap;
+  font-variant-numeric:tabular-nums}
+.sb-tbl th.sb-status{font-weight:700}
+.sb-status.is-go{color:#1E6B43}.sb-status.is-mid{color:#9A6206}.sb-status.is-no{color:var(--red-dark)}
+.sb-tbl .sb-fn{font-weight:800;vertical-align:middle;border-right:1px solid var(--line)}
+.sb-sdr .sb-fn{background:var(--tint-rose);color:var(--acc-rose)}
+.sb-cons .sb-fn{background:var(--tint-slate);color:var(--acc-slate)}
+.sb-coord .sb-fn{background:var(--tint-sage);color:var(--acc-sage)}
+.sb-tbl tbody tr.sb-group-first td{border-top:2px solid #E3D5D0}
+.sb-tbl tbody tr:first-child td{border-top:0}
 .sem{display:inline-block;width:.85em;height:.85em;border-radius:50%;margin-right:.5em;vertical-align:-.08em}
 .sem.go{background:#2E7D52}.sem.mid{background:#E8A13A}.sem.no{background:var(--red)}
 .sb-foot{padding:.8rem 1.5rem;color:var(--muted);font-size:.86rem;background:var(--soft)}
@@ -480,3 +491,9 @@ h2.iros-title{margin-bottom:.9rem}
 .ind-rule strong{color:var(--acc-sand);font-size:1.12rem}
 .ind-rule p{margin-top:.25rem;color:#3d3d3d;font-size:1.05rem;line-height:1.5}
 @media(max-width:760px){.ind-tbl th,.ind-tbl td{padding:.5rem .45rem}}
+
+/* tabelas numéricas: alinhamento e dígitos tabulares consistentes */
+.tbl{font-variant-numeric:tabular-nums}
+.pccs-tbl th:nth-child(n+2),.pccs-tbl td:nth-child(n+2){text-align:center}
+.pccs-tbl td:nth-child(n+2){font-weight:600}
+.ind-tbl td:nth-child(n+2){font-variant-numeric:tabular-nums}

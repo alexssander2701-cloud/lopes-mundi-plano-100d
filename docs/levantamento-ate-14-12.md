@@ -1,0 +1,54 @@
+# Plano de 100 dias — informações essenciais para montar o plano (até 14/12/2026)
+
+**Correção de rota (Alex, 11/12/2026):** a apresentação de 15/12 apresenta o **plano**, não entregáveis prontos. PCCS fechado, regra de comissão, ficha de reserva etc. são **entregáveis dentro do plano** (ex.: até o D30, 15/01/2027), não pré-requisitos da apresentação. Para montar o plano, o essencial é conhecer o ponto de partida, as pessoas, as restrições e o destino.
+
+## A. Essencial levantar até 14/12 — sem isso não se monta o plano
+
+### Ponto de partida (ordem de grandeza basta)
+- [ ] **Base de leads:** tamanho aproximado, origem e idade (Lopes Mundi; Gioppo & Conti se entrar). → Dimensiona a Frente A e o ritmo das fases.
+- [ ] **HubSpot:** existe e é usado? Quem tem acesso? Em que estado está (organizado ou abandonado)? → Define se a fase de funil é configurar ou reconstruir.
+- [ ] **WhatsApp:** número oficial existe? É aplicativo comum ou já tem API? → Define o prazo real da fase do agente de IA.
+- [ ] **Catálogo à venda:** países no escopo do plano (Portugal/Itália; EUA/Espanha dentro ou fora) e se há preços utilizáveis. → Define o produto sobre o qual o plano opera.
+- [ ] **Histórico de vendas:** houve vendas em 2026? Quantas, ordem de grandeza do ticket? → Âncora mínima de meta; detalhe fino é entregável do plano.
+
+### Pessoas e governança
+- [ ] **Consultores de janeiro:** quantos, perfil aproximado, data de início. → O plano precisa de quem executa cada fase.
+- [ ] **SDR atual/supervisora:** existe? Quem é? → Define o desenho IA + humana na fase 1.
+- [ ] **Imersão semanal com o Oscar:** dia e hora fixos, e quem decide o quê (comissão, reserva, preços, contratações). → O plano é uma fila de decisões com dono e data.
+- [ ] **Sua capacidade semanal de reuniões** até os consultores entrarem. → Ritmo da Frente A na fase 1.
+
+### Restrições e destino
+- [ ] **Envelope de custo aprovado** para a estrutura (ordem de grandeza mensal). → Define o que o plano pode prometer em contratação e ferramentas.
+- [ ] **O que é sucesso no D100 (24/03/2027)** na visão do Oscar: vendas, VGV, equipe montada, operação rodando? → Sem destino, fase vira lista de tarefas.
+- [ ] **Leitura das metas do seu plano de carreiras** (mensal? faturamento = VGV/comissão/escritura?). → Suas metas são a régua do plano.
+
+### Sua parte
+- [ ] **Checklist do documento macro flagado** — o que entra na apresentação do plano.
+
+## B. Entregáveis DENTRO do plano (não precisa ter em 15/12)
+
+### Fase 1 — até 15/01/2027 (D30): setor estruturado
+- PCCS fechado e aprovado, com comissões/bonificações definidas em reunião
+- Regra de comissão por país concluída e conta aberta no script
+- Ficha de reserva definida (valor, prazo, reembolso)
+- Scripts SDR/Closer implantados e equipe treinada
+- Dicionário do HubSpot aplicado (estágios, campos, SLAs) e base higienizada com consentimento
+- Agente de WhatsApp especificado, contratado/configurado e piloto rodando (50–100 leads)
+- Preços "Consulte-nos" aprovados com dono e validade; catálogo limpo
+- Diagnóstico de site/redes concluído e correções priorizadas
+- 2 consultores integrados e SDR operando
+
+### Fase 2 — até meados de fevereiro/2027 (D60): operação vendendo com processo
+- Reativação da base em ritmo pela capacidade, reuniões semanais estáveis
+- Playbook próprio v1 publicado
+- Site/redes corrigidos e cadência de conteúdo rodando
+- Indicadores do funil medidos e primeira revisão de metas/ritmo
+- Parcerias por país formalizadas (financiamento, jurídico, gestão, câmbio)
+
+### Fase 3 — até 24/03/2027 (D100): escala e autonomia
+- Equipe no tamanho que os gatilhos mandarem (supervisor se a célula crescer)
+- Processo de IA ampliado (marketing, follow-up, pós-venda)
+- Revisão do PCCS com dados reais de conversão e ticket
+- Plano do próximo ciclo apresentado
+
+**Regra de apresentação:** em 15/12 apresenta-se ponto de partida (A), fases com entregáveis e datas (B), donos e decisões necessárias. Número que ainda não existe aparece como entregável com data para existir — nunca como fato.

@@ -1,6 +1,6 @@
 # Lopes Mundi — Dia 1 do coordenador comercial (09/12/2026)
 
-Checklist curto para o primeiro dia em Santos, destilado do estudo entregue de madrugada
+Checklist (lista) curto para o primeiro dia em Santos, destilado do estudo entregue de madrugada
 (`workspace/research_notes/lopes-mundi-estudo-comercial-20261209-0020/report.md`, seção 8 e
 "Divergências a esclarecer no primeiro dia"). Nada aqui substitui a página do estudo
 (space:lopes-mundi-estudo-comercial) — é só o que precisa sair da conversa de hoje para a
@@ -14,9 +14,9 @@ variável é sobre "faturamento efetivado". Confirmar com a diretoria:
 
 ## 2. Os 6 números sem os quais nenhuma meta é gerenciável
 - [ ] Comissão por país e por tipo (pronto / na planta / retrofit) — e quem paga
-- [ ] Ticket médio real e VGV já vendido em 2026 (nenhum número público foi encontrado)
+- [ ] Ticket (valor) médio real e VGV já vendido em 2026 (nenhum número público foi encontrado)
 - [ ] Nº de corretores/consultores ativos hoje (Alex começa sozinho — confirmar se há alguém)
-- [ ] CRM atual (ou planilha?) e origem dos leads atuais
+- [ ] CRM (sistema) atual (ou planilha?) e origem dos leads (contatos) atuais
 - [ ] Tempo médio de resposta no WhatsApp
 - [ ] Tamanho e estado da base de leads não atendidos (clientes Gioppo & Conti / leads parados) — quantos, há quanto tempo sem contato, e com consentimento LGPD para reativação por e-mail/WhatsApp?
 

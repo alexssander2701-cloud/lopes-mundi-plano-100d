@@ -1,4 +1,4 @@
-# Lopes Mundi — Roteiro SDR reestruturado
+# Lopes Mundi — Roteiro SDR (qualificador) reestruturado
 
 **Versão:** 1.0 · 11/12/2026 · **Uso:** WhatsApp e ligação · **Modelo aprovado:** agente de IA no volume + SDR humana supervisionando e assumindo atendimentos prioritários; SDR qualifica e agenda; consultor entra somente na reunião e fecha. Até janeiro/2027, as reuniões são com Alex; depois, com Alex e os dois consultores.
 
@@ -17,18 +17,18 @@
 3. **Motivação antes do imóvel.** Primeiro objetivo, país e perfil; depois orçamento completo, prazo e decisores.
 4. **Material curado, nunca catálogo solto.** Em troca de objetivo e faixa, enviar no máximo 2–3 opções coerentes e/ou simulação-tipo aprovada. Preço só quando público ou aprovado com dono e validade.
 5. **Sem promessa indevida.** Nunca prometer rentabilidade, valorização, visto/residência, financiamento aprovado, desconto, disponibilidade ou data de entrega sem confirmação.
-6. **Imóvel em Portugal não dá visto.** O Golden Visa imobiliário acabou em outubro/2023. Intenção migratória é perguntada cedo e tratada à parte, sem colar imóvel a visto.
+6. **Imóvel em Portugal não dá visto.** O Golden Visa (visto) imobiliário acabou em outubro/2023. Intenção migratória é perguntada cedo e tratada à parte, sem colar imóvel a visto.
 7. **Sem prova emprestada.** Não transferir números da matriz LPS Brasil como se fossem da Lopes Mundi.
 8. **Objeção tem dono.** IA/SDR resolve contato e qualificação; faz ponte nas objeções comerciais/jurídicas; consultor aprofunda e fecha.
-9. **Opt-out é imediato.** Supressão central no HubSpot, válida para IA, SDR humana e consultores.
-10. **Tudo registrado.** Respostas nas palavras do cliente, score, objeções, próxima ação e data. Conversa sem registro não aconteceu operacionalmente.
+9. **Opt-out (recusa) é imediato.** Supressão central no HubSpot, válida para IA, SDR humana e consultores.
+10. **Tudo registrado.** Respostas nas palavras do cliente, score (pontuação), objeções, próxima ação e data. Conversa sem registro não aconteceu operacionalmente.
 
 ### 1.2 Quem faz o quê
 
 | Situação | Agente de IA | SDR humana | Consultor/Alex |
 |---|---|---|---|
-| Lead novo fora do horário | Responde, identifica origem, inicia qualificação | Revisa no próximo período | Recebe briefing se qualificado |
-| Reativação em lote | Executa template aprovado e conversa dentro da janela | Supervisiona, amostra conversas, assume exceções | Recebe reuniões e fila qualificada |
+| Lead (contato) novo fora do horário | Responde, identifica origem, inicia qualificação | Revisa no próximo período | Recebe briefing (resumo) se qualificado |
+| Reativação em lote | Executa template (modelo) aprovado e conversa dentro da janela | Supervisiona, amostra conversas, assume exceções | Recebe reuniões e fila qualificada |
 | Qualificação padrão | Pergunta, ramifica, pontua e agenda | Assume atendimento prioritário, confusa ou sensível | Não entra antes da reunião |
 | Objeção de contato/material/tempo | Resolve | Apoia se houver resistência | Não entra |
 | Comissão, compra direta, impostos, liquidez, construtora | Uma frase de ponte, registra e agenda | Pode reforçar a ponte, sem improvisar | Trata na reunião |
@@ -40,7 +40,7 @@ Se perguntarem se é robô/IA, responder com transparência:
 
 > Sou o atendimento digital da Lopes Mundi, com supervisão da nossa equipe. Eu faço a primeira conversa para entender seu objetivo e já deixar tudo organizado para o consultor. Se preferir, chamo uma pessoa da equipe para continuar com você.
 
-### 1.3 SLA e prioridade da rotina
+### 1.3 SLA (prazo) e prioridade da rotina
 
 - **Lead novo:** primeira tentativa em até **5 minutos** em horário comercial. Fora do horário, a IA responde imediatamente porque o lead chamou/pediu contato.
 - Lead novo interrompe tarefas administrativas. Confirmações, follow-ups e nutrição ocupam os blocos seguintes.
@@ -48,7 +48,7 @@ Se perguntarem se é robô/IA, responder com transparência:
 - Reativação segue lote dimensionado pela agenda de reuniões, não pelo tamanho da base. Até janeiro, a capacidade é a do Alex.
 - **Cadência (decisão de 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): até 3 tentativas de ligação por dia, em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada.** Parâmetros explícitos e ajustáveis:
   - **Ligação:** até **3 tentativas por dia**, em janelas diferentes (manhã, tarde, fim de tarde). Não atender de manhã não é recusa — liga de novo à tarde. Atendeu ocupado → reagenda para o horário que ele indicar ou tenta de novo no mesmo dia, mais tarde.
-  - **WhatsApp:** **1–2 mensagens por dia**, entre as ligações, sempre com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API oficial — denúncia ou bloqueio compromete a operação. A persistência fica nas ligações; o WhatsApp permanece moderado.
+  - **WhatsApp:** **1–2 mensagens por dia**, entre as ligações, sempre com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API (integração) oficial — denúncia ou bloqueio compromete a operação. A persistência fica nas ligações; o WhatsApp permanece moderado.
   - **Encerramento:** somente na recusa explícita/opt-out (por exemplo, SAIR ou "não me ligue mais") — encerra imediatamente, registra supressão no HubSpot (LGPD) e confirma em uma frase. Silêncio não é recusa.
   - **Teto do ciclo:** ciclo intensivo de **10 dias úteis** de tentativas. Sem contato ao fim: lead vai para nutrição com toque espaçado (quinzenal/mensal, com informação nova) ou desqualificação por inalcançável, conforme o sinal de origem — a fila anda, o SDR não gasta o mês num lead só.
   - **Lead novo ≠ reativação:** lead novo é velocidade (primeiro toque em minutos, §1.3); reativação de base segue o ciclo intensivo em lote dimensionado pela agenda.
@@ -153,7 +153,7 @@ Nunca sugerir que comprar imóvel acelera, garante ou substitui cidadania/visto.
 **Ramificações:**
 
 - **Portugal:** seguir para cidade/região, pronto × planta e fluxo. Não citar preço de unidade sem número público/aprovado.
-- **Itália:** validar se entende ticket baixo, possível reforma, liquidez e custos de manter. Não vender “barato” sem custo total.
+- **Itália:** validar se entende ticket (valor) baixo, possível reforma, liquidez e custos de manter. Não vender “barato” sem custo total.
 - **EUA:** confirmar se há produto efetivamente à venda **[definir: países/produtos ativos]**. Sem produto confirmado, transparência, lista de espera/nutrição e nenhuma reunião de venda de algo inexistente.
 - **Aberto:** rotear por objetivo + orçamento completo; não apresentar três países como catálogo.
 - **País fora da oferta:** explicar com elegância, registrar e nutrir/encerrar conforme interesse futuro.
@@ -246,7 +246,7 @@ Nunca sugerir que comprar imóvel acelera, garante ou substitui cidadania/visto.
   > Sendo direto para não te tomar tempo: contando entrada e custos de compra, hoje eu não tenho uma opção que eu recomende com segurança nessa faixa. Prefiro te dizer isso a empurrar qualquer imóvel. Se a faixa mudar, retomo na hora.
 
 - **Só sabe a entrada:** perguntar reserva para impostos/custos e fluxo mensal. Sem isso, score de orçamento não é integral.
-- **Depende de financiamento:** registrar valor pretendido e renda em moeda; dizer que existe análise caso a caso, sem prometer aprovação, taxa ou LTV.
+- **Depende de financiamento:** registrar valor pretendido e renda em moeda; dizer que existe análise caso a caso, sem prometer aprovação, taxa ou LTV (financiamento).
 - **Dinheiro aplicado/venda de bem:** ligar à Pergunta 8; prazo e liquidez importam tanto quanto o valor.
 
 **Score:** **Orçamento completo compatível — até 30 pontos**: compatível 30; apertado, mas viável com fluxo 18; abaixo do piso ou desconhecido 0.
@@ -431,7 +431,7 @@ Briefing incompleto não é “lead ruim” automaticamente: é falha de qualifi
 
 > [Nome], segue o link da nossa conversa das [hora]: [link]. Te espero por lá.
 
-**No-show — recuperação curta:**
+**No-show (falta) — recuperação curta:**
 
 1. Mesmo dia: acolher sem culpa e oferecer dois novos horários.
 2. Dois dias depois: informação nova real ou pergunta de prioridade.
@@ -441,7 +441,7 @@ Recuperação de no-show segue a cadência geral: até 3 tentativas de ligação
 
 ---
 
-## 6. Cadências e follow-up
+## 6. Cadências e follow-up (acompanhamento)
 
 ### 6.1 Lead novo sem resposta
 
@@ -490,7 +490,7 @@ Referência completa: `playbook-objecoes.md`.
 
 ---
 
-## 8. Handoff e registro no HubSpot
+## 8. Handoff (passagem) e registro no HubSpot
 
 ### 8.1 Quando escalar
 
@@ -504,12 +504,12 @@ Escalar para SDR humana/Alex quando houver sinal de compra, pedido de reserva/de
 
 | Estágio | Entrada | Campos mínimos |
 |---|---|---|
-| Base de leads não atendidos | Consentimento registrado, sem toque | Origem, data do consentimento, base Lopes/Gioppo |
+| Base de leads (contatos) não atendidos | Consentimento registrado, sem toque | Origem, data do consentimento, base Lopes/Gioppo |
 | Em reativação | Primeiro toque enviado | Último toque, nº de toques, segmento |
 | Em qualificação | Respondeu | Objetivo, país, orçamento, prazo |
 | Qualificado/fila | Score ≥70 sem vaga | Score detalhado, produto roteado, prioridade |
 | Reunião agendada | Horário aceito | Data/hora, dono, decisores, briefing |
-| Reunião realizada | Show-up | Resultado, objeções, próxima ação + data |
+| Reunião realizada | Show-up (comparecimento) | Resultado, objeções, próxima ação + data |
 | Proposta/simulação | Simulação entregue | Produto, valor, validade |
 | Reserva | Ficha assinada **[definir regras]** | Valor, prazo, conta, condições |
 | Nutrição | Score 45–69/prazo longo | Motivo, conteúdo enviado, data de retorno |
@@ -519,7 +519,7 @@ Campos do contato: persona principal/secundária, objetivo, país/região, uso, 
 
 Motivos de perda: sem orçamento, sem prazo, objetivo não atendível, visto via imóvel, produto/país indisponível, comprou com outro, desistiu do exterior, sem resposta após cadência, opt-out.
 
-### 8.3 Checklist de qualidade do SDR
+### 8.3 Checklist (lista) de qualidade do SDR
 
 Antes de agendar, confirmar:
 

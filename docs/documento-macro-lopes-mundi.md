@@ -1,6 +1,6 @@
 # Lopes Mundi — Documento Macro do Comercial
 
-**Versão:** 1.1 · 11/12/2026 (fatos de ponto de partida confirmados por Alex às 22:17 -03: operação do zero, sem vendas; WhatsApp só número comercial, sem API; acesso ao HubSpot confirmado) · **Dono:** Alex Thomé, coordenador comercial
+**Versão:** 1.1 · 11/12/2026 (fatos de ponto de partida confirmados por Alex às 22:17 -03: operação do zero, sem vendas; WhatsApp só número comercial, sem API (integração); acesso ao HubSpot confirmado) · **Dono:** Alex Thomé, coordenador comercial
 **Natureza:** documento vivo de estudo, entendimento e apropriação. É a base para construir a apresentação do plano de 100 dias — **não é a apresentação**. Novas informações das imersões com o Oscar entram aqui primeiro, marcadas com `[IMERSÃO OSCAR — acrescentar aqui]`, e só depois viram slide.
 **Como ler:** cada seção abre com **"Em uma frase"** (a ideia central) e uma explicação breve em linguagem simples. Depois vem o conteúdo completo, com números, tabelas e decisões. Quem tem 10 minutos lê só os "Em uma frase". Quem vai apresentar lê tudo.
 **Regras que valem para o documento inteiro:**
@@ -8,10 +8,10 @@
 - Número sem fonte não entra. Premissa aparece rotulada como premissa; incógnita aparece como incógnita.
 - Nunca prometer rentabilidade, valorização, visto/residência ou financiamento garantido. Imóvel em Portugal **não dá visto** (Golden Visa imobiliário acabou em outubro/2023).
 - Não transferir números da matriz LPS Brasil (90 anos, B3, VGV do grupo) como se fossem da Lopes Mundi. A rede é respaldo; a prova da franquia ainda está em construção.
-- Ticket de referência de € 175 mil ≈ R$ 1,09 milhão (câmbio ~R$ 6,20/€ em 09/12/2026) é **premissa declarada** — confirmado por Alex em 11/12/2026 que não houve vendas: a operação é do zero, sem histórico nem ticket médio real. Metas e breakeven partem dessa premissa; a primeira venda é marco da operação e primeira calibragem real.
+- Ticket (valor) de referência de € 175 mil ≈ R$ 1,09 milhão (câmbio ~R$ 6,20/€ em 09/12/2026) é **premissa declarada** — confirmado por Alex em 11/12/2026 que não houve vendas: a operação é do zero, sem histórico nem ticket médio real. Metas e breakeven (equilíbrio) partem dessa premissa; a primeira venda é marco da operação e primeira calibragem real.
 - Preço em reais sempre com o câmbio do dia. Nunca usar câmbio fixo antigo (R$ 6,44/€) em material para cliente.
 
-**Fontes deste documento** (todas de dezembro/2026, na pasta do plano): manual de identidade da marca (usado só como especificação visual do anexo — não é conteúdo deste documento); anotações da reunião com Oscar Conti (11/12); análise crítica dos playbooks/roteiros/institucional; plano de cargos, carreira e salários; playbook de objeções (45 objeções); esteira completa de compra por país; desenho do atendimento no WhatsApp (ICP, fluxo, score); desenho do funil com IA; checklist do dia 1 e ficha de apropriação do Passo 0; estudo comercial de 09/12. Documentos originais da empresa: playbook de treinamento SDR (37 pp.), playbook de treinamento consultores (22 pp., set/2026), institucional (12 pp.), roteiro SDR e roteiro closer (HTML interativos).
+**Fontes deste documento** (todas de dezembro/2026, na pasta do plano): manual de identidade da marca (usado só como especificação visual do anexo — não é conteúdo deste documento); anotações da reunião com Oscar Conti (11/12); análise crítica dos playbooks (manuais)/roteiros/institucional; plano de cargos, carreira e salários; playbook (manual) de objeções (45 objeções); esteira completa de compra por país; desenho do atendimento no WhatsApp (ICP, fluxo, score (pontuação)); desenho do funil com IA; checklist (lista) do dia 1 e ficha de apropriação do Passo 0; estudo comercial de 09/12. Documentos originais da empresa: playbook de treinamento SDR (qualificador) (37 pp.), playbook de treinamento consultores (22 pp., set/2026), institucional (12 pp.), roteiro SDR e roteiro closer (fechador) (HTML interativos).
 
 ---
 
@@ -40,7 +40,7 @@ Fonte: lopesmundi.com.br, home + página 1 de /imoveis (30 imóveis lidos; pági
 | EUA | 0 visível | Anunciado no site, sem imóvel no catálogo lido | — |
 | Espanha | 0 | Blog cita "em breve" | — |
 
-**Leitura comercial:** são dois produtos com discursos distintos. **Portugal** é ticket médio/alto com fluxo parcelado na planta e financiamento do saldo. **Itália** é ticket de entrada (€ 27–74 mil, imóveis usados no sul) — porta para patrimônio em euro com pouco capital, mas exige conversa honesta sobre reforma, liquidez menor e custo de manter. EUA/Espanha, hoje, são promessa sem produto visível: lead que quer EUA entra em nutrição/lista de espera com transparência, não em reunião de venda `[decisão Oscar: países efetivamente à venda]`.
+**Leitura comercial:** são dois produtos com discursos distintos. **Portugal** é ticket médio/alto com fluxo parcelado na planta e financiamento do saldo. **Itália** é ticket de entrada (€ 27–74 mil, imóveis usados no sul) — porta para patrimônio em euro com pouco capital, mas exige conversa honesta sobre reforma, liquidez menor e custo de manter. EUA/Espanha, hoje, são promessa sem produto visível: lead (contato) que quer EUA entra em nutrição/lista de espera com transparência, não em reunião de venda `[decisão Oscar: países efetivamente à venda]`.
 
 **Problema de conversão embutido:** quase tudo em Portugal está "Consulte-nos". Sem preço público, o atendimento não tem número para citar e o cliente não se autoqualifica. Preço/faixa aprovado com dono e validade é insumo comercial, não detalhe de site.
 
@@ -54,7 +54,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 ## 2. O desafio e as duas frentes
 
-**Em uma frase:** estruturar todo o comercial em todos os campos, vendendo ao mesmo tempo na base de leads parada — sem esperar a estrutura ficar pronta para começar a vender, e sem vender sem processo enquanto a estrutura é construída.
+**Em uma frase:** estruturar todo o comercial em todos os campos, vendendo ao mesmo tempo na base de leads (contatos) parada — sem esperar a estrutura ficar pronta para começar a vender, e sem vender sem processo enquanto a estrutura é construída.
 
 **Explicação breve:** são duas frentes simultâneas que se alimentam. A Frente A (vendas na base de leads não atendidos) gera caixa, reunião e aprendizado real do cliente. A Frente B (estruturação) transforma esse aprendizado em processo, playbook, indicadores e time. Se só estruturar, a empresa fica 30 dias sem receita e sem validar nada. Se vender sem processo, cada venda custa mais caro que a anterior e a operação não escala. O plano de 100 dias amarra as duas com marcos e cobrança em data certa.
 
@@ -62,7 +62,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 **Frente A — Vendas na base parada**
 - Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti (cliente de cidadania, intenção migratória alta, cuidado redobrado para não colar imóvel a visto).
-- Tamanho da base: desconhecido `[Passo 0]`. Consentimento: existe — leads vieram de impulsionamento nas redes sociais. Mesmo assim, reativação exige identificação, contexto e opt-out claro (LGPD e proteção do número).
+- Tamanho da base: desconhecido `[Passo 0]`. Consentimento: existe — leads vieram de impulsionamento nas redes sociais. Mesmo assim, reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
 - Quem recebe reuniões até janeiro/2027: **somente o coordenador** (os 2 consultores chegam em janeiro). A capacidade dele dimensiona o ritmo de reativação (seção 6).
 
 **Frente B — Estruturar tudo do zero (organizar, estruturar e criar)**
@@ -80,9 +80,9 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 | **D100** | 24/03/2027 | Fim do plano: operação em escala, decisão do próximo closer por gatilho |
 
 **Fases:**
-- **Fase 1 — Fundação (15/12/2026 a 15/01/2027):** mapear estrutura e diagnóstico do comercial (indicadores, equipe); decidir modelo; dicionário do funil; script de reativação com LGPD e piloto do atendimento; playbook v1; plano de cargos/carreira/salários; diagnóstico de site e redes; pesquisa do mercado europeu e mapa de regiões como base do discurso; vídeos do Oscar virando insumo de processo/pitch `[acesso ao material pendente]`.
+- **Fase 1 — Fundação (15/12/2026 a 15/01/2027):** mapear estrutura e diagnóstico do comercial (indicadores, equipe); decidir modelo; dicionário do funil; script (roteiro) de reativação com LGPD e piloto do atendimento; playbook v1; plano de cargos/carreira/salários; diagnóstico de site e redes; pesquisa do mercado europeu e mapa de regiões como base do discurso; vídeos do Oscar virando insumo de processo/pitch `[acesso ao material pendente]`.
 - **Fase 2 — Operação com cobrança (16/01 a 12/02/2027):** funil rodando com base + prospecção, reunião semanal de indicadores, ajuste de roteiros e cadências com dado real, consultores em ramp-up (meta proporcional 30%/60%/100% em 90 dias).
-- **Fase 3 — Escala (13/02 a 24/03/2027):** prospecção ativa em volume, meta de equipe subindo de faixa, próximo closer só pelo gatilho (agenda cheia + pipeline acima da capacidade de um), base Gioppo & Conti em ritmo se a Lopes estiver estável.
+- **Fase 3 — Escala (13/02 a 24/03/2027):** prospecção ativa em volume, meta de equipe subindo de faixa, próximo closer só pelo gatilho (agenda cheia + pipeline (funil) acima da capacidade de um), base Gioppo & Conti em ritmo se a Lopes estiver estável.
 
 **Tensão que precisa ser gerenciada:** o desenho original do funil era por estágios com gatilhos, sem data fixa; o plano de 100 dias impõe datas. A reconciliação: **data é marco de entrega e cobrança; gatilho é critério de contratação e escala**. Contratar por calendário, sem agenda cheia, queima caixa. Entregar estrutura sem data, sem cobrança, vira projeto infinito.
 
@@ -90,7 +90,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 Anotações do Alex, transcritas com leituras incertas marcadas: mapear toda a estrutura comercial; imersão com o Oscar na semana `[frequência a confirmar]`; pesquisar o mercado imobiliário europeu (mercado, modelo de negócio, formas de compra/financiamento `[+ 2 palavras a confirmar]`); diagnóstico do site junto com as redes sociais; diagnóstico do comercial (indicadores, `[ganhos?]` a confirmar, equipe); acessar os vídeos do Oscar para desenhar `[o quê? — processo/pitch, a confirmar]`; colocar o SDR para atuar; "PECS do comercial" `[termo a confirmar]`; mapear regiões dos imóveis.
 
-Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência revisada em 11/12/2026: até 3 tentativas de ligação por dia em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada, WhatsApp moderado de 1–2/dia pelo risco do número único sem API oficial, encerramento imediato na recusa explícita, construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
+Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência revisada em 11/12/2026: até 3 tentativas de ligação por dia em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada, WhatsApp moderado de 1–2/dia pelo risco do número único sem API oficial, encerramento imediato na recusa explícita, construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM (sistema) próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
 
 `[IMERSÃO OSCAR — acrescentar aqui: confirmação das leituras incertas das anotações, frequência da imersão, vídeos e o que desenhar a partir deles, significado de "PECS do comercial"]`
 
@@ -98,16 +98,16 @@ Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagn�
 
 ## 3. Modelo comercial decidido
 
-**Em uma frase:** a IA faz o volume (primeiro contato, qualificação pelo Método IROS, agendamento, follow-up), a SDR humana supervisiona a IA e assume atendimento prioritário, e o consultor só entra na reunião para fechar.
+**Em uma frase:** a IA faz o volume (primeiro contato, qualificação pelo Método IROS, agendamento, follow-up (acompanhamento)), a SDR humana supervisiona a IA e assume atendimento prioritário, e o consultor só entra na reunião para fechar.
 
-**Explicação breve:** os documentos atuais defendiam dois modelos incompatíveis ao mesmo tempo — um em que a SDR qualifica e agenda, outro em que o consultor faz o primeiro contato e "não existe personagem qualificador". Dois modelos no mesmo setor significam contratação, indicadores e cobrança desalinhados. O Alex decidiu em 11/12/2026 pelo modelo com SDR + IA, que é o único coerente com time enxuto, base acumulada de leads não atendidos e consultor de alto nível: esse profissional não deve dedicar o dia a tentativas de contato com leads não qualificados; deve entrar com briefing pronto, cliente qualificado e simulação montada.
+**Explicação breve:** os documentos atuais defendiam dois modelos incompatíveis ao mesmo tempo — um em que a SDR qualifica e agenda, outro em que o consultor faz o primeiro contato e "não existe personagem qualificador". Dois modelos no mesmo setor significam contratação, indicadores e cobrança desalinhados. O Alex decidiu em 11/12/2026 pelo modelo com SDR + IA, que é o único coerente com time enxuto, base acumulada de leads não atendidos e consultor de alto nível: esse profissional não deve dedicar o dia a tentativas de contato com leads não qualificados; deve entrar com briefing (resumo) pronto, cliente qualificado e simulação montada.
 
 ### 3.1 Papéis
 
 | Papel | Faz | Não faz |
 |---|---|---|
 | **Agente de IA (WhatsApp oficial)** | Primeiro contato e reativação em lote, qualificação consultiva, score, oferta de horários, confirmação anti-no-show, nutrição com informação nova, registro no HubSpot | Negociar, dar consultoria jurídica/tributária, prometer rentabilidade/visto/financiamento, inventar preço/disponibilidade, se passar por humano |
-| **SDR humana (supervisora)** | Supervisiona qualidade das conversas da IA, corrige roteiro, assume atendimento prioritário/complexa, garante show-up nos casos-chave, higiene do CRM | Executar contato em volume (etapa da IA), rebater objeção profunda, negociar |
+| **SDR humana (supervisora)** | Supervisiona qualidade das conversas da IA, corrige roteiro, assume atendimento prioritário/complexa, garante show-up (comparecimento) nos casos-chave, higiene do CRM | Executar contato em volume (etapa da IA), rebater objeção profunda, negociar |
 | **Consultor/closer** | Preparação e pré-curadoria, reunião consultiva, simulação completa, objeções profundas, fechamento por recomendação, follow-up pós-reunião | Primeiro contato frio, qualificação básica que a IA já fez, pedir reserva sem ficha aprovada |
 | **Coordenador (Alex)** | Desenho do processo, indicadores, QA de conversas, contas-chave e objeções complexas, governança com Oscar; até janeiro, também é o único closer | Concentrar permanentemente a fila de reuniões: sai da fila comum quando os consultores chegam |
 
@@ -125,7 +125,7 @@ Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagn�
 
 ---
 
-## 4. Reestruturação dos scripts — SDR e Closer
+## 4. Reestruturação dos scripts (roteiros) — SDR e Closer
 
 **Em uma frase:** os scripts atuais descrevem dois modelos comerciais que se anulam; os scripts reestruturados colocam o SDR (IA + humana) para identificar perfil e perfil de compra com score, e o closer para diagnosticar, apresentar curado, abrir a conta e fechar com reserva — cada um no seu papel.
 
@@ -162,7 +162,7 @@ O trabalho do SDR não é "vender a reunião": é responder, por perguntas, a du
 
 **Método IROS (Identifique Rápido a Oportunidade, ou Saia):** a qualificação é prévia à entrada no funil, executada pela IA ou pelo SDR em dois eixos de perguntas — perfil e perfil de compra — de modo que somente oportunidades reais avancem e o funil se mantenha saudável. **Score e cortes (decisão por critério objetivo):** orçamento compatível 30 · objetivo claro e atendível 20 · prazo 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **≥70: reunião agora** (dois horários concretos, briefing gerado). **45–69: nutrir** com próximo passo datado, informação nova a cada toque e re-score a cada interação. **<45: desqualificar com elegância** e motivo padronizado no CRM. Critérios eliminatórios independentes de score: objetivo = visto via imóvel; orçamento abaixo do piso da Itália com custos (~€ 35 mil); opt-out. Exceção registrada: 60–69 com prazo ≤30 dias e decisor presente pode agendar.
 
-Estrutura do documento completo do SDR: regras de operação; abertura (lead novo em até 5 min, reativação com identificação/origem/opt-out); qualificação por perguntas — perfil e perfil de compra; score, cortes e destino; agendamento, confirmação anti-no-show e fila; cadências e follow-up; objeções no SDR (resolver, ponte ou escalar); handoff e registro no HubSpot.
+Estrutura do documento completo do SDR: regras de operação; abertura (lead novo em até 5 min, reativação com identificação/origem/opt-out); qualificação por perguntas — perfil e perfil de compra; score, cortes e destino; agendamento, confirmação anti-no-show e fila; cadências e follow-up; objeções no SDR (resolver, ponte ou escalar); handoff (passagem) e registro no HubSpot.
 
 ### 4.3 O novo script do Closer, em estrutura
 
@@ -174,14 +174,14 @@ O closer não recomeça a conversa: entra com briefing, confirma o que o SDR lev
 4. **Diagnóstico** — confirmar perfil e perfil de compra; o que faltar (decisor ausente, condição prévia, intenção migratória) aparece aqui, não no fechamento.
 5. **Apresentação curada ligada ao ICP** — opções conectadas ao objetivo declarado, com trade-offs honestos; nunca "os 3 melhores" genéricos.
 6. **Números** — simulação completa em euro e real com câmbio do dia, custo total além do preço, fluxo de pagamento e **conta aberta de como a empresa é remunerada** (depende da regra de comissão `[definir]`).
-7. **Esteira da compra** — como compro, pago, escrituro e acesso, por país (seção 7), incluindo alertas: IMT 7,5% do não residente em Portugal, FIRPTA/estate tax nos EUA, IOF da remessa.
+7. **Esteira da compra** — como compro, pago, escrituro e acesso, por país (seção 7), incluindo alertas: IMT 7,5% do não residente em Portugal, FIRPTA (retenção)/estate tax nos EUA, IOF da remessa.
 8. **Objeções decisivas na reunião** — método Ouvir → Explorar → Confirmar → Responder → Avançar, com as respostas do playbook de objeções (seção 8).
 9. **Fechamento** — decisão por recomendação, **reserva só com ficha aprovada** (valor, prazo, conta, devolução, garantia) e próximos passos com dono e data. Sem ficha, fecha-se o compromisso e agenda-se a assinatura — não se pede dinheiro.
 10. **Pós-reunião** — follow-up em 24h, cadência de 5 contatos/7 dias com informação nova, registro completo no HubSpot (resultado, objeções nas palavras do cliente, próxima ação + data) e passagem para a esteira.
 
 ### 4.4 Como os scripts se ligam ao resto da operação
 
-- O script do SDR é a **base de treinamento do agente de IA** do WhatsApp (seção 6): mesma ordem de perguntas, mesmo score, mesmos cortes, mesmos guardrails. A SDR humana supervisiona e assume atendimento prioritário — o script define quando.
+- O script do SDR é a **base de treinamento do agente de IA** do WhatsApp (seção 6): mesma ordem de perguntas, mesmo score, mesmos cortes, mesmos guardrails (limites). A SDR humana supervisiona e assume atendimento prioritário — o script define quando.
 - O script do closer consome a **esteira da compra** (seção 7) e o **playbook de objeções** (seção 8); sem dominar os dois, o script vira leitura.
 - Os indicadores dos scripts são os do plano de cargos (seção 9): reuniões realizadas, show-up, qualidade aceita pelo consultor, reunião → proposta, proposta → fechamento. Script sem medição não melhora.
 - Revisão semanal com conversas reais: objeção nova entra no playbook, pergunta que trava é reescrita, score é calibrado com o piloto. Script é documento vivo, versionado.
@@ -192,7 +192,7 @@ O closer não recomeça a conversa: entra com briefing, confirma o que o SDR lev
 
 ## 5. Funil e processos
 
-**Em uma frase:** o funil tem seis etapas — atração, atendimento 24/7, qualificação, agendamento, diagnóstico/fechamento humano e pós-venda — e cada etapa tem dono, critério de saída, SLA e indicador.
+**Em uma frase:** o funil tem seis etapas — atração, atendimento 24/7, qualificação, agendamento, diagnóstico/fechamento humano e pós-venda — e cada etapa tem dono, critério de saída, SLA (prazo) e indicador.
 
 **Explicação breve:** funil sem dicionário é opinião. Hoje os estágios do CRM são citados sem critério, há planilha paralela ao HubSpot e nenhum indicador definido — sem isso, plano de carreira e cobrança não têm base de medição. O desenho abaixo resolve: cada estágio diz quem entra, quem sai, em quanto tempo e com qual campo preenchido. O ponto de partida não é prospecção nova: é a base de leads não atendidos, onde quem já tem perfil, orçamento e prazo vai para diagnóstico primeiro — primeiras vendas sem gastar em anúncio.
 
@@ -226,7 +226,7 @@ Substitui os estágios atuais sem critério; planilha paralela é aposentada (du
 
 Campos do contato: persona (principal + secundária), objetivo, país/região, orçamento completo (entrada/custos/fluxo/moeda), prazo, decisores, intenção migratória, score, produto roteado, dono, próxima ação + data, resumo da conversa. Motivos de perda padronizados: sem orçamento, sem prazo, objetivo não atendível, comprou com outro, desistiu do exterior, sem resposta após cadência, opt-out. Disciplina inegociável: **próxima ação + data, sempre** — o CRM é a extensão do consultor.
 
-### 4.3 Processos com IA — vendas e marketing
+### 4.3 Processos com IA — vendas e marketing (divulgação)
 
 **Vendas:** prospecção (IA lista e prioriza; humano aprova e faz contato em conta-chave) · SDR (IA primeiro contato e qualificação; humano assume sinal de compra ou dúvida complexa) · atendimento consultivo 24/7 (IA dentro do playbook; humano em dúvida complexa, pedido de reunião ou sinal de fechamento) · agendamento (IA oferece, confirma, lembra; humano conduz) · fechamento (humano, tudo; IA só registra motivo de perda) · follow-up e pós-venda (IA cobra documento, lembra prazo, pede indicação; humano no relacionamento e no problema).
 
@@ -275,12 +275,12 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 
 ### 5.2 Fluxo de atendimento
 
-1. **Preparação da base (antes do primeiro toque):** higienizar no HubSpot (deduplicar, validar telefone, separar Lopes × Gioppo, registrar origem e data do consentimento por lead; sem origem/consentimento registrado, não entra no lote); segmentar por recência e sinal (pediu empreendimento/país específico primeiro, mais recentes primeiro); supressão prévia de quem já pediu remoção, já está em atendimento ou já tem reunião; template de abertura aprovado na Meta.
+1. **Preparação da base (antes do primeiro toque):** higienizar no HubSpot (deduplicar, validar telefone, separar Lopes × Gioppo, registrar origem e data do consentimento por lead; sem origem/consentimento registrado, não entra no lote); segmentar por recência e sinal (pediu empreendimento/país específico primeiro, mais recentes primeiro); supressão prévia de quem já pediu remoção, já está em atendimento ou já tem reunião; template (modelo) de abertura aprovado na Meta.
 2. **Reativação:** template com identificação, origem do contato, reconhecimento da demora e saída fácil. Quem responde abre a janela de 24h e cai na qualificação. Quem pede SAIR é suprimido e confirmado em uma frase. Silêncio segue cadência de 5 toques/10 dias, cada toque com motivo novo, último com saída explícita. Lead novo não espera lote: primeiro toque em até 5 minutos.
 3. **Qualificação consultiva (ordem das perguntas):** objetivo → país/região e o porquê → **intenção migratória cedo** (pretende morar lá? cidadania/visto/processo em andamento? — descobrir na reunião queima agenda) → perfil do imóvel e eliminatórios → orçamento completo (entrada + custos hoje, fluxo mensal na obra, real ou euro, financiamento pretendido sem promessa) → prazo e condição prévia → decisores → triagem fiscal/origem em nível raso (viabilidade e prazo, sem consultoria).
 4. **Score 0–100:** orçamento compatível 30 · objetivo claro e atendível 20 · prazo de decisão 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **Cortes:** ≥70 reunião agora; 45–69 nutrir com próximo passo datado e re-score a cada interação; <45 desqualificar com elegância e motivo padronizado. Critério eliminatório independente de score: objetivo = visto via imóvel, orçamento abaixo do piso da Itália com custos, opt-out.
 5. **Oferta de reunião:** só score ≥70 (exceção registrada: 60–69 com prazo ≤30 dias e decisor presente). Dois horários concretos, duração padrão única, vídeo, pauta declarada: simulação completa em euro e real, custos totais, esteira da compra e conta aberta de como a empresa é remunerada. Briefing único gerado pelo agente. Sem vaga: fila priorizada com expectativa honesta e nutrição ativa.
-6. **Confirmação anti-no-show:** véspera/manhã + link 30 min antes; sem confirmação, horário mantido; reagendamento em 1 toque. No-show: recuperação curta (3 toques/7 dias, informação nova) e re-score.
+6. **Confirmação anti-no-show:** véspera/manhã + link 30 min antes; sem confirmação, horário mantido; reagendamento em 1 toque. No-show (falta): recuperação curta (3 toques/7 dias, informação nova) e re-score.
 7. **Follow-up e nutrição:** qualificado sem reunião, toque a cada 7–10 dias com informação nova real (disponibilidade, condição, etapa de obra, câmbio do dia na simulação) — sem mensagens de cobrança de resposta. Pós-reunião é do consultor; IA só executa lembrete/documento a pedido. Nutrição longa mensal/trimestral com consentimento e saída fácil.
 8. **Handoff para humano:** a IA para e chama a SDR humana (ou o Alex, enquanto ela não opera) em sinal de compra, objeção profunda, dúvida jurídica/tributária, reclamação/irritação, pedido de humano, negociação, documento/contrato, dado sensível, conversa fora do roteiro por 2 trocas, ou lead de alto patrimônio. Handoff sempre com resumo — o cliente nunca repete o que já disse.
 
@@ -295,7 +295,7 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 ### 5.4 Especificação técnica
 
 - **Canal:** API oficial do WhatsApp Business (Meta Cloud API) no número da empresa, perfil comercial verificado (nome, site, endereço, CRECI). Fato confirmado por Alex em 11/12/2026: **não há API** — hoje só existe o número de WhatsApp do comercial, em aplicativo comum (número divulgado: (11) 95057-1534). Contratar/migrar para a API oficial é **entregável explícito da Fase 1, com dono e prazo**; o piloto do agente depende disso, e migrar número de app comum exige planejamento (janela, histórico e perfil). Fora da janela de 24h, só template aprovado; dentro dela, conversa livre do agente.
-- **Templates para aprovação na Meta (7):** reativação base, reativação Gioppo, confirmação de reunião, lembrete com link, follow-up com informação nova, material curado, encerramento/opt-out. Todos sem promessa de rentabilidade/visto/financiamento.
+- **Templates (modelos) para aprovação na Meta (7):** reativação base, reativação Gioppo, confirmação de reunião, lembrete com link, follow-up com informação nova, material curado, encerramento/opt-out. Todos sem promessa de rentabilidade/visto/financiamento.
 - **HubSpot:** agente lê o card antes de falar e escreve de volta estágio, campos, score, resumo, próxima ação + data, motivo de perda. Supressão central valendo para IA, SDR e consultores. Agendas integradas para oferta de horário real `[confirmar onde vivem as agendas]`.
 - **Base de treinamento versionada:** playbook de objeções, esteira de compra, catálogo aprovado com dono e validade, roteiros corrigidos, este desenho. Número novo só entra com dono + validade; conversa real revisada semanalmente vira ajuste (QA).
 - **Guardrails inegociáveis:** nunca prometer rentabilidade/valorização/visto/financiamento/data de entrega; imóvel em Portugal não dá visto; EB-5 é investimento em empresa, não compra de imóvel; nunca inventar preço/disponibilidade/condição; nunca se passar por humano; sem consultoria jurídica/tributária; sem número da matriz como se fosse da franquia; LGPD com consentimento registrado, identificação de origem, opt-out simples e imediato, dados mínimos.
@@ -317,21 +317,21 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 | | Portugal | Itália | EUA (foco Flórida) |
 |---|---|---|---|
 | Documento-chave | NIF (à distância, por procurador) | Codice fiscale (começar 6–8 semanas antes) | Passaporte; ITIN só para alugar/vender com tributação líquida |
-| Compromisso e sinal | CPCV, sinal 10–20% | Compromesso, caparra 10–20% | Purchase Agreement, earnest money 1–3% em escrow |
+| Compromisso e sinal | CPCV, sinal 10–20% | Compromesso, caparra 10–20% | Purchase Agreement, earnest money (sinal) 1–3% em escrow (custódia) |
 | Desistir depois | Perde o sinal (vendedor devolve em dobro) | Perde a caparra (idem) | Conforme contingências do contrato |
-| Financiamento não residente | Existe, LTV típico 60–70% | Existe, seletivo, LTV 50–60% | Foreign national loan, entrada 25–40% |
-| Custo além do preço (à vista) | ~8,5–9,5% | Usado ~8–12%; novo ~14–17% | Closing costs 2–5% |
-| Escritura | Escritura/Casa Pronta + registo predial | Rogito no notaio + trascrizione | Closing + deed registrado + title policy |
+| Financiamento não residente | Existe, LTV (financiamento) típico 60–70% | Existe, seletivo, LTV 50–60% | Foreign national loan, entrada 25–40% |
+| Custo além do preço (à vista) | ~8,5–9,5% | Usado ~8–12%; novo ~14–17% | Closing costs (custos) 2–5% |
+| Escritura | Escritura/Casa Pronta + registo predial | Rogito no notaio + trascrizione | Closing (fechamento) + deed (escritura) registrado + title policy |
 | Prazo compromisso → chaves | 4–12 semanas | À vista 2–4 meses; financiado 3–5 | À vista 10–21 dias; financiado 30–45 dias |
 | Comprar sem viajar | Sim, procuração apostilada | Sim, procura speciale | Em geral sim (assinatura eletrônica/RON, confirmar) |
-| Custo recorrente | IMI 0,3–0,45%/ano sobre VPT | IMU 0,76–1,06% (2ª casa) + TARI | Property tax ~0,8–2,2%/ano + HOA + seguro |
+| Custo recorrente | IMI 0,3–0,45%/ano sobre VPT | IMU 0,76–1,06% (2ª casa) + TARI | Property tax (imposto) ~0,8–2,2%/ano + HOA (condomínio) + seguro |
 | Imposto sobre aluguel local | IRS 25% sobre renda líquida | Cedolare secca 21% (26% no 2º de temporada) | 30% sobre bruto ou líquido via 1040-NR com ITIN |
-| Alerta maior | IMT 7,5% novo; Alojamento Local com contenção | Prima casa não vale; conformidade urbanística ≠ cadastral | Estate tax isenção US$ 60 mil; FIRPTA 15% na venda |
+| Alerta maior | IMT 7,5% novo; Alojamento Local com contenção | Prima casa não vale; conformidade urbanística ≠ cadastral | Estate tax (herança) isenção US$ 60 mil; FIRPTA 15% na venda |
 
 ### 6.2 Portugal
 
-- **Compro:** sem visto/residência e sem restrição à compra. Passaporte + NIF à distância por procurador (representante fiscal em 15 dias após virar proprietário). Conta portuguesa necessária na prática, obrigatória com crédito. Due diligence → CPCV com sinal de 10–20% (desistência do comprador perde o sinal; do vendedor, devolve em dobro) → escritura. 100% à distância é possível com procuração apostilada.
-- **Pago:** remessa rastreável com origem de fundos documentada; na planta, 10–30% de capital próprio antes das chaves. Financiamento para não residente existe nos principais bancos: LTV típico 60–70%, spread 0,5–1,0 p.p. sobre Euribor, taxa de esforço ≤45% desde 01/08/2026 — sem garantia de aprovação. Aprovação de crédito leva 1–3 meses.
+- **Compro:** sem visto/residência e sem restrição à compra. Passaporte + NIF à distância por procurador (representante fiscal em 15 dias após virar proprietário). Conta portuguesa necessária na prática, obrigatória com crédito. Due diligence (verificação) → CPCV com sinal de 10–20% (desistência do comprador perde o sinal; do vendedor, devolve em dobro) → escritura. 100% à distância é possível com procuração apostilada.
+- **Pago:** remessa rastreável com origem de fundos documentada; na planta, 10–30% de capital próprio antes das chaves. Financiamento para não residente existe nos principais bancos: LTV típico 60–70%, spread (margem) 0,5–1,0 p.p. sobre Euribor, taxa de esforço ≤45% desde 01/08/2026 — sem garantia de aprovação. Aprovação de crédito leva 1–3 meses.
 - **Escrituro:** escritura pública/documento autenticado/Casa Pronta, IMT e selo pagos antes, registo predial imediato. Cliente recebe escritura + certidão permanente (prova de propriedade).
 - **Acesso/uso:** chaves na escritura, gestão à distância. IMI 0,3–0,45%/ano sobre o VPT. Arrendamento longo: IRS 25% sobre renda líquida. Alojamento Local exige registo e Lisboa/Porto têm zonas de contenção — nunca prometer licença. Venda: mais-valia com 50% do ganho às taxas progressivas.
 - ⚠️ **Mudança crítica de 2026:** desde 25/05/2026 (DL 97/2026), não residente paga **IMT fixo de 7,5%**, sem escalões nem isenções, + selo 0,8%. Simulação antiga com tabela de residente está errada para este cliente e precisa sair de qualquer material. Custo total além do preço à vista: ~8,5–9,5%.
@@ -346,9 +346,9 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 
 ### 6.4 EUA (foco Flórida)
 
-- **Compro:** sem cidadania/visto. Passaporte + origem de fundos; ITIN não é exigido para ter o título à vista (é para alugar com tributação líquida e na venda/FIRPTA). Offer → Purchase Agreement, earnest money de 1–3% em escrow, contingências conforme contrato. Flórida é estado de title company. Sem viajar, em geral sim (assinatura eletrônica/RON — confirmar lender/title no dia 1). LLC não muda imposto de renda, não evita FIRPTA nem estate tax: estrutura decide com advogado/CPA antes do contrato.
-- **Pago:** wire para escrow, confirmando instruções por telefone (antifraude — golpe de wire é clássico). Na planta no sul da Flórida, depósitos de 20–50% antes do closing. Foreign national loan existe: entrada 25–40%, taxa acima da de residente, reservas de 3–12 meses.
-- **Escrituro:** closing + deed registrado no County + owner's title policy + settlement statement = prova de propriedade.
+- **Compro:** sem cidadania/visto. Passaporte + origem de fundos; ITIN não é exigido para ter o título à vista (é para alugar com tributação líquida e na venda/FIRPTA). Offer → Purchase Agreement, earnest money de 1–3% em escrow, contingências conforme contrato. Flórida é estado de title company. Sem viajar, em geral sim (assinatura eletrônica/RON — confirmar lender/title no dia 1). LLC (empresa) não muda imposto de renda, não evita FIRPTA nem estate tax: estrutura decide com advogado/CPA antes do contrato.
+- **Pago:** wire (transferência) para escrow, confirmando instruções por telefone (antifraude — golpe de wire é clássico). Na planta no sul da Flórida, depósitos de 20–50% antes do closing. Foreign national loan existe: entrada 25–40%, taxa acima da de residente, reservas de 3–12 meses.
+- **Escrituro:** closing + deed registrado no County + owner's title policy + settlement (liquidação) statement = prova de propriedade.
 - **Acesso/uso:** gestão 8–12% (longa duração) e 20–30% (temporada); property tax ~0,8–2,2%/ano conforme cidade; seguro caro na Flórida e flood à parte; aluguel de temporada só se HOA + cidade/condado + licença permitirem naquele endereço. Aluguel: 30% sobre o bruto ou líquido via 1040-NR com ITIN.
 - ⚠️ **Alertas obrigatórios antes da compra:** FIRPTA retém 15% do preço bruto na venda (antecipação, não imposto final) e o **estate tax tem isenção de apenas US$ 60 mil** para não residente, com alíquota de até 40% acima disso. Estrutura de compra nos EUA sem essa conversa é venda mal feita.
 
@@ -396,7 +396,7 @@ Nove decisões da casa estão marcadas no playbook e, enquanto não existirem, a
 
 **Em uma frase:** consultor, SDR e supervisor sobem de nível (Júnior → Pleno → Sênior) por resultado medido em ciclo de 4 meses, com fixos PJ definidos por Alex; a liderança (Supervisor → Coordenador → Gerente → Diretor) só nasce por gatilho de tamanho de equipe — e comissões, bonificações e overrides estão entre parênteses, para definir em reunião.
 
-**Explicação breve:** o comparador certo importa. Como a Lopes Mundi entrega reunião qualificada na agenda do consultor, ele não é corretor de plantão (comissão pura) nem SDR: é closer/AE B2B, com fixo PJ + fatia da comissão da casa. O SDR humano supervisiona a IA, então o fixo dele é de quem garante qualidade e show-up, não de quem disca — e o variável dele, a pedido do Alex, é **bonificação não habitual por fechamento do closer**: só ganha quando a casa ganha. Tudo PJ, e PJ precisa ganhar nominalmente 30–40% a mais que o CLT equivalente para empatar o ano (sem 13º, férias, FGTS). **Fixos definidos por Alex em 11/12/2026:** SDR R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 5.000; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo foram considerados superdimensionados por Alex. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado. Documento completo: `plano-cargos-carreira-salarios.md` (PCCS v2.1, com job description de cada cargo e nível).
+**Explicação breve:** o comparador certo importa. Como a Lopes Mundi entrega reunião qualificada na agenda do consultor, ele não é corretor de plantão (comissão pura) nem SDR: é closer/AE B2B, com fixo PJ + fatia da comissão da casa. O SDR humano supervisiona a IA, então o fixo dele é de quem garante qualidade e show-up, não de quem disca — e o variável dele, a pedido do Alex, é **bonificação não habitual por fechamento do closer**: só ganha quando a casa ganha. Tudo PJ, e PJ precisa ganhar nominalmente 30–40% a mais que o CLT equivalente para empatar o ano (sem 13º, férias, FGTS). **Fixos definidos por Alex em 11/12/2026:** SDR R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 5.000; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo foram considerados superdimensionados por Alex. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado. Documento completo: `plano-cargos-carreira-salarios.md` (PCCS v2.1, com job description (cargo) de cada cargo e nível).
 
 ### 9.1 Mercado (pesquisa 11/12/2026)
 
@@ -415,7 +415,7 @@ Nove decisões da casa estão marcadas no playbook e, enquanto não existirem, a
 
 Split é **sobre a comissão da casa, não sobre o VGV** (percentual a definir em reunião). (Cenário de estudo entre parênteses: com ticket de referência de R$ 1,09 mi e comissão da casa de 5%, a casa receberia ~R$ 54,5 mil por venda e um split de estudo de 30% valeria ~R$ 16,4 mil ao Pleno, mais o fixo; acelerador de estudo: +5 p.p. acima da meta do ciclo — definir em reunião.) Ramp-up de 90 dias (meta 30%/60%/100%), sem contar para rebaixamento. Comissão paga quando a casa recebe, com estorno proporcional em cancelamento. Em venda de ticket baixo (Itália € 27–74 mil), o split percentual gera valor pequeno — avaliar piso por venda fechada.
 
-**Critérios de subida:** Júnior → Pleno exige mínimo 1 ciclo completo, ≥2 vendas no ciclo, gates de qualidade (show-up, conversões, CRM ≥95%) em 3 de 4 meses e pipeline ≥3x a próxima meta. Pleno → Sênior exige 2 ciclos consecutivos ≥100% da meta (4 vendas/ciclo), gates cumpridos, mentoria comprovada e domínio da esteira — Sênior é o topo da trilha, então exige consistência, não um ciclo bom. Permanência: 70–99%. Rebaixamento: abaixo de 70% em 2 ciclos ou falha repetida de qualidade. Saída: abaixo de 50% em 2 ciclos ou falta grave.
+**Critérios de subida:** Júnior → Pleno exige mínimo 1 ciclo completo, ≥2 vendas no ciclo, gates (critérios) de qualidade (show-up, conversões, CRM ≥95%) em 3 de 4 meses e pipeline ≥3x a próxima meta. Pleno → Sênior exige 2 ciclos consecutivos ≥100% da meta (4 vendas/ciclo), gates cumpridos, mentoria comprovada e domínio da esteira — Sênior é o topo da trilha, então exige consistência, não um ciclo bom. Permanência: 70–99%. Rebaixamento: abaixo de 70% em 2 ciclos ou falha repetida de qualidade. Saída: abaixo de 50% em 2 ciclos ou falta grave.
 
 ### 9.3 SDR — Júnior, Pleno, Sênior, com bonificação não habitual por fechamento
 
@@ -675,7 +675,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 - [ ] 25. **PCCS — SDR Júnior/Pleno/Sênior** — fixo PJ definido por Alex (R$ 2.500 / 3.000 / 3.500) + bonificação não habitual por fechamento do closer (proposta de estudo: 2%/3%/4% da comissão bruta — definir em reunião) — decisão de Alex em 11/12/2026, sem componente por reunião.
 - [ ] 26. **PCCS — Consultor Júnior/Pleno/Sênior** — fixo PJ definido por Alex (R$ 3.500 / 4.000 / 5.000); split da comissão da casa por nível (proposta de estudo: 25%/30%/40% — definir em reunião), acelerador (definir em reunião), ramp-up.
 - [ ] 27. **Indicadores e critérios de subida de nível** — ciclo de 4 meses, gates de qualidade, promoção/manutenção/rebaixamento/saída de consultor e SDR.
-- [ ] 27-A. **Trilha de liderança e job descriptions** — Supervisor Júnior/Pleno/Sênior (fixo PJ definido por Alex: R$ 5.000 / 5.500 / 6.000) → Coordenador (R$ 7.500 e plano de carreiras L0–L4) → Gerente → Diretor (salários e variáveis entre parênteses, referência de mercado para definir em reunião), com gatilho de criação de cada cargo; ficha de job description de cada função e nível (missão, rotina, entregáveis, interfaces, competências).
+- [ ] 27-A. **Trilha de liderança e job descriptions (cargos)** — Supervisor Júnior/Pleno/Sênior (fixo PJ definido por Alex: R$ 5.000 / 5.500 / 6.000) → Coordenador (R$ 7.500 e plano de carreiras L0–L4) → Gerente → Diretor (salários e variáveis entre parênteses, referência de mercado para definir em reunião), com gatilho de criação de cada cargo; ficha de job description de cada função e nível (missão, rotina, entregáveis, interfaces, competências).
 - [ ] 28. **Custo da estrutura e breakeven** — custo fixo de R$ 13,9 mil/mês sem o coordenador e R$ 21,4 mil com o fixo L0 (1 SDR Pleno + 2 consultores Pleno, fixos oficiais de Alex); (cenário de estudo entre parênteses: na meta, ~R$ 16,5 mil / ~R$ 24,0 mil e ~1 venda a cada 1,2–1,5 mês paga a estrutura completa — depende de comissão/bônus a definir em reunião); meta de 2/mês; liderança futura só nasce por gatilho.
 - [ ] 29. **Alerta das metas do coordenador** — metas atuais não reconciliam com o ticket de referência; o que esclarecer com o Oscar.
 

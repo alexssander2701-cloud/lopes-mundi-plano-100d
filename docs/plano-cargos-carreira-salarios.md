@@ -1,15 +1,15 @@
 # Lopes Mundi — PCCS do Comercial (Plano de Cargos, Carreira e Salários)
 
 **Versão:** 2.1 — 11/12/2026 (correção salarial de Alex: fixos oficiais por cargo/nível; supervisor também em Júnior/Pleno/Sênior; comissões, bonificações e overrides entre parênteses para definir em reunião)
-**Nota de versão (11/12/2026):** os **fixos PJ foram definidos por Alex** — SDR R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 5.000; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo anteriores foram considerados superdimensionados por Alex e ficam só como referência dentro dos parênteses. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado para definir em reunião. Única exceção: o plano de carreiras do coordenador, que é de Alex e permanece como está.
+**Nota de versão (11/12/2026):** os **fixos PJ foram definidos por Alex** — SDR (qualificador) R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 5.000; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo anteriores foram considerados superdimensionados por Alex e ficam só como referência dentro dos parênteses. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado para definir em reunião. Única exceção: o plano de carreiras do coordenador, que é de Alex e permanece como está.
 **Contexto:** plano de 100 dias (D1 = 15/12/2026; entregável de estruturação em 15/01/2027, com 2 consultores integrados + 1 SDR). Modelo: **IA no volume, humano de alto nível no fechamento**; SDR humana supervisiona a IA e assume atendimentos prioritários. Até janeiro/2027, Alex (coordenador) recebe reuniões sozinho.
 **Status:** desenho para os primeiros 30 dias. Números de mercado têm fonte e data; números de desenho são proposta a validar no Passo 0. **A comissão da Lopes Mundi não é publicada e não foi inventada aqui** — onde ela importa, trabalhamos com cenários explícitos (3%, 4%, 5%, 6% sobre o VGV).
 
 **O que mudou da v1 para a v2:**
 1. Consultor sai de 4 faixas (Júnior–Master) para **3 níveis: Júnior, Pleno, Sênior** — o Sênior absorve a economia do antigo Master.
-2. SDR sai de I/II/III para **Júnior, Pleno, Sênior**, e o variável vira **bonificação não habitual por fechamento do closer** (pedido de Alex), com análise de trade-off e opção B.
+2. SDR sai de I/II/III para **Júnior, Pleno, Sênior**, e o variável vira **bonificação não habitual por fechamento do closer (fechador)** (pedido de Alex), com análise de trade-off e opção B.
 3. Entra a **trilha de liderança** completa (Supervisor, Coordenador, Gerente, Diretor) com missão, span, remuneração, indicadores, critérios de subida e **gatilho de criação** de cada cargo.
-4. Entra o **job description** de cada cargo e nível (seção 6), em ficha reutilizável para contratação e integração.
+4. Entra o **job description (cargo)** de cada cargo e nível (seção 6), em ficha reutilizável para contratação e integração.
 5. **v2.1:** fixos oficiais de Alex aplicados (ver nota de versão); supervisor ganha níveis Júnior/Pleno/Sênior; todo percentual de comissão/bônus/override do desenho vai entre parênteses para definir em reunião.
 
 ---
@@ -38,7 +38,7 @@ Estrutura comum: **fixo + variável por reunião qualificada/SQL/pipeline**; var
 | Prática alto padrão SP (PilarHomes, nov/2026) | (referência de mercado: comissão típica ~6%; 5%–6% frequente no alto padrão; 4%–6% em R$ 5–10 mi; 3%–6% acima de R$ 10 mi) |
 | Divisão interna (exemplos de mercado, 2026) | (referências de mercado: associado com **40% da comissão da imobiliária** é exemplo recorrente; exemplo de casa: imobiliária 50%, corretor vendedor 30%, captador 20%, gerente 5% saindo da parte da casa; parceria entre imobiliárias: 70/30, 60/40 ou 50/50 — contrato-padrão COFECI). Sem combinado escrito, divisão em partes iguais (Código Civil, art. 728) |
 
-Leitura: no imobiliário tradicional, **fixo é exceção e ajuda de custo é baixa** porque o corretor capta o próprio lead. Na Lopes Mundi o desenho é outro — IA + SDR entregam reunião qualificada e o consultor é closer consultivo de ticket alto. O comparável correto é **closer/AE B2B** (fixo PJ R$ 4.000–5.000 inside; AE fixo típico R$ 7.700), não o corretor de plantão. É isso que justifica fixo PJ acima da ajuda de custo imobiliária — e split de comissão (a definir em reunião) menor que o do corretor autônomo, porque a casa entrega o funil.
+Leitura: no imobiliário tradicional, **fixo é exceção e ajuda de custo é baixa** porque o corretor capta o próprio lead (contato). Na Lopes Mundi o desenho é outro — IA + SDR entregam reunião qualificada e o consultor é closer consultivo de ticket (valor) alto. O comparável correto é **closer/AE B2B** (fixo PJ R$ 4.000–5.000 inside; AE fixo típico R$ 7.700), não o corretor de plantão. É isso que justifica fixo PJ acima da ajuda de custo imobiliária — e split (divisão) de comissão (a definir em reunião) menor que o do corretor autônomo, porque a casa entrega o funil.
 
 ### 1.3 Liderança comercial (supervisor, gerente, diretor) — pesquisa complementar 11/12/2026
 
@@ -64,7 +64,7 @@ Leitura para a Lopes Mundi: supervisor e gerente de imobiliária de rua ganham m
 
 | Transição | Faixa de referência | Fonte |
 |---|---|---|
-| Lead → contato efetivo | 40%–50% | ImobiSoft, benchmarks 2026 |
+| Lead → contato efetivo | 40%–50% | ImobiSoft, benchmarks (referências) 2026 |
 | Contato → visita/reunião | 35%–45% | ImobiSoft |
 | Visita/reunião → proposta | 35%–45% | ImobiSoft |
 | Proposta → fechamento | 30%–40% | ImobiSoft |
@@ -113,7 +113,7 @@ Fixos definidos por Alex em 11/12/2026 (R$ 3.500 / R$ 4.000 / R$ 5.000). Ancorag
 | (5%) | (R$ 54.500) | (R$ 13.625) | (R$ 16.350) | (R$ 21.800) |
 | (6%) | (R$ 65.400) | (R$ 16.350) | (R$ 19.620) | (R$ 26.160) |
 
-Regras de pagamento (proposta): comissão paga **quando a casa recebe** (não na assinatura, se o recebimento for parcelado — repasse proporcional ao recebido); distrato/cancelamento com devolução da comissão da casa gera estorno proporcional do split; venda com dois consultores divide o split meio a meio salvo registro prévio no CRM; lead de carteira própria do consultor (origem comprovada fora do funil) (proposta de estudo: ganha +5 p.p. de split — definir em reunião). Em venda de ticket baixo (Itália €27–74 mil), o split percentual gera valor pequeno — avaliar piso por venda fechada no Passo 0.
+Regras de pagamento (proposta): comissão paga **quando a casa recebe** (não na assinatura, se o recebimento for parcelado — repasse proporcional ao recebido); distrato/cancelamento com devolução da comissão da casa gera estorno proporcional do split; venda com dois consultores divide o split meio a meio salvo registro prévio no CRM (sistema); lead de carteira própria do consultor (origem comprovada fora do funil) (proposta de estudo: ganha +5 p.p. de split — definir em reunião). Em venda de ticket baixo (Itália €27–74 mil), o split percentual gera valor pequeno — avaliar piso por venda fechada no Passo 0.
 
 **Ramp-up:** primeiros 90 dias com meta de resultado proporcional (30%/60%/100%) e meta de atividade integral desde o mês 1. Fixo integral desde o dia 1 — é o preço de atrair closer de alto nível sem ele precisar de outro emprego.
 
@@ -124,12 +124,12 @@ Resultado esperado do funil: reuniões realizadas × 40% (→proposta) × 30% (�
 | Indicador | Júnior | Pleno | Sênior |
 |---|---:|---:|---:|
 | Reuniões qualificadas realizadas/mês | 6–8 | 10–12 | 16–20 |
-| Show-up das reuniões dele | ≥ 65% | ≥ 70% | ≥ 75% |
+| Show-up (comparecimento) das reuniões dele | ≥ 65% | ≥ 70% | ≥ 75% |
 | Reunião → proposta | ≥ 35% | ≥ 40% | ≥ 45% |
 | Proposta → fechamento | ≥ 25% | ≥ 30% | ≥ 35% |
 | **Vendas/ciclo (4 meses)** | **2** | **4** | **8** |
 | VGV/ciclo no ticket de referência | ~R$ 2,2 mi | ~R$ 4,4 mi | ~R$ 8,7 mi |
-| Pipeline ativo (cobertura) | ≥ 3x a meta do ciclo | ≥ 3x | ≥ 3x |
+| Pipeline (funil) ativo (cobertura) | ≥ 3x a meta do ciclo | ≥ 3x | ≥ 3x |
 | Higiene de CRM (etapas, motivo de perda, próximo passo) | ≥ 95% | ≥ 95% | ≥ 95% |
 | Tempo de resposta a lead quente repassado | ≤ 1h útil | ≤ 1h útil | ≤ 30 min |
 | Mentoria e padrão | — | apoia Júnior em reunião quando pedido | mentora Júnior/Pleno; referência de esteira e objeções |
@@ -185,8 +185,8 @@ Fixos definidos por Alex em 11/12/2026 (R$ 2.500 / R$ 3.000 / R$ 3.500). Ancorag
 | Reuniões qualificadas realizadas/mês (equipe) | 16 | 24 | 32 |
 | Show-up | ≥ 65% | ≥ 70% | ≥ 75% |
 | Reuniões aceitas pelo consultor (qualidade) | ≥ 75% | ≥ 80% | ≥ 85% |
-| Lead → reunião agendada (sobre leads trabalhados pela IA+SDR) | ≥ 8% | ≥ 10% | ≥ 12% |
-| Opt-out nas reativações | ≤ 3% | ≤ 2% | ≤ 2% |
+| Lead → reunião agendada (sobre leads (contatos) trabalhados pela IA+SDR) | ≥ 8% | ≥ 10% | ≥ 12% |
+| Opt-out (recusa) nas reativações | ≤ 3% | ≤ 2% | ≤ 2% |
 | Tempo de 1ª resposta (IA, supervisionado) | ≤ 5 min em horário estendido | idem | idem |
 | Conversas quentes assumidas e resolvidas sem escalação | — | ≥ 80% | ≥ 90% |
 | Higiene de CRM / dados de qualificação completos | ≥ 95% | ≥ 95% | ≥ 98% |
@@ -239,7 +239,7 @@ Diretor Comercial          ← ativa com múltiplas gerências/unidades
 - **Span de controle:** direto sobre supervisores (até 3) e, enquanto não houver supervisor, direto sobre toda a equipe (até ~6 pessoas sem perder qualidade; acima disso, cria o supervisor).
 - **Gatilho:** já ativo — é o cargo do Alex desde a contratação.
 - **Remuneração:** plano próprio **L0–L4 já existente** (fixo PJ R$ 7.500→13.000; variável 0,20%→0,35% sobre o faturamento efetivado da equipe; ciclo de 4 meses, meta em 3 de 4). Dois ajustes recomendados: (1) definir "faturamento efetivado" por escrito (recomendação: comissão da casa efetivamente recebida no período); (2) o variável sair da parte da casa, nunca do split do consultor. Alerta da seção 2 continua valendo: as metas por consultor do plano não reconciliam com o ticket de referência e precisam ser esclarecidas com o Oscar.
-- **Indicadores:** resultado da operação vs meta (vendas, VGV, comissão recebida); custo da estrutura vs breakeven; funil saudável (reuniões, show-up, conversões); formação de equipe (contratações certas, ramp-up, promoções); previsibilidade (pipeline ≥3x, forecast do ciclo).
+- **Indicadores:** resultado da operação vs meta (vendas, VGV, comissão recebida); custo da estrutura vs breakeven (equilíbrio); funil saudável (reuniões, show-up, conversões); formação de equipe (contratações certas, ramp-up, promoções); previsibilidade (pipeline ≥3x, forecast do ciclo).
 - **Critério de subida (→ Gerente):** operação com 2+ supervisores ou 10+ consultores rodando, 2 ciclos consecutivos ≥100% da meta da operação e sucessor pronto para a coordenação. Na prática, é a evolução natural do Alex conforme a estrutura cresce — o título acompanha o tamanho, não o contrário.
 
 ### 4.3 Gerente Comercial
@@ -277,7 +277,7 @@ Diretor Comercial          ← ativa com múltiplas gerências/unidades
 
 ## 5. Custo da estrutura inicial e breakeven
 
-Premissas explícitas: estrutura inicial com **1 SDR + 2 consultores, todos assumidos no nível Pleno** (fixos oficiais de Alex: SDR Pleno R$ 3.000; Consultor Pleno R$ 4.000 cada), ferramentas/IA/telefonia estimadas em R$ 2.000/mês (estimativa — validar com CRM e API de WhatsApp reais), ajudas de R$ 300 × 3 = R$ 900. Comissão de consultor só existe com venda (não é custo fixo). Coordenador: fixo L0 R$ 7.500 mostrado separado. Supervisor/gerente/diretor: **custo zero agora** — só nascem nos gatilhos da seção 4. O bônus do SDR depende de percentual ainda não definido, por isso entra só como cenário entre parênteses.
+Premissas explícitas: estrutura inicial com **1 SDR + 2 consultores, todos assumidos no nível Pleno** (fixos oficiais de Alex: SDR Pleno R$ 3.000; Consultor Pleno R$ 4.000 cada), ferramentas/IA/telefonia estimadas em R$ 2.000/mês (estimativa — validar com CRM e API (integração) de WhatsApp reais), ajudas de R$ 300 × 3 = R$ 900. Comissão de consultor só existe com venda (não é custo fixo). Coordenador: fixo L0 R$ 7.500 mostrado separado. Supervisor/gerente/diretor: **custo zero agora** — só nascem nos gatilhos da seção 4. O bônus do SDR depende de percentual ainda não definido, por isso entra só como cenário entre parênteses.
 
 | Item | R$/mês |
 |---|---:|
@@ -304,7 +304,7 @@ Sensibilidade: se o ticket real for metade do de referência (~R$ 545 mil), (no 
 
 ---
 
-## 6. Job descriptions — ficha de cada cargo e nível
+## 6. Job descriptions (cargos) — ficha de cada cargo e nível
 
 Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha: missão, responsabilidades, rotina típica, entregáveis, interfaces, competências/perfil e indicadores (ligados aos critérios de subida das seções 3 e 4). O que muda entre níveis está marcado em **"Diferença para o nível anterior"**.
 
@@ -314,14 +314,14 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 - **Responsabilidades:** monitorar as conversas da IA em tempo real e corrigir desvios; responder exceções simples; confirmar reuniões (lembrete e remarcação); manter o CRM limpo (etapa, próximo passo, motivo de perda); escalar atendimento prioritário/complexa para o SDR Pleno/Sênior ou coordenador.
 - **Rotina típica:** dia — fila de conversas da IA, confirmações do dia seguinte, higiene de CRM; semana — revisão de QA com o coordenador, estudo de roteiro/objeções/esteira.
 - **Entregáveis:** reuniões confirmadas, CRM atualizado, lista diária de exceções e escalações, relatório de opt-outs.
-- **Interfaces:** agente de IA (supervisiona e corrige); SDR Pleno/Sênior (recebe orientação, escala); consultores (entrega reunião confirmada com briefing); coordenador (recebe metas e feedback de QA).
+- **Interfaces:** agente de IA (supervisiona e corrige); SDR Pleno/Sênior (recebe orientação, escala); consultores (entrega reunião confirmada com briefing (resumo)); coordenador (recebe metas e feedback (retorno) de QA).
 - **Competências/perfil:** escrita impecável em português, velocidade de resposta, organização, conforto com ferramenta (CRM, WhatsApp Business), interesse genuíno por mercado imobiliário internacional. Experiência prévia em pré-vendas é desejável, não obrigatória.
 - **Indicadores:** reuniões realizadas da equipe ≥16/mês, show-up ≥65%, qualidade aceita ≥75%, CRM ≥95%, opt-out ≤3%, QA da IA ≥90%.
 
 ### 6.2 SDR Pleno
 
 - **Missão:** transformar a base e os leads novos em reuniões qualificadas que o consultor aceita — supervisionando a IA e assumindo as conversas que importam.
-- **Responsabilidades:** tudo do Júnior, mais: assumir atendimento prioritário/complexa até o agendamento; qualificar perfil × perfil de compra nas exceções que a IA não resolve; cuidar da cadência de reativação e follow-up; garantir o briefing completo de cada reunião; propor ajustes de roteiro a partir das conversas reais.
+- **Responsabilidades:** tudo do Júnior, mais: assumir atendimento prioritário/complexa até o agendamento; qualificar perfil × perfil de compra nas exceções que a IA não resolve; cuidar da cadência de reativação e follow-up (acompanhamento); garantir o briefing completo de cada reunião; propor ajustes de roteiro a partir das conversas reais.
 - **Rotina típica:** dia — atendimentos prioritários, confirmações críticas, fila de reativação por lote; semana — QA amostral das conversas da IA, reunião de funil com coordenador, análise de motivos de perda/opt-out.
 - **Entregáveis:** ~24 reuniões realizadas/mês da equipe com briefing, cadências executadas, relatório semanal de funil (resposta, qualificação, show-up, opt-out), sugestões de roteiro testadas.
 - **Interfaces:** agente de IA (supervisiona, corrige, alimenta roteiro); consultores (entrega reunião + briefing, recebe feedback de qualidade); coordenador (metas, QA, destrave); SDR Júnior (orienta no dia a dia).
@@ -332,10 +332,10 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.3 SDR Sênior
 
 - **Missão:** ser o dono da qualidade e do volume do topo do funil — a IA e os SDRs rendem o que ele desenha, audita e corrige.
-- **Responsabilidades:** tudo do Pleno, mais: desenhar e testar roteiros, cadências e critérios de score; auditar QA e treinar SDR Júnior/Pleno; cuidar dos segmentos de alto valor (alto patrimônio, base Gioppo & Conti); analisar o funil e propor experimentos (mensagem, lote, horário) com medição.
-- **Rotina típica:** dia — conversas de alto valor e exceções críticas; semana — QA estruturado, treinamento da equipe de SDR, experimento de funil, relatório de performance do topo do funil para o coordenador.
+- **Responsabilidades:** tudo do Pleno, mais: desenhar e testar roteiros, cadências e critérios de score (pontuação); auditar QA e treinar SDR Júnior/Pleno; cuidar dos segmentos de alto valor (alto patrimônio, base Gioppo & Conti); analisar o funil e propor experimentos (mensagem, lote, horário) com medição.
+- **Rotina típica:** dia — conversas de alto valor e exceções críticas; semana — QA estruturado, treinamento da equipe de SDR, experimento de funil, relatório de performance (desempenho) do topo do funil para o coordenador.
 - **Entregáveis:** ~32 reuniões realizadas/mês da equipe, roteiros versionados e testados, equipe de SDR treinada, relatório de experimentos com resultado.
-- **Interfaces:** agente de IA (dono do roteiro e dos guardrails); SDR Júnior/Pleno (treina e audita); consultores (qualidade da reunião); coordenador/supervisor (performance e experimentos).
+- **Interfaces:** agente de IA (dono do roteiro e dos guardrails (limites)); SDR Júnior/Pleno (treina e audita); consultores (qualidade da reunião); coordenador/supervisor (performance e experimentos).
 - **Competências/perfil:** tudo do Pleno, mais: pensamento analítico de funil, capacidade de treinar outros, repertório de objeções e esteira por país, critério para dizer "este lead não é perfil" mesmo sob pressão de volume.
 - **Indicadores:** reuniões realizadas ≥32/mês, show-up ≥75%, qualidade aceita ≥85%, lead→agendada ≥12%, opt-out ≤2%, atendimentos prioritários resolvidas ≥90%, CRM ≥98%, QA ≥95% + melhoria de roteiro implantada e medida por ciclo.
 - **Diferença para o Pleno:** deixa de ser executor sênior e vira multiplicador — o resultado dele é o resultado do topo do funil inteiro; é o candidato natural a Supervisor quando a célula nascer.
@@ -364,7 +364,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.6 Consultor Sênior
 
 - **Missão:** ser a referência de fechamento da casa — maior carteira, clientes de alto patrimônio e o padrão que os outros consultores copiam.
-- **Responsabilidades:** tudo do Pleno, mais: atender alto patrimônio e casos complexos (estrutura, múltiplos países, decisores múltiplos); mentorar Júnior/Pleno (acompanhar reunião, revisar proposta, destrave); alimentar o playbook com o que funciona; representar a Lopes Mundi em eventos/parcerias quando designado.
+- **Responsabilidades:** tudo do Pleno, mais: atender alto patrimônio e casos complexos (estrutura, múltiplos países, decisores múltiplos); mentorar Júnior/Pleno (acompanhar reunião, revisar proposta, destrave); alimentar o playbook (manual) com o que funciona; representar a Lopes Mundi em eventos/parcerias quando designado.
 - **Rotina típica:** dia — reuniões de alto valor e negociações finais; semana — mentoria, pipeline review da própria carteira, contribuição ao playbook/treinamento.
 - **Entregáveis:** 16–20 reuniões realizadas/mês, 8 vendas/ciclo, mentorados evoluindo de nível, casos complexos fechados sem ruído jurídico/comercial.
 - **Interfaces:** SDR Sênior (qualidade e roteamento de alto valor); coordenador/supervisor (forecast, alçada ampliada, estratégia de carteira); Júnior/Pleno (mentoria); parceiros estratégicos.
@@ -377,7 +377,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.7 Supervisor Comercial
 
 - **Missão:** fazer uma célula (SDR + consultores) bater a meta do ciclo com processo, ritmo e qualidade.
-- **Responsabilidades:** rotina diária da célula (fila, reuniões, follow-ups); acompanhar reunião e conversa por amostragem (QA) e dar feedback; destrave de negociação e objeção dura; garantir CRM, cadência e SLA; integrar e ramp-up de quem entra; reportar forecast da célula ao coordenador.
+- **Responsabilidades:** rotina diária da célula (fila, reuniões, follow-ups); acompanhar reunião e conversa por amostragem (QA) e dar feedback; destrave de negociação e objeção dura; garantir CRM, cadência e SLA (prazo); integrar e ramp-up de quem entra; reportar forecast da célula ao coordenador.
 - **Rotina típica:** dia — stand-up curto da célula, QA de conversas/reuniões, destraves; semana — pipeline review da célula, treinamento pontual, relatório de indicadores.
 - **Entregáveis:** meta da célula no ciclo, forecast semanal confiável, equipe rampada e retida, QA registrado com plano de melhoria.
 - **Interfaces:** célula (lidera); agente de IA (qualidade das conversas da célula, via SDR Sênior); coordenador (meta, forecast, escalações); parceiros locais (destrave de esteira).
@@ -394,7 +394,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 - **Missão:** estruturar e operar o comercial inteiro — funil, IA, equipe, indicadores — e responder pelo resultado perante o sócio.
 - **Responsabilidades:** desenho e evolução do funil/processos/playbook; contratação, integração e desenvolvimento da equipe; metas, indicadores e reunião de resultado; qualidade do atendimento (QA, guardrails da IA); relação com parceiros (jurídico, câmbio, gestão, incorporadoras); forecast e breakeven da operação; imersão semanal com o sócio.
 - **Rotina típica:** dia — destraves, reuniões-chave (enquanto não há consultores, recebe as reuniões), fila de decisões; semana — reunião de indicadores, QA amostral, pipeline review, imersão com Oscar; ciclo — avaliação de níveis, plano de contratação por gatilho, revisão do PCCS.
-- **Entregáveis:** operação estruturada e vendendo, equipe formada e promovendo, forecast do ciclo, documentos vivos (playbook, scripts, esteira) atualizados.
+- **Entregáveis:** operação estruturada e vendendo, equipe formada e promovendo, forecast do ciclo, documentos vivos (playbook, scripts (roteiros), esteira) atualizados.
 - **Interfaces:** sócio Oscar (resultado, decisões); equipe/supervisores (lidera); agente de IA (dono dos guardrails e do roteiro, via SDR Sênior); parceiros e matriz Lopes; marketing (demanda e cadência).
 - **Competências/perfil:** construção de operação do zero, gestão de funil e indicadores, contratação e formação de closers, repertório de venda consultiva de ticket alto, firmeza ética comercial.
 - **Indicadores:** resultado da operação vs meta, custo vs breakeven, saúde do funil, formação/retenção da equipe, previsibilidade (pipeline ≥3x, forecast).

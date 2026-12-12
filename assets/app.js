@@ -95,8 +95,8 @@ document.addEventListener('touchend',e=>{
 // Linha do tempo interativa
 const TL=[
  {t:'D1 · 15/12/2026 — o plano começa',p:'Apresentação do plano, levantamento do ponto de partida e primeiras decisões na fila. Frente A e Frente B andando juntas desde o primeiro dia.'},
- {t:'D30 · 15/01/2027 — setor estruturado',p:'Comercial estruturado, 2 consultores integrados, SDR operando com a IA. PCCS, comissão e reserva definidos.'},
- {t:'D60 · fevereiro/2027 — vendendo com processo',p:'Reativação em ritmo, playbook próprio v1, site/redes corrigidos, indicadores medidos e metas revisadas com dado real.'},
+ {t:'D30 · 15/01/2027 — setor estruturado',p:'Comercial estruturado, 2 consultores integrados, SDR (qualificador) operando com a IA. PCCS, comissão e reserva definidos.'},
+ {t:'D60 · fevereiro/2027 — vendendo com processo',p:'Reativação em ritmo, playbook (manual) próprio v1, site/redes corrigidos, indicadores medidos e metas revisadas com dado real.'},
  {t:'D100 · 24/03/2027 — escala e autonomia',p:'Equipe dimensionada por indicadores de demanda, IA ampliada, PCCS revisado com conversão real e plano do próximo ciclo apresentado.'}
 ];
 const panel=document.getElementById('tl-panel');
@@ -121,7 +121,7 @@ function openExplain(key,el){
   const src=document.getElementById('ex-'+key);
   if(!src)return;
   exKicker.textContent=src.dataset.kicker||'';exKicker.style.display=exKicker.textContent?'':'none';
-  exTitle.textContent=src.dataset.title||'';
+  exTitle.textContent=src.dataset.title||'';annotateGloss(exTitle);
   exBody.innerHTML=src.innerHTML;
   exReturnFocus=el||document.activeElement;
   exOverlay.hidden=false;
@@ -146,3 +146,59 @@ document.querySelectorAll('[data-explain]').forEach(el=>{
 });
 exClose.onclick=closeExplain;
 exOverlay.addEventListener('click',e=>{if(e.target===exOverlay)closeExplain();});
+
+
+// Termos em inglês ganham explicação de uma palavra em português entre
+// parênteses, na primeira ocorrência de cada tela e de cada painel.
+const EN_GLOSS=[
+ ['job descriptions','cargos'],['job description','cargo'],['earnest money','sinal'],['estate tax','herança'],
+ ['golden visa','visto'],['green card','residência'],
+ ['playbooks','manuais'],['playbook','manual'],
+ ['scripts','roteiros'],['script','roteiro'],
+ ['templates','modelos'],['template','modelo'],
+ ['leads','contatos'],['lead','contato'],
+ ['pipeline','funil'],['score','pontuação'],['handoff','passagem'],
+ ['show-up','comparecimento'],['closer','fechador'],['closing','fechamento'],
+ ['earnest','sinal'],['escrow','custódia'],['deed','escritura'],
+ ['follow-up','acompanhamento'],['opt-in','consentimento'],['opt-out','recusa'],
+ ['breakeven','equilíbrio'],['briefing','resumo'],['marketing','divulgação'],
+ ['guardrails','limites'],['gates','critérios'],['split','divisão'],
+ ['ticket','valor'],['slide','tela'],
+ ['SDR','qualificador'],['API','integração'],['CRM','sistema'],
+ ['SLA','prazo'],['FIRPTA','retenção'],['HOA','condomínio'],['LLC','empresa']
+];
+const glossRe=new RegExp('(?<![A-Za-zÀ-ÿ-])('+EN_GLOSS.map(g=>g[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![A-Za-zÀ-ÿ-])','gi');
+const glossMap=Object.fromEntries(EN_GLOSS.map(g=>[g[0].toLowerCase(),g[1]]));
+function annotateGloss(root){
+  const seen=new Set();
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+  const nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const node of nodes){
+    if(node.parentElement?.closest('.en-gloss,script,style'))continue;
+    const text=node.nodeValue;
+    glossRe.lastIndex=0;
+    let m,out=null,last=0,changed=false;
+    while((m=glossRe.exec(text))){
+      const key=m[1].toLowerCase();
+      if(seen.has(key))continue;
+      seen.add(key);
+      // Já explicado entre parênteses logo em seguida: não duplicar.
+      if(/^\s*\([a-zà-ÿ]/.test(text.slice(glossRe.lastIndex)))continue;
+      if(!out)out=document.createDocumentFragment();
+      out.appendChild(document.createTextNode(text.slice(last,glossRe.lastIndex)));
+      const span=document.createElement('span');
+      span.className='en-gloss';
+      span.textContent=' ('+glossMap[key]+')';
+      out.appendChild(span);
+      last=glossRe.lastIndex;
+      changed=true;
+    }
+    if(changed){
+      out.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(out,node);
+    }
+  }
+}
+document.querySelectorAll('.slide').forEach(annotateGloss);
+document.querySelectorAll('#explain-sources > div').forEach(annotateGloss);

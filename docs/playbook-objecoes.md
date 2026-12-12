@@ -1,4 +1,4 @@
-# Lopes Mundi — Playbook de Objeções do Cliente
+# Lopes Mundi — Playbook (manual) de Objeções do Cliente
 
 **Versão:** 1.0 · 11/12/2026 · **Uso:** treinamento e consulta em atendimento (WhatsApp, ligação e reunião)
 **Modelo de atendimento:** SDR (agente de IA no volume + SDR humana supervisionando) qualifica e agenda; consultor entra na reunião e fecha. Cada objeção traz a etiqueta de quem responde.
@@ -13,19 +13,19 @@ Nunca responda uma objeção que ainda não compreendeu. "Vou pensar", "está ca
 **Etiquetas de responsabilidade:**
 - **[SDR/IA]** — a SDR (humana ou IA) responde e resolve no contato.
 - **[SDR ponte → Consultor]** — a SDR acolhe, dá **uma frase de ponte** (a resposta curta) e agenda; quem aprofunda é o consultor na reunião. SDR não rebate fundo, não improvisa jurídico/tributário e não negocia.
-- **[Consultor]** — só o consultor responde, na reunião ou no follow-up.
+- **[Consultor]** — só o consultor responde, na reunião ou no follow-up (acompanhamento).
 
 **Formato de cada objeção:** o que o cliente realmente está dizendo · resposta pronta (WhatsApp curta; versão reunião quando difere) · pergunta de avanço · o que nunca dizer.
 
 **Regras inegociáveis:**
 1. Nenhuma promessa de rentabilidade, valorização, visto/residência, financiamento aprovado ou data de entrega sem confirmação da incorporadora.
-2. Imóvel em Portugal **não dá visto** — o Golden Visa imobiliário acabou em outubro/2023. Quem quer morar legalmente recebe orientação à parte (Gioppo & Conti), sem promessa e sem colar o imóvel ao visto.
+2. Imóvel em Portugal **não dá visto** — o Golden Visa (visto) imobiliário acabou em outubro/2023. Quem quer morar legalmente recebe orientação à parte (Gioppo & Conti), sem promessa e sem colar o imóvel ao visto.
 3. Não transferir números da matriz LPS Brasil (90 anos, B3, VGV do grupo) como se fossem da Lopes Mundi. A rede é respaldo; a prova da franquia é [prova a construir].
 4. Dúvida jurídica ou tributária específica não se improvisa: acolhe, registra e encaminha (Gioppo & Conti para o jurídico da compra; contador do cliente para o fiscal dele).
 5. Urgência só com fato confirmado (disponibilidade real, condição com prazo real). Escassez inventada está proibida.
 6. Colchete com nome/dado do atendimento ([nome], [empreendimento], [data]) é informação pessoal de quem atende — preencher sempre. Colchete **[definir]** é decisão da casa ainda não tomada: não chutar o valor para o cliente; usar a frase de ponte indicada e registrar a pergunta.
 
-**Registro:** toda objeção relevante vai para o CRM com as palavras do cliente, a resposta dada e a próxima ação com data. Objeção não registrada volta na reunião como surpresa.
+**Registro:** toda objeção relevante vai para o CRM (sistema) com as palavras do cliente, a resposta dada e a próxima ação com data. Objeção não registrada volta na reunião como surpresa.
 
 ---
 
@@ -53,10 +53,10 @@ Nunca responda uma objeção que ainda não compreendeu. "Vou pensar", "está ca
 - **Leitura:** silêncio não é objeção, é ausência de prioridade. Cada toque precisa trazer um motivo novo, não um lembrete de que ele não respondeu.
 - **Cadência:** 1 ligação + WhatsApp por dia de contato, horários variados, máximo de 5 toques em 10 dias para base fria. Cada mensagem com uma informação ou pergunta nova (mudança de disponibilidade real, condição nova, pergunta de objetivo). Última mensagem com saída explícita: "Se não for o momento, me diz 'depois' que eu só volto quando você chamar; se não for mais do seu interesse, responde SAIR que eu encerro."
 - **Avanço:** pergunta binária fácil de responder ("Portugal continua nos seus planos ou mudou para outro país?").
-- **Nunca:** "você viu minha mensagem?", culpa, urgência artificial, 3 ligações seguidas antes do WhatsApp, continuar após opt-out.
+- **Nunca:** "você viu minha mensagem?", culpa, urgência artificial, 3 ligações seguidas antes do WhatsApp, continuar após opt-out (recusa).
 
 ### 1.5 "Me manda no WhatsApp que eu vejo depois" (fugindo da ligação) — [SDR/IA]
-- **Leitura:** ele quer controle do tempo e medo de pitch ao telefone. Aceitar sem combinar o próximo passo é perder o lead para a caixa de entrada.
+- **Leitura:** ele quer controle do tempo e medo de pitch (apresentação) ao telefone. Aceitar sem combinar o próximo passo é perder o lead (contato) para a caixa de entrada.
 - **Resposta:** "Mando sim, [nome]. Para não te enviar material genérico, me responde só duas coisas por aqui mesmo: o objetivo é morar, investir ou plano B? E qual faixa você imagina investir? Com isso te mando só o que faz sentido — e a gente combina um horário curto para eu te explicar os números."
 - **Avanço:** as duas perguntas; respondidas, propor dois horários de reunião.
 - **Nunca:** despejar catálogo/PDF sem qualificação, "vou te mandar tudo e você me chama" (ele não chama).
@@ -115,7 +115,7 @@ Nunca responda uma objeção que ainda não compreendeu. "Vou pensar", "está ca
 - **Leitura:** ele quer uma resposta pronta para uma decisão que depende do objetivo dele. País "melhor" sem objetivo é opinião, não consultoria.
 - **Resposta (reunião):** "Depende do que o imóvel precisa fazer por você, [nome]. Para moradia e qualidade de vida, a conversa é uma; para renda em moeda forte, outra; para plano B da família, outra. Me confirma seu objetivo principal e seu prazo que eu te mostro, com números, onde cada país ganha e onde perde — inclusive onde a gente não recomenda comprar."
 - **Avanço:** ranquear critérios (objetivo, prazo, moeda, uso, saída) e só então recomendar país/região.
-- **Nunca:** empurrar o país do estoque, comparar país sem critério, falar de país sem script/dados validados como se dominasse — se Itália/EUA ainda não têm operação completa, dizer o que já está estruturado e o que está em construção [definir: países efetivamente à venda hoje].
+- **Nunca:** empurrar o país do estoque, comparar país sem critério, falar de país sem script (roteiro)/dados validados como se dominasse — se Itália/EUA ainda não têm operação completa, dizer o que já está estruturado e o que está em construção [definir: países efetivamente à venda hoje].
 
 ### 3.2 "Comprar imóvel me dá visto / residência?" — [SDR ponte → Consultor]
 - **Leitura:** muitas vezes o objetivo real é morar legalmente e o imóvel é o meio imaginado. Descobrir isso tarde queima a reunião e gera frustração — por isso a pergunta entra na qualificação, não só como objeção.
@@ -204,7 +204,7 @@ Nunca responda uma objeção que ainda não compreendeu. "Vou pensar", "está ca
 
 ### 4.8 "Quanto preciso ter hoje? E por mês?" (entrada e fluxo) — [SDR ponte → Consultor]
 - **Leitura:** ele está testando se cabe no bolso sem se expor. Qualificar só a entrada aprova quem trava na segunda parcela.
-- **Ponte (SDR):** alinhar os três números — disponível hoje para entrada + custos, fluxo mensal durante a obra (se planta) e se o recurso já está em euro ou em real — e registrar no briefing.
+- **Ponte (SDR):** alinhar os três números — disponível hoje para entrada + custos, fluxo mensal durante a obra (se planta) e se o recurso já está em euro ou em real — e registrar no briefing (resumo).
 - **Resposta (reunião):** simulação etapa a etapa com datas, valores em euro e real, câmbio do dia com ressalva de variação e o total desembolsado até a escritura. "Com esse fluxo, onde aperta para você?"
 - **Avanço:** se apertar, ajustar unidade/etapa — não empurrar a mesma unidade com desconto inventado.
 - **Nunca:** ancorar só a entrada, esconder custos da primeira etapa, prometer condição de pagamento que a incorporadora não confirmou.
@@ -267,7 +267,7 @@ Nunca responda uma objeção que ainda não compreendeu. "Vou pensar", "está ca
 - **Nunca:** "pensa com calma e me chama", desconto para encurtar o pensamento, encerrar sem próxima data.
 
 ### 6.2 "Preciso falar com minha esposa / marido / sócio" — [SDR ponte → Consultor]
-- **Leitura:** decisão de casal/família é a regra em ticket alto internacional. Pode ser verdade ou escudo — nos dois casos, a solução é incluir o decisor, não armar o cliente para vender em casa sozinho.
+- **Leitura:** decisão de casal/família é a regra em ticket (valor) alto internacional. Pode ser verdade ou escudo — nos dois casos, a solução é incluir o decisor, não armar o cliente para vender em casa sozinho.
 - **Ponte (SDR):** "Claro, é uma decisão de vocês. Vamos marcar um horário em que ele/ela possa estar junto? Assim o consultor mostra tudo para os dois e vocês decidem com a mesma informação."
 - **Resposta (reunião):** "Faz sentido, [nome]. Como ela também participa da decisão, minha sugestão é incluirmos vocês dois na próxima conversa: eu contextualizo o racional das opções diretamente e vocês avaliam juntos, sem você precisar repetir tudo em casa. Qual horário funciona para os dois?"
 - **Avanço:** agendar com os decisores; enviar resumo da simulação para os dois.

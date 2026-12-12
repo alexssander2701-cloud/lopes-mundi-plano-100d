@@ -1,6 +1,6 @@
-# Lopes Mundi — Roteiro Closer reestruturado
+# Lopes Mundi — Roteiro Closer (fechador) reestruturado
 
-**Versão:** 1.0 · 11/12/2026 · **Uso:** reunião consultiva por vídeo ou presencial · **Modelo aprovado:** SDR (IA no volume + humana supervisionando) qualifica e agenda; consultor entra somente na reunião, aprofunda o diagnóstico, apresenta curadoria, explica a esteira e pede a decisão. Até janeiro/2027, Alex conduz as reuniões; depois, Alex e os dois consultores.
+**Versão:** 1.0 · 11/12/2026 · **Uso:** reunião consultiva por vídeo ou presencial · **Modelo aprovado:** SDR (qualificador) (IA no volume + humana supervisionando) qualifica e agenda; consultor entra somente na reunião, aprofunda o diagnóstico, apresenta curadoria, explica a esteira e pede a decisão. Até janeiro/2027, Alex conduz as reuniões; depois, Alex e os dois consultores.
 
 > **Função do closer:** confirmar se o perfil e o perfil de compra levantados pelo SDR são reais, apresentar somente opções coerentes com esse diagnóstico, abrir todos os números e o caminho jurídico/operacional, tratar as objeções decisivas e sair com uma decisão ou próximo passo datado. Fechamento é consequência de diagnóstico, conta aberta e segurança — não pressão.
 
@@ -8,11 +8,11 @@
 
 ## 1. Regras da reunião
 
-1. **Não repetir o interrogatório do SDR.** Confirmar, aprofundar e corrigir o briefing; nunca fingir que ele não existe.
+1. **Não repetir o interrogatório do SDR.** Confirmar, aprofundar e corrigir o briefing (resumo); nunca fingir que ele não existe.
 2. **Curadoria, não catálogo.** Apresentar 2–3 opções no máximo, cada uma como hipótese ligada ao objetivo, com trade-offs explícitos.
 3. **Conta completa.** Preço, entrada, parcelas, custos de compra, câmbio do dia, custos recorrentes e remuneração da Lopes Mundi **[definir regra]** entram na conversa antes do pedido de decisão.
 4. **Nenhuma promessa indevida.** Não prometer rentabilidade, valorização, visto/residência, financiamento aprovado, desconto, disponibilidade ou data de entrega sem confirmação.
-5. **Imóvel não dá visto.** Em Portugal, o Golden Visa imobiliário acabou em outubro/2023. Caminho migratório é separado, sem promessa.
+5. **Imóvel não dá visto.** Em Portugal, o Golden Visa (visto) imobiliário acabou em outubro/2023. Caminho migratório é separado, sem promessa.
 6. **Preço e disponibilidade só validados.** Unidade, preço, condição e prazo precisam de dono e data de validade. Sem validação, não apresentar como fato.
 7. **Objeção é informação.** Método: **Ouvir → Explorar → Confirmar → Responder → Avançar**.
 8. **Toda reunião termina com próximo passo datado:** reserva, nova reunião com decisor, documentos/simulação complementar, retorno em data certa ou encerramento elegante.
@@ -33,7 +33,7 @@ Antes da reunião, revisar no HubSpot:
 - Orçamento completo: disponível hoje, reserva para custos, fluxo mensal, moeda e financiamento pretendido.
 - Prazo, gatilho, condição prévia e decisores.
 - Experiência/comparação, medo principal, objeções e critério de decisão.
-- Score por componente e produto/direção indicada pelo SDR.
+- Score (pontuação) por componente e produto/direção indicada pelo SDR.
 - O que foi prometido/enviado antes — material, simulação-tipo, horários e expectativas.
 
 Se faltar informação essencial, pedir complemento ao SDR antes da reunião ou abrir a reunião confirmando apenas o ponto faltante. Não transformar a reunião em nova qualificação do zero.
@@ -43,7 +43,7 @@ Se faltar informação essencial, pedir complemento ao SDR antes da reunião ou 
 Para cada opção, preparar:
 
 - Por que combina com objetivo, país/região, uso e fluxo do cliente.
-- Trade-off principal: localização × tamanho, pronto × planta, ticket × liquidez, uso × renda, preço × reforma.
+- Trade-off principal: localização × tamanho, pronto × planta, ticket (valor) × liquidez, uso × renda, preço × reforma.
 - Preço e disponibilidade validados, com data da validação.
 - Plano de pagamento por etapa e datas estimadas, sem prometer entrega.
 - Custos de compra e custos recorrentes estimados por país.
@@ -59,7 +59,7 @@ Montar antes da reunião, em moeda do imóvel e equivalente em real no câmbio d
 - Preço da unidade e plano de pagamento por etapa.
 - Entrada/sinal, parcelas durante obra e saldo na escritura/closing.
 - Custos de compra por país, honorários e registros.
-- Remessa do Brasil: câmbio, spread/tarifas e IOF conforme enquadramento a confirmar com a instituição.
+- Remessa do Brasil: câmbio, spread (margem)/tarifas e IOF conforme enquadramento a confirmar com a instituição.
 - Financiamento pretendido apenas como cenário, sem aprovação prometida.
 - Custos recorrentes: condomínio/HOA, imposto anual, seguro, gestão e manutenção quando aplicáveis.
 - Fluxo mensal/anual total, não só a entrada.
@@ -71,7 +71,7 @@ Referências operacionais da esteira pesquisada em 11/12/2026, sempre validar no
 |---|---:|---:|---:|
 | Portugal | ~8,5–9,5% à vista; IMT fixo de 7,5% para não residente desde 25/05/2026 + selo 0,8% | CPCV, sinal 10–20% | Compromisso → escritura 4–12 semanas; crédito pode levar 1–3 meses |
 | Itália | Usado ~8–12%; novo de construtora ~14–17%; luxo pode ser maior | Compromesso, caparra 10–20% | À vista 2–4 meses; financiado 3–5 meses |
-| EUA | Closing costs ~2–5% do preço | Earnest money 1–3% em escrow | À vista 10–21 dias; financiado 30–45 dias |
+| EUA | Closing costs (custos) ~2–5% do preço | Earnest money (sinal) 1–3% em escrow (custódia) | À vista 10–21 dias; financiado 30–45 dias |
 
 EUA só entra como produto apresentado se houver oferta real confirmada **[definir: países/produtos ativos]**. O catálogo visível levantado em 11/12/2026 era Portugal + Itália, sem imóvel nos EUA localizado.
 
@@ -79,7 +79,7 @@ EUA só entra como produto apresentado se houver oferta real confirmada **[defin
 
 - Link testado, câmera/áudio, apresentação/simulação aberta e documentos de apoio separados.
 - Mapa, planta, fotos/vídeo e andamento de obra somente se forem atuais e autorizados.
-- Esteira do país, checklist documental e ficha de reserva **[definir]** à mão.
+- Esteira do país, checklist (lista) documental e ficha de reserva **[definir]** à mão.
 - Nada de case, prova social ou número institucional sem fonte, autorização, dono e validade.
 
 ---
@@ -236,8 +236,8 @@ Explicar somente o país da opção escolhida, em linguagem simples, com respons
 
 ### 7.1 Portugal
 
-- **Compro:** passaporte + NIF; conta portuguesa na prática, obrigatória com crédito; due diligence; CPCV com sinal típico de 10–20%. Compra à distância é possível com procuração apostilada.
-- **Pago:** remessa rastreável com origem documentada; planta com capital próprio antes das chaves; financiamento para não residente pode existir, LTV típico de 60–70%, sem garantia de aprovação.
+- **Compro:** passaporte + NIF; conta portuguesa na prática, obrigatória com crédito; due diligence (verificação); CPCV com sinal típico de 10–20%. Compra à distância é possível com procuração apostilada.
+- **Pago:** remessa rastreável com origem documentada; planta com capital próprio antes das chaves; financiamento para não residente pode existir, LTV (financiamento) típico de 60–70%, sem garantia de aprovação.
 - **Escrituro:** IMT/selo pagos antes; escritura pública/documento autenticado/Casa Pronta e registo predial. Cliente recebe escritura e certidão permanente.
 - **Acesso/uso:** chaves na escritura; IMI anual; aluguel longo e Alojamento Local têm regras próprias e licença não é promessa.
 - **Alertas:** IMT fixo de 7,5% para não residente desde 25/05/2026; custo além do preço ~8,5–9,5% à vista; desistir após CPCV pode significar perder o sinal, conforme contrato.
@@ -252,11 +252,11 @@ Explicar somente o país da opção escolhida, em linguagem simples, com respons
 
 ### 7.3 EUA — somente se houver produto confirmado
 
-- **Compro:** passaporte e origem de fundos; offer/Purchase Agreement; earnest money típico de 1–3% em escrow; contingências conforme contrato. Estrutura em nome próprio × LLC exige advogado/CPA antes do contrato.
-- **Pago:** wire para escrow com confirmação antifraude das instruções; planta pode exigir depósitos relevantes antes do closing; foreign national loan pode existir com entrada típica de 25–40%, sem garantia.
-- **Escrituro:** closing, deed registrado no County, title policy e settlement statement.
-- **Acesso/uso:** HOA, property tax, seguro/flood, gestão e regras de short-term variam por endereço e precisam de confirmação.
-- **Alertas:** FIRPTA pode reter 15% do preço bruto na venda como antecipação; estate tax tem isenção de apenas US$ 60 mil para não residente — alerta obrigatório e encaminhamento especializado.
+- **Compro:** passaporte e origem de fundos; offer/Purchase Agreement; earnest money típico de 1–3% em escrow; contingências conforme contrato. Estrutura em nome próprio × LLC (empresa) exige advogado/CPA antes do contrato.
+- **Pago:** wire (transferência) para escrow com confirmação antifraude das instruções; planta pode exigir depósitos relevantes antes do closing (fechamento); foreign national loan pode existir com entrada típica de 25–40%, sem garantia.
+- **Escrituro:** closing, deed (escritura) registrado no County, title policy e settlement (liquidação) statement.
+- **Acesso/uso:** HOA (condomínio), property tax (imposto), seguro/flood, gestão e regras de short-term variam por endereço e precisam de confirmação.
+- **Alertas:** FIRPTA (retenção) pode reter 15% do preço bruto na venda como antecipação; estate tax (herança) tem isenção de apenas US$ 60 mil para não residente — alerta obrigatório e encaminhamento especializado.
 
 ### 7.4 Dinheiro saindo do Brasil
 
@@ -394,7 +394,7 @@ Não receber valor em conta pessoal, não prometer devolução sem regra escrita
 
 ---
 
-## 10. Pós-reunião, follow-up e passagem para a esteira
+## 10. Pós-reunião, follow-up (acompanhamento) e passagem para a esteira
 
 ### 10.1 Registro imediato no HubSpot
 

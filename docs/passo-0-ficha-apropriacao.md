@@ -10,12 +10,12 @@ Para cada bloco: existe? onde está? quem cuida? estado (pronto / parcial / falt
 - Consentimento LGPD para reativar por e-mail/WhatsApp? ( ) sim ( ) não ( ) não sei
 - Quem já tem perfil + orçamento + prazo definidos (prontos para diagnóstico primeiro)? ____
 
-## 2. Captação, leads e atendimento
+## 2. Captação, leads (contatos) e atendimento
 - Origem dos leads hoje: ____ Volume/mês: ____
 - Tempo médio de resposta no WhatsApp: ____ Quem responde hoje? ____
 - Existe funil desenhado (etapas, responsável por etapa)? ( ) sim, onde: ____ ( ) não
 
-## 3. CRM e ferramentas
+## 3. CRM (sistema) e ferramentas
 - CRM atual ou planilha? ____ Quem alimenta? ____
 - Automações já existentes (resposta, nutrição, agendamento)? ____
 - O que falta para o funil rodar sem depender de uma pessoa? ____
@@ -36,9 +36,9 @@ Para cada bloco: existe? onde está? quem cuida? estado (pronto / parcial / falt
 - A meta de cada nível do plano de carreira é mensal? ( ) sim ( ) não — resposta: ____
 - "Faturamento efetivado" = ( ) VGV assinado ( ) comissão recebida ( ) escritura
 - Comissão por país e por tipo (pronto / na planta / retrofit) — e quem paga: ____
-- Ticket médio real e VGV vendido em 2026: ____
+- Ticket (valor) médio real e VGV vendido em 2026: ____
 
 ## Fechamento do Passo 0
 - O que já existe pronto e dá para vender sem criar nada novo: ____
 - O que falta para a Fase 1 andar: ____
-- Próxima contratação por gatilho (SDR quando a fila de diagnósticos estourar; closer quando o pipeline passar do que dá para fechar sozinho): ____
+- Próxima contratação por gatilho (SDR quando a fila de diagnósticos estourar; closer (fechador) quando o pipeline (funil) passar do que dá para fechar sozinho): ____

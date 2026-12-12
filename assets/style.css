@@ -190,7 +190,7 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
   font-size:.6rem;text-align:center}
 .chips span.explainable{padding-bottom:.55rem}
 .cuts .explain-hint{position:static;justify-self:end}
-.explain-hint.after{position:static;display:inline-block;margin-top:.7rem}
+.explain-hint.after{position:static;display:inline-block;margin-top:.7rem;align-self:flex-end}
 .tbl.explainable:hover{box-shadow:0 0 0 2px var(--red)}
 #explain-overlay{position:fixed;inset:0;background:rgba(20,20,20,.55);z-index:80;
   display:flex;justify-content:flex-end}
@@ -365,3 +365,6 @@ h2.iros-title{margin-bottom:.9rem}
 .iros-axes .card:nth-child(1) h3{color:var(--acc-rose)}
 .iros-axes .card:nth-child(2){background:var(--tint-slate);border-top-color:var(--acc-slate)}
 .iros-axes .card:nth-child(2) h3{color:var(--acc-slate)}
+
+/* Explicação em português de termo em inglês: discreta, menor que o termo */
+.en-gloss{font-size:.8em;font-weight:400;opacity:.72;white-space:nowrap}

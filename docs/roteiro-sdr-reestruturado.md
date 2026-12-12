@@ -44,7 +44,7 @@ Se perguntarem se é robô/IA, responder com transparência:
 - Lead novo interrompe tarefas administrativas. Confirmações, follow-ups e nutrição ocupam os blocos seguintes.
 - Resposta dentro de conversa ativa: meta de até **1 hora comercial**; sinal de compra e pedido de humano têm prioridade imediata.
 - Reativação segue lote dimensionado pela agenda de reuniões, não pelo tamanho da base. Até janeiro, a capacidade é a do Alex.
-- **Cadência (decisão de 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): até 3 tentativas de ligação por dia, em janelas diferentes, até o contato ou a recusa explícita.** Parâmetros explícitos e ajustáveis:
+- **Cadência (decisão de 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): até 3 tentativas de ligação por dia, em janelas diferentes, até o contato ser estabelecido ou a recusa ser manifestada.** Parâmetros explícitos e ajustáveis:
   - **Ligação:** até **3 tentativas por dia**, em janelas diferentes (manhã, tarde, fim de tarde). Não atender de manhã não é recusa — liga de novo à tarde. Atendeu ocupado → reagenda para o horário que ele indicar ou tenta de novo no mesmo dia, mais tarde.
   - **WhatsApp:** **1–2 mensagens por dia**, entre as ligações, sempre com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API oficial — denúncia ou bloqueio compromete a operação. A persistência fica nas ligações; o WhatsApp permanece moderado.
   - **Encerramento:** somente na recusa explícita/opt-out (por exemplo, SAIR ou "não me ligue mais") — encerra imediatamente, registra supressão no HubSpot (LGPD) e confirma em uma frase. Silêncio não é recusa.

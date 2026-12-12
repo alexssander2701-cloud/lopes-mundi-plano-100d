@@ -572,7 +572,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 
 #### Disciplina 3 — Placar envolvente
 
-- **Uma página só:** MCI da fase no topo (de X para Y até quando, com o X atual), MDs da semana por função com meta × realizado, e semáforo verde/amarelo/vermelho por MD.
+- **Placar semanal:** MCI da fase em destaque (de X para Y até quando, com o X atual), MDs da semana por função com meta × realizado, e semáforo verde/amarelo/vermelho por MD.
 - **Fonte:** HubSpot (tentativas, conversas, reuniões, propostas e entregáveis registrados no CRM — placar sem registro vira opinião). Enquanto o dicionário do funil não estiver aplicado, placar manual simples vale mais que placar perfeito atrasado.
 - **Quem atualiza:** a própria equipe, não o coordenador — placar de jogador, não de técnico. Alex confere e cobra o registro.
 - **Onde fica visível:** onde a equipe trabalha todo dia (fixado no canal da equipe e aberto no início da reunião semanal). Critério de qualidade: em 5 segundos, qualquer pessoa sabe se a semana está sendo ganha ou perdida.

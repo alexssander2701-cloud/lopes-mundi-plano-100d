@@ -258,3 +258,101 @@ h2.mid{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:2.1rem;letter-spacing:-.
 .fstep{padding:1.5rem 1rem}
 #chapters button{font-size:.76rem;padding:.3rem .7rem}
 @media(max-width:760px){.row{grid-template-columns:1fr;gap:.3rem}.slide>*{width:100%}}
+
+/* cor sutil 12/12: vida sem carnaval — 4 tints claros em ciclo, derivados da identidade Lopes.
+   Rosé (vermelho Lopes) · ardósia · areia · sálvia. Texto sempre escuro sobre tint claro. */
+:root{
+  --tint-rose:#FDF0EF;  --acc-rose:#A8121A;
+  --tint-slate:#EDF2F8; --acc-slate:#3F6396;
+  --tint-sand:#FAF3E3;  --acc-sand:#96690F;
+  --tint-sage:#EDF4EE;  --acc-sage:#3F6B4F;
+}
+/* fundo das telas de conteúdo: branco quente, quase imperceptível */
+.slide:not(.cover):not(.divider):not(.transition){
+  background:linear-gradient(180deg,#ffffff 0%,#FDFAF7 100%)}
+#topbar,#bottombar{background:rgba(253,248,245,.95)}
+#chapters button:hover{border-color:var(--red);color:var(--red-dark);background:var(--tint-rose)}
+/* título de conteúdo ganha sublinhado curto vermelho */
+.slide:not(.cover):not(.divider) h2.mid::after,
+.slide:not(.cover):not(.divider) h2.big::after{
+  content:"";display:block;width:72px;height:6px;border-radius:3px;
+  background:var(--red);margin-top:.45rem}
+/* capas e divisórias: gradiente discreto, impacto mantido */
+.cover{background:linear-gradient(135deg,#E02626 0%,var(--red) 45%,var(--red-dark) 100%)}
+.divider{background:linear-gradient(135deg,#E02626 0%,var(--red) 50%,var(--red-dark) 100%)}
+.divider.dark{background:linear-gradient(135deg,#23272E 0%,var(--ink) 55%,#0C0E11 100%)}
+.transition{background:linear-gradient(100deg,var(--tint-rose) 0%,var(--tint-sand) 55%,#ffffff 92%)}
+/* cards: fundo tintado em ciclo + fio superior na cor do acento */
+.card{border-top:4px solid var(--red)}
+.card p{color:#444}
+.grid3 .card:nth-child(4n+1){background:var(--tint-rose);border-top-color:var(--red)}
+.grid3 .card:nth-child(4n+1) h3{color:var(--acc-rose)}
+.grid3 .card:nth-child(4n+2){background:var(--tint-slate);border-top-color:var(--acc-slate)}
+.grid3 .card:nth-child(4n+2) h3{color:var(--acc-slate)}
+.grid3 .card:nth-child(4n+3){background:var(--tint-sand);border-top-color:var(--acc-sand)}
+.grid3 .card:nth-child(4n+3) h3{color:var(--acc-sand)}
+.grid3 .card:nth-child(4n+4){background:var(--tint-sage);border-top-color:var(--acc-sage)}
+.grid3 .card:nth-child(4n+4) h3{color:var(--acc-sage)}
+/* roteiro das 4 perguntas */
+.four .qcard:nth-child(4n+1){background:var(--tint-rose)}
+.four .qcard:nth-child(4n+2){background:var(--tint-slate);border-top-color:var(--acc-slate)}
+.four .qcard:nth-child(4n+2) span{color:var(--acc-slate)}
+.four .qcard:nth-child(4n+3){background:var(--tint-sand);border-top-color:var(--acc-sand)}
+.four .qcard:nth-child(4n+3) span{color:var(--acc-sand)}
+.four .qcard:nth-child(4n+4){background:var(--tint-sage);border-top-color:var(--acc-sage)}
+.four .qcard:nth-child(4n+4) span{color:var(--acc-sage)}
+/* linhas (metas, MDs, decisões): rótulo colorido em ciclo com ponto */
+.row strong::before{content:"";display:inline-block;width:.55em;height:.55em;border-radius:50%;
+  background:var(--red);margin-right:.55em;vertical-align:.08em}
+.rows .row:nth-child(4n+2) strong{color:var(--acc-slate)}
+.rows .row:nth-child(4n+2) strong::before{background:var(--acc-slate)}
+.rows .row:nth-child(4n+3) strong{color:var(--acc-sand)}
+.rows .row:nth-child(4n+3) strong::before{background:var(--acc-sand)}
+.rows .row:nth-child(4n+4) strong{color:var(--acc-sage)}
+.rows .row:nth-child(4n+4) strong::before{background:var(--acc-sage)}
+/* números grandes */
+.bignums div:nth-child(4n+2){border-left-color:var(--acc-slate)}
+.bignums div:nth-child(4n+2) strong{color:var(--acc-slate)}
+.bignums div:nth-child(4n+3){border-left-color:var(--acc-sand)}
+.bignums div:nth-child(4n+3) strong{color:var(--acc-sand)}
+.bignums div:nth-child(4n+4){border-left-color:var(--acc-sage)}
+.bignums div:nth-child(4n+4) strong{color:var(--acc-sage)}
+/* etapas do fluxo (fsteps ocupam posições ímpares; setas, pares) */
+.flow .fstep{border-top:4px solid var(--red);background:var(--tint-rose)}
+.flow .fstep:nth-child(8n+3){background:var(--tint-slate);border-top-color:var(--acc-slate)}
+.flow .fstep:nth-child(8n+5){background:var(--tint-sand);border-top-color:var(--acc-sand)}
+.flow .fstep:nth-child(8n+7){background:var(--tint-sage);border-top-color:var(--acc-sage)}
+.flow .fstep.hot{background:linear-gradient(160deg,#E02626,var(--red-dark));border-color:var(--red-dark)}
+.farrow{color:#C9A9A4}
+/* chips e checks */
+.chips span{background:var(--tint-rose)}
+.chips span:nth-child(4n+2){border-color:var(--acc-slate);color:var(--acc-slate);background:var(--tint-slate)}
+.chips span:nth-child(4n+3){border-color:var(--acc-sand);color:var(--acc-sand);background:var(--tint-sand)}
+.chips span:nth-child(4n+4){border-color:var(--acc-sage);color:var(--acc-sage);background:var(--tint-sage)}
+.checks li:nth-child(4n+2)::before{color:var(--acc-slate)}
+.checks li:nth-child(4n+3)::before{color:var(--acc-sand)}
+.checks li:nth-child(4n+4)::before{color:var(--acc-sage)}
+/* tabelas: zebra tintada bem leve */
+.tbl tbody tr:nth-child(even) td{background:#FCF6F1}
+/* frentes, ponte, cortes, alertas */
+.front.a{background:linear-gradient(150deg,#E02626 0%,var(--red-dark) 100%)}
+.front.b{background:linear-gradient(150deg,#2B3138 0%,var(--ink) 100%)}
+.bridge{background:linear-gradient(90deg,var(--ink) 0%,#262B33 100%)}
+.cut.go{background:#2E7D52}.cut.mid{background:#D97A2B}
+.hardcuts{background:var(--tint-rose)}
+/* linha do tempo */
+.tl-dot{background:var(--tint-sand)}
+.tl-dot:nth-of-type(2){background:var(--tint-slate)}
+.tl-dot:nth-of-type(3){background:var(--tint-sage)}
+.tl-dot.active{background:var(--red)}
+.tl-panel{background:var(--tint-sand);border-left-color:var(--acc-sand)}
+/* painel clicável acompanha o sistema */
+#explain-panel{background:linear-gradient(180deg,#ffffff 0%,#FDFAF7 100%)}
+#explain-title::after{content:"";display:block;width:56px;height:5px;border-radius:3px;
+  background:var(--red);margin-top:.7rem}
+#explain-body dl dt{color:var(--acc-rose)}
+.ex-alert{background:var(--tint-rose)}
+/* impressão: tints saem no papel/PDF */
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

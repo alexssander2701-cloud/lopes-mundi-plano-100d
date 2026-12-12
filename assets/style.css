@@ -26,9 +26,16 @@ body{font-family:var(--font);color:var(--ink);background:var(--bg);overflow:hidd
 .tools button:hover{border-color:var(--red);color:var(--red)}
 #deck{position:fixed;inset:56px 0 54px 0}
 .slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;
-  padding:2.2rem clamp(1.2rem,6vw,6rem);overflow-y:auto}
-.slide.active{display:flex;animation:in .45s ease}
-@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  padding:2.2rem clamp(1.2rem,6vw,6rem);overflow-y:auto;background:var(--bg)}
+.slide.active{display:flex;z-index:2;animation:slide-in .55s cubic-bezier(.22,.61,.36,1) both}
+.slide.leaving{display:flex;z-index:1;pointer-events:none;animation:slide-out .38s ease both}
+#deck.dir-prev .slide.active{animation-name:slide-in-prev}
+@keyframes slide-in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes slide-in-prev{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+@keyframes slide-out{from{opacity:1}to{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  .slide.active,.slide.leaving{animation:none}
+}
 .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.82rem;font-weight:700;margin-bottom:1.1rem}
 .kicker.red{color:var(--red)}
 h1{font-size:clamp(3rem,9vw,6.5rem);font-weight:800;letter-spacing:-.02em;line-height:1.02}
@@ -58,6 +65,14 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
 .divider.dark{background:var(--ink)}
 .div-num{font-size:clamp(5rem,14vw,10rem);font-weight:800;opacity:.28;line-height:1}
 .divider p{font-size:clamp(1.15rem,2.6vw,1.7rem);margin-top:1rem;opacity:.92}
+/* capas de transição entre blocos: respiro, não conteúdo */
+.transition{background:linear-gradient(90deg,var(--soft) 0%,#fff 68%);border-left:10px solid var(--red)}
+.transition .kicker{margin-bottom:.4rem}
+.trans-num{display:block;font-size:clamp(3.4rem,9vw,6.5rem);font-weight:800;line-height:1;
+  color:transparent;-webkit-text-stroke:2px rgba(217,35,35,.38);margin-bottom:.4rem}
+.transition h2{font-size:clamp(2.6rem,7vw,5rem)}
+.transition p:not(.kicker){font-size:clamp(1.15rem,2.6vw,1.7rem);line-height:1.45;
+  color:var(--muted);margin-top:1.1rem;max-width:34ch}
 /* componentes */
 .four{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
 .qcard{border:1px solid var(--line);border-top:5px solid var(--red);border-radius:14px;padding:1.3rem;background:#fff}
@@ -139,5 +154,5 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
   #topbar,#bottombar,#progress,#menu-overlay{display:none!important}
   body{overflow:visible}
   #deck{position:static}
-  .slide{position:relative;display:flex!important;min-height:96vh;page-break-after:always;inset:auto}
+  .slide{position:relative;display:flex!important;min-height:96vh;page-break-after:always;inset:auto;animation:none!important}
 }

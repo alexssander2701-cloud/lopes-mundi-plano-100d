@@ -28,8 +28,21 @@ function buildMenu(){
   });
 }
 
+let started=false,leaveTimer=null;
 function go(n){
-  i=Math.min(Math.max(n,0),slides.length-1);
+  const target=Math.min(Math.max(n,0),slides.length-1);
+  const deck=document.getElementById('deck');
+  deck.classList.toggle('dir-prev',started&&target<i);
+  if(started&&target!==i){
+    const old=slides[i];
+    clearTimeout(leaveTimer);
+    slides.forEach(s=>s.classList.remove('leaving'));
+    old.classList.remove('active');
+    old.classList.add('leaving');
+    leaveTimer=setTimeout(()=>old.classList.remove('leaving'),400);
+  }
+  i=target;
+  started=true;
   slides.forEach((s,idx)=>s.classList.toggle('active',idx===i));
   document.getElementById('progress').style.width=((i+1)/slides.length*100)+'%';
   document.getElementById('counter').textContent=

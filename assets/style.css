@@ -116,6 +116,23 @@ code{background:var(--soft);border:1px solid var(--line);border-radius:6px;paddi
 .tbl th,.tbl td{border-bottom:1px solid var(--line);padding:.8rem 1rem;text-align:left}
 .tbl th{background:var(--red);color:#fff}
 .tbl td:first-child{font-weight:700}
+/* ponte + score de qualificação */
+.bridge{margin-top:1.6rem;background:var(--ink);color:#fff;border-radius:14px;
+  padding:1.1rem 1.4rem;font-size:clamp(1.05rem,2vw,1.3rem);font-weight:700;line-height:1.45;max-width:980px}
+.bridge .arr{color:var(--yellow);font-weight:800}
+.score-grid{display:grid;grid-template-columns:minmax(320px,1.25fr) minmax(280px,1fr);gap:1.6rem;align-items:start;max-width:1180px}
+.score-grid .tbl{max-width:none}
+.score-grid .tbl td:last-child{font-size:1.7rem;font-weight:800;color:var(--red);text-align:right;white-space:nowrap}
+.score-grid .tbl th:last-child{text-align:right}
+.cuts{display:grid;gap:.9rem}
+.cut{border-radius:14px;padding:1rem 1.2rem;color:#fff}
+.cut strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1}
+.cut span{font-size:1.02rem;line-height:1.45}
+.cut.go{background:var(--green)} .cut.mid{background:var(--orange)} .cut.no{background:var(--ink)}
+.hardcuts{margin-top:1.4rem;border:2px solid var(--red);border-radius:14px;padding:1rem 1.3rem;max-width:1180px;
+  font-size:clamp(1rem,1.8vw,1.18rem);line-height:1.55}
+.hardcuts strong{color:var(--red-dark);text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:860px){.score-grid{grid-template-columns:1fr}}
 /* timeline */
 .timeline{display:flex;align-items:center;gap:.4rem;max-width:980px;margin:.6rem 0 1.6rem}
 .tl-line{flex:1;height:3px;background:var(--line);border-radius:2px}

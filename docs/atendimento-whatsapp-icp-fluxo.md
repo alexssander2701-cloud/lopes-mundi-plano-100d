@@ -86,7 +86,7 @@ Persona principal + secundária (cliente real mistura). Orçamento sempre **comp
 - Uma pergunta por vez; nunca perguntar o que o lead já informou (ler o card do HubSpot antes).
 - Consultivo premium: sem "rapidinho", sem urgência inventada, sem despejar catálogo.
 - Objeção: IA acolhe com 1 frase de ponte, registra e agenda (playbook de objeções, etiquetas [SDR/IA] × [SDR ponte → Consultor] × [Consultor]).
-- Cadência aprovada pelo Alex (11/12): **1 ligação + WhatsApp por dia de contato**, horários variados, máximo de 5 toques em 10 dias para base fria. Nada de 3 ligações antes de cada WhatsApp.
+- **Cadência (decisão do Alex, 11/12/2026, substituindo a anterior): ligar até o lead dizer "chega"** — até 3 tentativas de ligação/dia em janelas diferentes (manhã/tarde/fim de tarde; não atender não é recusa; atendeu ocupado, reagenda ou tenta de novo no mesmo dia) + WhatsApp moderado de 1–2 mensagens/dia com identificação e saída fácil. Guardrail: o número é o único comercial e está sem API — denúncia/bloqueio mata a operação, por isso WhatsApp não vira metralhadora; quem insiste é a ligação. Recusa explícita/opt-out para na hora com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de 10 dias úteis; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos.
 - Opt-out executado na hora, supressão central no HubSpot valendo para IA, SDR e consultores.
 
 ### 3.2 Etapa 0 — Preparação da base (antes do primeiro toque)
@@ -98,7 +98,7 @@ Persona principal + secundária (cliente real mistura). Orçamento sempre **comp
 
 ### 3.3 Etapa 1 — Reativação (abertura)
 
-Template de marketing/utilidade aprovado, com identificação, origem, reconhecimento da demora e saída fácil (roteiro completo no §6). Quem responde abre a janela de 24h e cai na qualificação. Quem pede SAIR é suprimido e confirmado em uma frase. Silêncio segue a cadência de 5 toques/10 dias, cada toque com motivo novo (pergunta binária, informação real de disponibilidade/condição), último toque com saída explícita.
+Template de marketing/utilidade aprovado, com identificação, origem, reconhecimento da demora e saída fácil (roteiro completo no §6). Quem responde abre a janela de 24h e cai na qualificação. Quem pede SAIR é suprimido e confirmado em uma frase. Silêncio não é recusa: segue o ciclo intensivo de 10 dias úteis (até 3 tentativas de ligação/dia em janelas diferentes + 1–2 WhatsApp/dia, cada toque com motivo novo — pergunta binária, informação real de disponibilidade/condição — e saída fácil sempre visível). Recusa explícita/opt-out encerra na hora.
 
 Lead novo (impulsionamento ativo) não espera lote: **primeiro toque em até 5 minutos** em horário comercial; fora de horário, a IA responde na hora e qualifica — velocidade é o indicador que a rotina atual erra (lead novo em 4º lugar).
 
@@ -167,7 +167,7 @@ Estágios (substituem os atuais sem critério; planilha paralela é aposentada):
 | Estágio | Critério de entrada | SLA | Campo obrigatório |
 |---|---|---|---|
 | Base represada | Lead com consentimento, ainda sem toque | — | Origem, data do consentimento, base (Lopes/Gioppo) |
-| Em reativação | 1º toque enviado | Cadência 5 toques/10 dias | Data do último toque, nº de toques |
+| Em reativação | 1º toque enviado | Ciclo intensivo 10 dias úteis (até 3 ligações/dia em janelas + 1–2 WhatsApp/dia) | Data do último toque, nº de tentativas |
 | Em qualificação | Respondeu e está na conversa | Resposta em até 1h comercial | Objetivo, país, orçamento completo, prazo |
 | Qualificado (fila) | Score ≥ 70 sem vaga | Toque a cada 7–10 dias | Score, produto roteado |
 | Reunião agendada | Horário confirmado | Confirmação véspera/manhã | Data/hora, dono, briefing |

@@ -44,7 +44,12 @@ Se perguntarem se é robô/IA, responder com transparência:
 - Lead novo interrompe tarefas administrativas. Confirmações, follow-ups e nutrição ocupam os blocos seguintes.
 - Resposta dentro de conversa ativa: meta de até **1 hora comercial**; sinal de compra e pedido de humano têm prioridade imediata.
 - Reativação segue lote dimensionado pela agenda de reuniões, não pelo tamanho da base. Até janeiro, a capacidade é a do Alex.
-- Cadência aprovada: **1 ligação + 1 WhatsApp por dia de contato**, horários variados, máximo de **5 toques em 10 dias** para base fria. Não fazer três ligações antes de cada WhatsApp.
+- **Cadência (decisão do Alex, 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): ligar até o lead dizer "chega".** Nas palavras dele: "o papel do vendedor é bater a porta, o papel do lead é abrir ou fechar, cada um no seu quadrado". Números explícitos e ajustáveis:
+  - **Ligação:** até **3 tentativas por dia**, em janelas diferentes (manhã, tarde, fim de tarde). Não atender de manhã não é recusa — liga de novo à tarde. Atendeu ocupado → reagenda para o horário que ele indicar ou tenta de novo no mesmo dia, mais tarde.
+  - **WhatsApp:** **1–2 mensagens por dia**, entre as ligações, sempre com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API — denúncia/bloqueio mata a operação. WhatsApp não vira metralhadora; quem bate a porta com insistência é a ligação.
+  - **Parada:** só para na recusa explícita/opt-out ("chega", SAIR, "não me ligue mais") — encerra na hora, registra supressão no HubSpot (LGPD) e confirma em uma frase. Silêncio não é recusa: é "ainda não abriu a porta".
+  - **Teto do ciclo:** ciclo intensivo de **10 dias úteis** de tentativas. Sem contato ao fim: lead vai para nutrição com toque espaçado (quinzenal/mensal, com informação nova) ou desqualificação por inalcançável, conforme o sinal de origem — a fila anda, o SDR não gasta o mês num lead só.
+  - **Lead novo ≠ reativação:** lead novo é velocidade (primeiro toque em minutos, §1.3); reativação de base segue o ciclo intensivo em lote dimensionado pela agenda.
 
 ---
 
@@ -70,7 +75,7 @@ Se não puder falar:
 
 - Confirmou interesse e horário: registrar tarefa e encerrar.
 - Disse que não faz mais sentido: agradecer, perguntar se deseja encerrar contatos e registrar o motivo.
-- Não atendeu: seguir a cadência aprovada, sem insistência no mesmo dia além de 1 ligação + WhatsApp.
+- Não atendeu: tentar de novo no mesmo dia em outra janela (tarde/fim de tarde), até 3 tentativas/dia — não atender não é recusa. Só para na recusa explícita/opt-out.
 
 ### 2.3 Reativação de base parada — template inicial
 
@@ -430,7 +435,7 @@ Briefing incompleto não é “lead ruim” automaticamente: é falha de qualifi
 2. Dois dias depois: informação nova real ou pergunta de prioridade.
 3. Sete dias depois: encerramento com saída fácil e retorno datado, se houver interesse.
 
-Máximo de 3 toques em 7 dias, sempre 1 ligação + WhatsApp por dia de contato. Reavaliar score após no-show repetido.
+Recuperação de no-show segue a cadência geral: até 3 tentativas de ligação/dia em janelas diferentes + 1–2 WhatsApp/dia, parando só na recusa explícita. Reavaliar score após no-show repetido.
 
 ---
 
@@ -438,23 +443,11 @@ Máximo de 3 toques em 7 dias, sempre 1 ligação + WhatsApp por dia de contato.
 
 ### 6.1 Lead novo sem resposta
 
-| Dia | Toque | Conteúdo |
-|---|---|---|
-| Dia 0 | Ligação + WhatsApp | Abertura ligada à origem e pergunta de objetivo |
-| Dia 1 | Ligação + WhatsApp | Pergunta binária: país/objetivo continua o mesmo? |
-| Dia 3 | Ligação + WhatsApp | Informação útil e real: custo total, esteira ou disponibilidade aprovada |
-| Dia 6 | Ligação + WhatsApp | Material curado condicionado a objetivo/faixa |
-| Dia 10 | WhatsApp de encerramento | Saída explícita e porta aberta |
+Velocidade primeiro: primeiro toque em até 5 minutos em horário comercial. Depois, ciclo intensivo de 10 dias úteis — até 3 tentativas de ligação/dia em janelas diferentes (manhã/tarde/fim de tarde) + 1–2 WhatsApp/dia com identificação e saída fácil. Cada dia com motivo novo (pergunta binária de objetivo/país, informação útil real de custo total/esteira/disponibilidade aprovada, material curado condicionado a objetivo/faixa). Atendeu ocupado → reagenda no horário dele ou tenta de novo no mesmo dia. Só para na recusa explícita/opt-out. Ao fim dos 10 dias úteis sem contato: nutrição espaçada ou desqualificação por inalcançável — a fila anda.
 
 ### 6.2 Base parada sem resposta
 
-Máximo de **5 toques em 10 dias**, cada um com motivo novo. Não repetir a mesma cobrança com palavras diferentes.
-
-1. Template de reativação com origem, demora reconhecida e opt-out.
-2. Pergunta binária de objetivo/país.
-3. Informação nova real e relevante ao segmento.
-4. Convite para material curado em troca de objetivo/faixa.
-5. Encerramento: “responda DEPOIS para eu só voltar quando você chamar; SAIR para encerrar”.
+Mesmo ciclo intensivo de **10 dias úteis**: abertura por template de reativação (origem, demora reconhecida, opt-out) e, a partir daí, até 3 tentativas de ligação/dia em janelas diferentes + 1–2 WhatsApp/dia, cada toque com motivo novo — não repetir a mesma cobrança com palavras diferentes. Silêncio não é recusa; recusa explícita/opt-out encerra na hora com supressão registrada. Ao fim do ciclo sem contato: nutrição com toque espaçado ou desqualificação por inalcançável, conforme o sinal de origem.
 
 ### 6.3 Lead que respondeu e sumiu
 

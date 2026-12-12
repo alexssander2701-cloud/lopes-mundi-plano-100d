@@ -3,6 +3,8 @@
 **Versão:** 1.0 · 11/12/2026 · **Uso:** WhatsApp e ligação · **Modelo aprovado:** agente de IA no volume + SDR humana supervisionando e assumindo atendimentos prioritários; SDR qualifica e agenda; consultor entra somente na reunião e fecha. Até janeiro/2027, as reuniões são com Alex; depois, com Alex e os dois consultores.
 
 > **Função do SDR:** descobrir, por perguntas, **quem é o cliente (perfil)** e **se ele tem condições reais de comprar (perfil de compra)**. Só então agenda. O SDR não apresenta catálogo, não negocia, não promete condição e não substitui o consultor.
+>
+> **Método de qualificação — IROS (Identifique Rápido a Oportunidade, ou Saia):** a qualificação ocorre antes da entrada no funil, executada pela IA ou pelo SDR, em dois eixos de perguntas (perfil e perfil de compra). Somente oportunidades reais avançam, o que mantém o funil saudável e a agenda do consultor protegida.
 
 ---
 

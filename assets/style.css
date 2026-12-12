@@ -356,3 +356,12 @@ h2.mid{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:2.1rem;letter-spacing:-.
 @media print{
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* Método IROS: acrônimo em destaque, iniciais na cor da marca */
+h2.iros-title{margin-bottom:.9rem}
+.iros-acro{font-size:clamp(1.35rem,3vw,2.1rem);font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.iros-acro strong{color:var(--red);font-weight:800}
+.iros-lead{margin-top:1rem;margin-bottom:1.8rem}
+.iros-axes .card:nth-child(1){background:var(--tint-rose)}
+.iros-axes .card:nth-child(1) h3{color:var(--acc-rose)}
+.iros-axes .card:nth-child(2){background:var(--tint-slate);border-top-color:var(--acc-slate)}
+.iros-axes .card:nth-child(2) h3{color:var(--acc-slate)}

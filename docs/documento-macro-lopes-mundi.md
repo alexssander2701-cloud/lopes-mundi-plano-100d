@@ -98,7 +98,7 @@ Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagn�
 
 ## 3. Modelo comercial decidido
 
-**Em uma frase:** a IA faz o volume (primeiro contato, qualificação, agendamento, follow-up), a SDR humana supervisiona a IA e assume atendimento prioritário, e o consultor só entra na reunião para fechar.
+**Em uma frase:** a IA faz o volume (primeiro contato, qualificação pelo Método IROS, agendamento, follow-up), a SDR humana supervisiona a IA e assume atendimento prioritário, e o consultor só entra na reunião para fechar.
 
 **Explicação breve:** os documentos atuais defendiam dois modelos incompatíveis ao mesmo tempo — um em que a SDR qualifica e agenda, outro em que o consultor faz o primeiro contato e "não existe personagem qualificador". Dois modelos no mesmo setor significam contratação, indicadores e cobrança desalinhados. O Alex decidiu em 11/12/2026 pelo modelo com SDR + IA, que é o único coerente com time enxuto, base acumulada de leads não atendidos e consultor de alto nível: esse profissional não deve dedicar o dia a tentativas de contato com leads não qualificados; deve entrar com briefing pronto, cliente qualificado e simulação montada.
 
@@ -160,7 +160,7 @@ O trabalho do SDR não é "vender a reunião": é responder, por perguntas, a du
 - **Sinais de intenção:** pediu empreendimento específico, já comparou países, já falou com banco/advogado, tem viagem marcada, responde rápido e pergunta de custo total.
 - Triagem fiscal/origem em nível raso: viabilidade e prazo, sem consultoria.
 
-**Score e cortes (decisão por critério objetivo):** orçamento compatível 30 · objetivo claro e atendível 20 · prazo 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **≥70: reunião agora** (dois horários concretos, briefing gerado). **45–69: nutrir** com próximo passo datado, informação nova a cada toque e re-score a cada interação. **<45: desqualificar com elegância** e motivo padronizado no CRM. Critérios eliminatórios independentes de score: objetivo = visto via imóvel; orçamento abaixo do piso da Itália com custos (~€ 35 mil); opt-out. Exceção registrada: 60–69 com prazo ≤30 dias e decisor presente pode agendar.
+**Método IROS (Identifique Rápido a Oportunidade, ou Saia):** a qualificação é prévia à entrada no funil, executada pela IA ou pelo SDR em dois eixos de perguntas — perfil e perfil de compra — de modo que somente oportunidades reais avancem e o funil se mantenha saudável. **Score e cortes (decisão por critério objetivo):** orçamento compatível 30 · objetivo claro e atendível 20 · prazo 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **≥70: reunião agora** (dois horários concretos, briefing gerado). **45–69: nutrir** com próximo passo datado, informação nova a cada toque e re-score a cada interação. **<45: desqualificar com elegância** e motivo padronizado no CRM. Critérios eliminatórios independentes de score: objetivo = visto via imóvel; orçamento abaixo do piso da Itália com custos (~€ 35 mil); opt-out. Exceção registrada: 60–69 com prazo ≤30 dias e decisor presente pode agendar.
 
 Estrutura do documento completo do SDR: regras de operação; abertura (lead novo em até 5 min, reativação com identificação/origem/opt-out); qualificação por perguntas — perfil e perfil de compra; score, cortes e destino; agendamento, confirmação anti-no-show e fila; cadências e follow-up; objeções no SDR (resolver, ponte ou escalar); handoff e registro no HubSpot.
 

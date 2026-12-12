@@ -14,7 +14,7 @@ Consequência direta: **não existe SDR humano neste desenho.** O papel de SDR �
 |---|---|---|---|
 | 1. Atração | MKT (IA + humano) | Criação, cadência, jornada e UX digital trazem o lead | Lead entra no funil |
 | 2. Atendimento 24/7 | IA | Responde no WhatsApp da empresa, tira dúvidas sobre imóveis e processo, nutre | Lead engajado |
-| 3. Qualificação | IA | Perfil, orçamento, prazo, país (PT/IT/EUA), objetivo (moradia x investimento) | Lead qualificado ou descartado |
+| 3. Qualificação — Método IROS (Identifique Rápido a Oportunidade, ou Saia), prévia à entrada no funil | IA ou SDR | Perfil, orçamento, prazo, país (PT/IT/EUA), objetivo (moradia x investimento) | Lead qualificado ou descartado |
 | 4. Agendamento | IA | Oferece horários, confirma, lembra (reduz no-show) | Reunião marcada |
 | 5. Diagnóstico e fechamento | Humano (Alex, depois closers) | Reunião, proposta, negociação, objeções, fechamento | Venda ou motivo da perda registrado |
 | 6. Pós-venda | IA + humano | IA cobra documentos, lembra prazos, pede indicação; humano no relacionamento | Cliente ativo e indicação |

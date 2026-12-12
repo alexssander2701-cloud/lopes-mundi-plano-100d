@@ -1,10 +1,10 @@
 # Lopes Mundi — Atendimento consultivo no WhatsApp com agente de IA
 
-**Desenho pronto para implantar · 11/12/2026 · Frente A (base represada) + lead novo**
+**Desenho pronto para implantar · 11/12/2026 · Frente A (base de leads não atendidos) + lead novo**
 Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti. CRM: HubSpot (base já está lá).
 Reuniões: Alex sozinho até os 2 consultores chegarem em janeiro/2027 — a capacidade dele dimensiona o ritmo.
 
-> **Modelo (decisão do Alex, 11/12/2026):** agente de IA no volume + SDR humana supervisionando e assumindo conversa quente; consultor entra só na reunião. IA qualifica e agenda; humano fecha. Nada de automação não oficial (QR em número comum) — risco de banimento do número da empresa.
+> **Modelo (decisão do Alex, 11/12/2026):** agente de IA no volume + SDR humana supervisionando e assumindo atendimento prioritário; consultor entra só na reunião. IA qualifica e agenda; humano fecha. Nada de automação não oficial (QR em número comum) — risco de banimento do número da empresa.
 
 ---
 
@@ -41,7 +41,7 @@ Leitura comercial: Portugal é o produto de ticket médio/alto e fluxo parcelado
 | Apto vista mar | San Lucido (Calábria) | T2 | € 74.000 |
 
 (+ 1 unidade italiana adicional na página 1 dentro da faixa € 27–74 mil.)
-Leitura comercial: Itália é o produto de **ticket de entrada** (€ 27–74 mil, imóveis usados/antigos no sul) — porta de entrada para patrimônio em euro com pouco capital, mas exige conversa honesta sobre reforma, liquidez menor e custos de manter (IMU/TARI/condomínio). É também o produto que a imprensa destacou (Exame, 29/11/2026: "apartamentos na Itália por R$ 174 mil") — provavelmente a origem de boa parte dos leads de impulsionamento. **Cuidado:** lead atraído por "€ 27 mil" chega com expectativa de preço de carro; a qualificação precisa ancorar custo total (impostos ~8–12% no usado, reforma, gestão) sem matar o sonho nem vender ilusão.
+Leitura comercial: Itália é o produto de **ticket de entrada** (€ 27–74 mil, imóveis usados/antigos no sul) — porta de entrada para patrimônio em euro com pouco capital, mas exige conversa honesta sobre reforma, liquidez menor e custos de manter (IMU/TARI/condomínio). É também o produto que a imprensa destacou (Exame, 29/11/2026: "apartamentos na Itália por R$ 174 mil") — provavelmente a origem de boa parte dos leads de impulsionamento. **Cuidado:** lead atraído por "€ 27 mil" chega com expectativa de preço irrealista; a qualificação precisa apresentar o custo total (impostos ~8–12% no usado, reforma, gestão) com clareza, sem criar expectativa incompatível com a realidade.
 
 ### 1.3 O que o catálogo impõe ao desenho
 
@@ -86,7 +86,7 @@ Persona principal + secundária (cliente real mistura). Orçamento sempre **comp
 - Uma pergunta por vez; nunca perguntar o que o lead já informou (ler o card do HubSpot antes).
 - Consultivo premium: sem "rapidinho", sem urgência inventada, sem despejar catálogo.
 - Objeção: IA acolhe com 1 frase de ponte, registra e agenda (playbook de objeções, etiquetas [SDR/IA] × [SDR ponte → Consultor] × [Consultor]).
-- **Cadência (decisão do Alex, 11/12/2026, substituindo a anterior): ligar até o lead dizer "chega"** — até 3 tentativas de ligação/dia em janelas diferentes (manhã/tarde/fim de tarde; não atender não é recusa; atendeu ocupado, reagenda ou tenta de novo no mesmo dia) + WhatsApp moderado de 1–2 mensagens/dia com identificação e saída fácil. Guardrail: o número é o único comercial e está sem API — denúncia/bloqueio mata a operação, por isso WhatsApp não vira metralhadora; quem insiste é a ligação. Recusa explícita/opt-out para na hora com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de 10 dias úteis; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos.
+- **Cadência (decisão de 11/12/2026, substituindo a anterior): até 3 tentativas de ligação por dia, em janelas diferentes** (manhã/tarde/fim de tarde; não atender não é recusa; se atender ocupado, reagendar ou tentar novamente no mesmo dia), até o contato ou a recusa explícita, + WhatsApp moderado de 1–2 mensagens/dia com identificação e saída fácil. Guardrail: o número é o único comercial e está sem API oficial — denúncia ou bloqueio compromete a operação; por isso, a persistência fica nas ligações e o WhatsApp permanece moderado. Recusa explícita/opt-out encerra o contato imediatamente, com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de 10 dias úteis; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos.
 - Opt-out executado na hora, supressão central no HubSpot valendo para IA, SDR e consultores.
 
 ### 3.2 Etapa 0 — Preparação da base (antes do primeiro toque)
@@ -166,7 +166,7 @@ Estágios (substituem os atuais sem critério; planilha paralela é aposentada):
 
 | Estágio | Critério de entrada | SLA | Campo obrigatório |
 |---|---|---|---|
-| Base represada | Lead com consentimento, ainda sem toque | — | Origem, data do consentimento, base (Lopes/Gioppo) |
+| Base de leads não atendidos | Lead com consentimento, ainda sem toque | — | Origem, data do consentimento, base (Lopes/Gioppo) |
 | Em reativação | 1º toque enviado | Ciclo intensivo 10 dias úteis (até 3 ligações/dia em janelas + 1–2 WhatsApp/dia) | Data do último toque, nº de tentativas |
 | Em qualificação | Respondeu e está na conversa | Resposta em até 1h comercial | Objetivo, país, orçamento completo, prazo |
 | Qualificado (fila) | Score ≥ 70 sem vaga | Toque a cada 7–10 dias | Score, produto roteado |
@@ -227,7 +227,7 @@ Premissas explícitas (calibrar com o piloto; são estimativas de desenho, não 
 
 | Template | Uso | Variáveis |
 |---|---|---|
-| `reativacao_base` | Abertura da base represada | nome, país/empreendimento de origem, mês/ano do pedido |
+| `reativacao_base` | Abertura da base de leads não atendidos | nome, país/empreendimento de origem, mês/ano do pedido |
 | `reativacao_gioppo` | Base secundária Gioppo & Conti | nome, contexto cidadania |
 | `confirmacao_reuniao` | Véspera/manhã da reunião | nome, data, hora, consultor |
 | `lembrete_link` | 30 min antes | nome, link da videochamada |
@@ -335,5 +335,5 @@ Tom consultivo premium, mensagens curtas, uma pergunta por vez. Colchete de dado
 3. **Agendas:** onde vivem (Google Calendar?), capacidade semanal real de reunião do Alex até janeiro (o C da fórmula do §4.1) e duração padrão da reunião [definir 45–60 min].
 4. **Catálogo aprovado:** preços/faixas e disponibilidade com dono e validade para as unidades "Consulte-nos" de Portugal; confirmar países efetivamente à venda (EUA/Espanha) e a página 2 do catálogo.
 5. **Regras que travam discurso:** remuneração/comissão (quem paga, quanto), ficha de reserva, alçada de desconto — enquanto não existirem, o agente faz ponte e registra (playbook de objeções).
-6. **SDR humana:** quem supervisiona o agente no dia a dia e assume conversa quente, e a partir de quando.
+6. **SDR humana:** quem supervisiona o agente no dia a dia e assume atendimento prioritário, e a partir de quando.
 7. **Base Gioppo & Conti:** critério de entrada no lote secundário e quem aprova o uso (consentimento foi para cidadania, não necessariamente para imóvel — validar base legal antes do toque).

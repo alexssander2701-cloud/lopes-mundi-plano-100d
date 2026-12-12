@@ -18,7 +18,7 @@ variável é sobre "faturamento efetivado". Confirmar com a diretoria:
 - [ ] Nº de corretores/consultores ativos hoje (Alex começa sozinho — confirmar se há alguém)
 - [ ] CRM atual (ou planilha?) e origem dos leads atuais
 - [ ] Tempo médio de resposta no WhatsApp
-- [ ] Tamanho e estado da base represada (clientes Gioppo & Conti / leads parados) — quantos, há quanto tempo sem contato, e com consentimento LGPD para reativação por e-mail/WhatsApp?
+- [ ] Tamanho e estado da base de leads não atendidos (clientes Gioppo & Conti / leads parados) — quantos, há quanto tempo sem contato, e com consentimento LGPD para reativação por e-mail/WhatsApp?
 
 ## 3. Câmbio do dia — calculadora do estudo desatualizada
 A calculadora da página do estudo usa câmbio fixo de R$ 6,44/€ (referência de 25/11/2026).
@@ -32,8 +32,8 @@ Em 09/12/2026, ~07h46 (Brasília), o euro está em ~R$ 6,20–6,25 (Finnhub: 1 E
 ## 4. Divergência de endereço para resolver hoje
 - [ ] Site da Mundi diz "sala 705, Encruzilhada"; site/carreiras da Gioppo & Conti dizem "sala 1705, Boqueirão", mesmo nº 444. Confirmar o correto e padronizar em site, Google e redes.
 
-## 5. Primeiro movimento da Fase 1 (EUquipe)
-- [ ] Triar a base represada: quem já tem perfil + orçamento + prazo definidos vai para diagnóstico primeiro — são as primeiras vendas possíveis sem gastar em anúncio.
+## 5. Primeiro movimento da Fase 1 (operação inicial enxuta)
+- [ ] Triar a base de leads não atendidos: quem já tem perfil + orçamento + prazo definidos vai para diagnóstico primeiro — são as primeiras vendas possíveis sem gastar em anúncio.
 - [ ] Não prometer ciclo curto nem "retorno garantido" (reforma, conservação e demanda local podem inviabilizar a operação na Itália, segundo a Exame citada no estudo).
 - [ ] Não usar como promessa, sem validar: rentabilidade Airbtics (€ 31–38 mil/ano), selo "Empresa Destaque 2026", preços em reais com câmbio antigo, e "fundada há 10 anos" para a Lopes Mundi (a marca imobiliária é de 2026; os 10 anos são experiência dos sócios).
 

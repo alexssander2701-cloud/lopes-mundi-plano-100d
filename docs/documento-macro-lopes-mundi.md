@@ -54,9 +54,9 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 ## 2. O desafio e as duas frentes
 
-**Em uma frase:** estruturar todo o comercial em todos os campos, vendendo ao mesmo tempo na base de leads parada — sem esperar a estrutura ficar pronta para começar a vender, e sem vender no improviso enquanto estrutura.
+**Em uma frase:** estruturar todo o comercial em todos os campos, vendendo ao mesmo tempo na base de leads parada — sem esperar a estrutura ficar pronta para começar a vender, e sem vender sem processo enquanto a estrutura é construída.
 
-**Explicação breve:** são duas frentes simultâneas que se alimentam. A Frente A (vendas na base represada) gera caixa, reunião e aprendizado real do cliente. A Frente B (estruturação) transforma esse aprendizado em processo, playbook, indicadores e time. Se só estruturar, a empresa fica 30 dias sem receita e sem validar nada. Se só vender no improviso, cada venda custa mais caro que a anterior e nada escala. O plano de 100 dias amarra as duas com marcos e cobrança em data certa.
+**Explicação breve:** são duas frentes simultâneas que se alimentam. A Frente A (vendas na base de leads não atendidos) gera caixa, reunião e aprendizado real do cliente. A Frente B (estruturação) transforma esse aprendizado em processo, playbook, indicadores e time. Se só estruturar, a empresa fica 30 dias sem receita e sem validar nada. Se vender sem processo, cada venda custa mais caro que a anterior e a operação não escala. O plano de 100 dias amarra as duas com marcos e cobrança em data certa.
 
 ### 2.1 As duas frentes
 
@@ -66,7 +66,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 - Quem recebe reunião até janeiro/2027: **Alex sozinho** (os 2 consultores chegam em janeiro). A capacidade dele dimensiona o ritmo de reativação (seção 6).
 
 **Frente B — Estruturar tudo do zero (organizar, estruturar e criar)**
-- Mapear o que já existe antes de propor mudança (Passo 0 — princípio do Alex: não chegar oferecendo mudança sem saber o que já está pronto).
+- Mapear o que já existe antes de propor mudança (Passo 0 — mapear o que já existe antes de propor mudanças).
 - Criar o que falta: modelo comercial único, dicionário do funil no HubSpot, atendimento no WhatsApp com IA, playbook próprio, esteira da compra dominada pelo time, plano de cargos/carreira/salários com indicadores, diagnóstico de site e redes.
 - Integrar pessoas: 2 consultores e 1 SDR humana (já contratada) operando dentro do processo, não ao lado dele.
 
@@ -90,7 +90,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 Anotações do Alex, transcritas com leituras incertas marcadas: mapear toda a estrutura comercial; imersão com o Oscar na semana `[frequência a confirmar]`; pesquisar o mercado imobiliário europeu (mercado, modelo de negócio, formas de compra/financiamento `[+ 2 palavras a confirmar]`); diagnóstico do site junto com as redes sociais; diagnóstico do comercial (indicadores, `[ganhos?]` a confirmar, equipe); acessar os vídeos do Oscar para desenhar `[o quê? — processo/pitch, a confirmar]`; colocar o SDR para atuar; "PECS do comercial" `[termo a confirmar]`; mapear regiões dos imóveis.
 
-Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência revisada pelo Alex em 11/12/2026 (22:23 -03): ligar até o lead dizer "chega" — até 3 tentativas/dia em janelas diferentes, WhatsApp moderado de 1–2/dia pelo risco do número único sem API, parada só na recusa explícita, construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
+Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagnóstico do comercial; (2) imersão semanal como governança; (3) diagnóstico site/redes; (4) pesquisa de mercado europeu + mapa de regiões; (5) vídeos do Oscar; (6) SDR atuando depois do desenho; (7) PECS quando o termo for confirmado. Decisões já tomadas pelo Alex em 11/12: modelo SDR qualifica/agenda com IA no volume (crítica 1 aceita), cadência revisada em 11/12/2026: até 3 tentativas de ligação por dia em janelas diferentes, até o contato ou a recusa explícita, WhatsApp moderado de 1–2/dia pelo risco do número único sem API oficial, encerramento imediato na recusa explícita, construir a esteira da compra (item 5), playbook de objeções completo (item 7), institucional só na imersão (item 8), e a dúvida HubSpot × CRM próprio (item 9 — recomendação: HubSpot na primeira fase; CRM próprio é decisão posterior, com a operação rodando).
 
 `[IMERSÃO OSCAR — acrescentar aqui: confirmação das leituras incertas das anotações, frequência da imersão, vídeos e o que desenhar a partir deles, significado de "PECS do comercial"]`
 
@@ -98,23 +98,23 @@ Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagn�
 
 ## 3. Modelo comercial decidido
 
-**Em uma frase:** a IA faz o volume (primeiro contato, qualificação, agendamento, follow-up), a SDR humana supervisiona a IA e assume conversa quente, e o consultor só entra na reunião para fechar.
+**Em uma frase:** a IA faz o volume (primeiro contato, qualificação, agendamento, follow-up), a SDR humana supervisiona a IA e assume atendimento prioritário, e o consultor só entra na reunião para fechar.
 
-**Explicação breve:** os documentos atuais defendiam dois modelos incompatíveis ao mesmo tempo — um em que a SDR qualifica e agenda, outro em que o consultor faz o primeiro contato e "não existe personagem qualificador". Dois modelos no mesmo setor significam contratação, indicador e cobrança tortos. O Alex decidiu em 11/12/2026 pelo modelo com SDR + IA, que é o único coerente com time enxuto, base represada gigante e consultor caro: consultor de alto nível não pode gastar o dia discando para lead frio; ele tem que entrar com briefing pronto, cliente qualificado e simulação montada.
+**Explicação breve:** os documentos atuais defendiam dois modelos incompatíveis ao mesmo tempo — um em que a SDR qualifica e agenda, outro em que o consultor faz o primeiro contato e "não existe personagem qualificador". Dois modelos no mesmo setor significam contratação, indicadores e cobrança desalinhados. O Alex decidiu em 11/12/2026 pelo modelo com SDR + IA, que é o único coerente com time enxuto, base acumulada de leads não atendidos e consultor de alto nível: esse profissional não deve dedicar o dia a tentativas de contato com leads não qualificados; deve entrar com briefing pronto, cliente qualificado e simulação montada.
 
 ### 3.1 Papéis
 
 | Papel | Faz | Não faz |
 |---|---|---|
 | **Agente de IA (WhatsApp oficial)** | Primeiro contato e reativação em lote, qualificação consultiva, score, oferta de horários, confirmação anti-no-show, nutrição com informação nova, registro no HubSpot | Negociar, dar consultoria jurídica/tributária, prometer rentabilidade/visto/financiamento, inventar preço/disponibilidade, se passar por humano |
-| **SDR humana (supervisora)** | Supervisiona qualidade das conversas da IA, corrige roteiro, assume conversa quente/complexa, garante show-up nos casos-chave, higiene do CRM | Discar em volume (volume é da IA), rebater objeção profunda, negociar |
+| **SDR humana (supervisora)** | Supervisiona qualidade das conversas da IA, corrige roteiro, assume atendimento prioritário/complexa, garante show-up nos casos-chave, higiene do CRM | Executar contato em volume (etapa da IA), rebater objeção profunda, negociar |
 | **Consultor/closer** | Preparação e pré-curadoria, reunião consultiva, simulação completa, objeções profundas, fechamento por recomendação, follow-up pós-reunião | Primeiro contato frio, qualificação básica que a IA já fez, pedir reserva sem ficha aprovada |
 | **Coordenador (Alex)** | Desenho do processo, indicadores, QA de conversas, contas-chave e objeção dura, governança com Oscar; até janeiro, também é o único closer | Ser o gargalo permanente: sai da fila comum quando os consultores chegam |
 
 ### 3.2 Regras do modelo
 
 - **Humano decide, IA sugere.** Nada de IA se passando por humano no fechamento.
-- **Cadência (decisão do Alex, 11/12/2026 22:23 -03, substituindo a anterior de 1 ligação + WhatsApp/dia): ligar até o lead dizer "chega"** — "o papel do vendedor é bater a porta, o papel do lead é abrir ou fechar". Até **3 tentativas de ligação/dia** em janelas diferentes (manhã/tarde/fim de tarde; não atender não é recusa; atendeu ocupado, reagenda ou tenta de novo no mesmo dia) + **WhatsApp de 1–2 mensagens/dia** com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API — denúncia/bloqueio mata a operação, por isso quem insiste é a ligação, não o WhatsApp. Recusa explícita/opt-out para na hora com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de **10 dias úteis**; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos. A cadência antiga (3 ligações por discadora antes de cada WhatsApp, por 5 dias) foi descartada: incompatível com posicionamento consultivo premium, risco de bloqueio do número e desgaste de marca.
+- **Cadência (decisão de 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): até 3 tentativas de ligação por dia, em janelas diferentes** (manhã/tarde/fim de tarde; não atender não é recusa; se atender ocupado, reagendar ou tentar novamente no mesmo dia), até o contato ou a recusa explícita, + **WhatsApp de 1–2 mensagens/dia** com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API oficial — denúncia ou bloqueio compromete a operação; por isso, a persistência fica nas ligações, não no WhatsApp. Recusa explícita/opt-out encerra o contato imediatamente, com supressão (LGPD); silêncio não é recusa. Ciclo intensivo de **10 dias úteis**; depois, nutrição espaçada ou desqualificação por inalcançável. Lead novo: primeiro toque em minutos. A cadência antiga (3 ligações por discadora antes de cada WhatsApp, por 5 dias) foi descartada: incompatível com posicionamento consultivo premium, risco de bloqueio do número e desgaste de marca.
 - **Velocidade:** lead novo interrompe a rotina — primeiro toque em até 5 minutos em horário comercial; fora de horário, a IA responde na hora porque o lead chamou. A rotina antiga colocava lead novo em 4º lugar; em lead de anúncio, minutos decidem contato.
 - **Confirmação de reunião:** véspera (reunião de manhã) ou manhã (reunião à tarde), link 30 min antes, **horário mantido mesmo sem confirmação** (contradição antiga resolvida assim: o custo de esperar 10 min é menor que perder o cliente que só não viu a mensagem). Reagendamento em 1 toque, sem culpa.
 - **Duração e nome da reunião:** uma só, consultiva, 45–60 min `[definir o padrão exato]`. Nada de vender "apresentação de 30 min" e entregar outra coisa — rebaixa o posicionamento e quebra expectativa.
@@ -136,9 +136,9 @@ Prioridade proposta e aceita como ordem de ataque: (1) mapear estrutura + diagn�
 Síntese da crítica aos materiais existentes (detalhe na análise de playbooks/roteiros):
 
 - **Dois modelos incompatíveis no mesmo setor.** O roteiro SDR diz que a SDR qualifica e agenda; o roteiro closer diz que o consultor faz o primeiro contato e que "não existe personagem qualificador". Quem contrata, treina e cobra não sabe qual modelo vale. Resolvido pela decisão de 11/12 (seção 3) — os scripts novos escrevem um modelo só.
-- **Sem script de reativação.** A maior massa de oportunidade é a base represada, e nenhum roteiro diz como reabrir conversa com quem pediu informação meses atrás: identificação, origem, reconhecimento da demora, opt-out, LGPD. O script novo nasce da reativação, não do lead quente.
+- **Sem script de reativação.** A maior massa de oportunidade é a base de leads não atendidos, e nenhum roteiro diz como reabrir conversa com quem pediu informação meses atrás: identificação, origem, reconhecimento da demora, opt-out, LGPD. O script novo nasce da reativação, não do lead quente.
 - **Qualificação com furos.** Faltava intenção migratória (descoberta só na reunião = agenda queimada), orçamento era perguntado sem custos/entrada/fluxo/moeda, decisores não eram mapeados, e não havia critério objetivo de quem merece reunião — agenda do closer viraria loteria.
-- **Cadência incompatível com o posicionamento.** Três ligações por discadora antes de cada WhatsApp, por 5 dias: pressão de telemarketing num produto consultivo premium, com risco de bloqueio do número. Substituída pela cadência decidida pelo Alex em 11/12/2026: até 3 tentativas de ligação/dia em janelas diferentes até o lead dizer "chega", WhatsApp moderado de 1–2/dia (número único sem API), parada só na recusa explícita/opt-out.
+- **Cadência incompatível com o posicionamento.** Três ligações por discadora antes de cada WhatsApp, por 5 dias: pressão de telemarketing num produto consultivo premium, com risco de bloqueio do número. Substituída pela cadência decidida pelo Alex em 11/12/2026: até 3 tentativas de ligação por dia em janelas diferentes, até o contato ou a recusa explícita, WhatsApp moderado de 1–2/dia (número único sem API oficial), encerramento imediato na recusa explícita/opt-out.
 - **Fechamento sem ficha de reserva.** O closer pede sinal sem documento que defina valor, prazo, conta, regra de devolução e o que a reserva garante. Sem ficha aprovada, não se pede reserva — o script novo tem o passo, mas travado até a decisão da casa.
 - **Promessas e números sem dono.** Rentabilidade de terceiro, selo sem comprovação, números da matriz como prova da franquia, câmbio fixo antigo. Script novo só cita número com dono e validade; o resto é frase de ponte + registro.
 
@@ -160,7 +160,7 @@ O trabalho do SDR não é "vender a reunião": é responder, por perguntas, a du
 - **Sinais de intenção:** pediu empreendimento específico, já comparou países, já falou com banco/advogado, tem viagem marcada, responde rápido e pergunta de custo total.
 - Triagem fiscal/origem em nível raso: viabilidade e prazo, sem consultoria.
 
-**Score e cortes (a decisão sai do achismo):** orçamento compatível 30 · objetivo claro e atendível 20 · prazo 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **≥70: reunião agora** (dois horários concretos, briefing gerado). **45–69: nutrir** com próximo passo datado, informação nova a cada toque e re-score a cada interação. **<45: desqualificar com elegância** e motivo padronizado no CRM. Cortes duros independentes de score: objetivo = visto via imóvel; orçamento abaixo do piso da Itália com custos (~€ 35 mil); opt-out. Exceção registrada: 60–69 com prazo ≤30 dias e decisor presente pode agendar.
+**Score e cortes (a decisão sai do achismo):** orçamento compatível 30 · objetivo claro e atendível 20 · prazo 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **≥70: reunião agora** (dois horários concretos, briefing gerado). **45–69: nutrir** com próximo passo datado, informação nova a cada toque e re-score a cada interação. **<45: desqualificar com elegância** e motivo padronizado no CRM. Critérios eliminatórios independentes de score: objetivo = visto via imóvel; orçamento abaixo do piso da Itália com custos (~€ 35 mil); opt-out. Exceção registrada: 60–69 com prazo ≤30 dias e decisor presente pode agendar.
 
 Estrutura do documento completo do SDR: regras de operação; abertura (lead novo em até 5 min, reativação com identificação/origem/opt-out); qualificação por perguntas — perfil e perfil de compra; score, cortes e destino; agendamento, confirmação anti-no-show e fila; cadências e follow-up; objeções no SDR (resolver, ponte ou escalar); handoff e registro no HubSpot.
 
@@ -181,7 +181,7 @@ O closer não recomeça a conversa: entra com briefing, confirma o que o SDR lev
 
 ### 4.4 Como os scripts se ligam ao resto da operação
 
-- O script do SDR é a **base de treinamento do agente de IA** do WhatsApp (seção 6): mesma ordem de perguntas, mesmo score, mesmos cortes, mesmos guardrails. A SDR humana supervisiona e assume conversa quente — o script define quando.
+- O script do SDR é a **base de treinamento do agente de IA** do WhatsApp (seção 6): mesma ordem de perguntas, mesmo score, mesmos cortes, mesmos guardrails. A SDR humana supervisiona e assume atendimento prioritário — o script define quando.
 - O script do closer consome a **esteira da compra** (seção 7) e o **playbook de objeções** (seção 8); sem dominar os dois, o script vira leitura.
 - Os indicadores dos scripts são os do plano de cargos (seção 9): reuniões realizadas, show-up, qualidade aceita pelo consultor, reunião → proposta, proposta → fechamento. Script sem medição não melhora.
 - Revisão semanal com conversas reais: objeção nova entra no playbook, pergunta que trava é reescrita, score é calibrado com o piloto. Script é documento vivo, versionado.
@@ -194,7 +194,7 @@ O closer não recomeça a conversa: entra com briefing, confirma o que o SDR lev
 
 **Em uma frase:** o funil tem seis etapas — atração, atendimento 24/7, qualificação, agendamento, diagnóstico/fechamento humano e pós-venda — e cada etapa tem dono, critério de saída, SLA e indicador.
 
-**Explicação breve:** funil sem dicionário é opinião. Hoje os estágios do CRM são citados sem critério, há planilha paralela ao HubSpot e nenhum indicador definido — sem isso, plano de carreira e cobrança não têm base de medição. O desenho abaixo resolve: cada estágio diz quem entra, quem sai, em quanto tempo e com qual campo preenchido. O ponto de partida não é prospecção nova: é a base represada, onde quem já tem perfil, orçamento e prazo vai para diagnóstico primeiro — primeiras vendas sem gastar em anúncio.
+**Explicação breve:** funil sem dicionário é opinião. Hoje os estágios do CRM são citados sem critério, há planilha paralela ao HubSpot e nenhum indicador definido — sem isso, plano de carreira e cobrança não têm base de medição. O desenho abaixo resolve: cada estágio diz quem entra, quem sai, em quanto tempo e com qual campo preenchido. O ponto de partida não é prospecção nova: é a base de leads não atendidos, onde quem já tem perfil, orçamento e prazo vai para diagnóstico primeiro — primeiras vendas sem gastar em anúncio.
 
 ### 4.1 Etapas do funil
 
@@ -213,7 +213,7 @@ Substitui os estágios atuais sem critério; planilha paralela é aposentada (du
 
 | Estágio | Critério de entrada | SLA | Campo obrigatório |
 |---|---|---|---|
-| Base represada | Lead com consentimento, sem toque ainda | — | Origem, data do consentimento, base (Lopes/Gioppo) |
+| Base de leads não atendidos | Lead com consentimento, sem toque ainda | — | Origem, data do consentimento, base (Lopes/Gioppo) |
 | Em reativação | 1º toque enviado | Cadência 5 toques/10 dias | Data do último toque, nº de toques |
 | Em qualificação | Respondeu e está na conversa | Resposta em até 1h comercial | Objetivo, país, orçamento completo, prazo |
 | Qualificado (fila) | Score ≥ 70 sem vaga de agenda | Toque a cada 7–10 dias | Score, produto roteado |
@@ -249,7 +249,7 @@ Recomendação registrada: **usar o HubSpot na primeira fase**. O que faz a roda
 `[IMERSÃO OSCAR — acrescentar aqui: decisão HubSpot, resultado da análise do estado via conector, quem alimenta o CRM hoje, automações existentes]`
 
 ---
-## 6. Atendimento no WhatsApp e base represada
+## 6. Atendimento no WhatsApp e base de leads não atendidos
 
 **Em uma frase:** um agente de IA na API oficial do WhatsApp reativa a base em lotes dimensionados pela agenda de reunião, qualifica com score, agenda quem está pronto e nutre quem não está — sem queimar o número nem a marca.
 
@@ -271,7 +271,7 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 
 **Quem não é ICP** (não agenda; nutre ou encerra com elegância): orçamento total abaixo de ~€ 35 mil contando custos; objetivo é visto/residência pelo imóvel sem interesse real no imóvel; precisa vender bem no Brasil antes, sem prazo nem bem precificado (nutrição com data); decisor real ausente e inacessível; quer só o catálogo e recusa duas perguntas de objetivo/faixa (material curado + nutrição); prazo de decisão acima de 12 meses sem gatilho (nutrição trimestral); origem de recursos não explicável em triagem (escala para humano, nunca acusa).
 
-**Regra de roteamento:** objetivo → país/região → faixa completa → produto → dono da reunião. O agente indica direção (no máximo 1 empreendimento-âncora com preço público); pré-curadoria de 2–3 opções é do consultor, na reunião. Lead de Itália atraído por "€ 27 mil" chega com expectativa de preço de carro: ancorar custo total (impostos, reforma, gestão) sem matar o sonho nem vender ilusão.
+**Regra de roteamento:** objetivo → país/região → faixa completa → produto → dono da reunião. O agente indica direção (no máximo 1 empreendimento-âncora com preço público); pré-curadoria de 2–3 opções é do consultor, na reunião. Lead de Itália atraído por "€ 27 mil" chega com expectativa de preço irrealista: apresentar o custo total (impostos, reforma, gestão) com clareza, sem criar expectativa incompatível com a realidade.
 
 ### 5.2 Fluxo de atendimento
 
@@ -380,7 +380,7 @@ Reativação/primeiro contato (6): quem é você, não lembro do cadastro, sem i
 ### 7.2 As cinco respostas decisivas
 
 1. **"Me manda o material"** (a mais comum): não recusar nem despejar catálogo. Trocar material **curado** (2–3 opções + simulação completa) por duas respostas: objetivo e faixa. Catálogo solto gera comparação errada e o cliente some.
-2. **"Quem paga a comissão de vocês?"**: conta aberta, sem fugir — é a pergunta de confiança nº 1. Mas a resposta depende da regra de remuneração que ainda não existe `[definir]`; até lá, SDR faz ponte e registra, consultor mostra a conta na simulação.
+2. **"Quem paga a comissão de vocês?"**: transparência total sobre a remuneração — é a principal pergunta de confiança. Mas a resposta depende da regra de remuneração que ainda não existe `[definir]`; até lá, SDR faz ponte e registra, consultor mostra a conta na simulação.
 3. **"Por que não compro direto?"**: não afirmar que direto é mais caro. Mostrar o que o direto não inclui: curadoria entre incorporadoras, jurídico brasileiro no contrato, câmbio e documentos conduzidos, acompanhamento até a escritura — e oferecer a conta aberta na reunião. Se o direto fizer mais sentido, o cliente sai sabendo o que verificar.
 4. **"Comprar me dá visto?"**: não, dito cedo e com clareza. Golden Visa imobiliário acabou em 2023; caminho migratório é conversa separada com a Gioppo & Conti, sem promessa. A pergunta entra na qualificação para não queimar reunião.
 5. **"Vou pensar"**: abrir a embalagem — "o que especificamente falta avaliar: valor, segurança, momento ou outra pessoa?" — tratar a objeção real e sair com data marcada.
@@ -427,7 +427,7 @@ Split é **sobre a comissão da casa, não sobre o VGV** (percentual a definir e
 
 O bônus é **não habitual**: pago por evento de fechamento, quando a casa recebe, sem valor garantido nem periodicidade — em mês sem venda, é zero. (Cenário de estudo entre parênteses: na meta desenhada de 2 vendas/mês, com comissão da casa de 4% no ticket de referência e os percentuais de estudo da tabela, o bônus valeria ~R$ 1.744 / 2.616 / 3.488 por nível, para totais de ~R$ 4.244 / 5.616 / 6.988.) Atribuição registrada no HubSpot, janela de 12 meses da reunião ao fechamento; lead de carteira do consultor não gera bônus. **Trade-off honesto:** alinhamento total com venda e qualificação séria, contra renda variável refém do closer e do ciclo longo (o primeiro bônus pode demorar um trimestre) — com os fixos definidos no piso/abaixo da faixa de mercado de SDR, o percentual do bônus (a definir em reunião) carrega peso maior na renda total. A opção B (componente por reunião + bônus reduzido) foi **descartada por Alex em 11/12/2026**: o bônus fica atrelado somente ao fechamento — "se o corretor só receber com o negócio fechado, o SDR também".
 
-**Critérios de subida:** Júnior → Pleno: ≥16 reuniões realizadas/mês de média no ciclo, show-up ≥65%, qualidade aceita ≥75%, CRM ≥95%, opt-out ≤3%. Pleno → Sênior: 2 ciclos consecutivos ≥24/mês, show-up ≥70%, qualidade ≥80%, conversas quentes resolvidas ≥80%, QA da IA ≥95% e melhoria de roteiro implantada e medida. O bônus de fechamento não é critério de subida — subida mede o que o SDR controla. **24 reuniões/mês** alimenta 2 consultores Pleno e é o gatilho objetivo para subir o SDR ou abrir a segunda vaga.
+**Critérios de subida:** Júnior → Pleno: ≥16 reuniões realizadas/mês de média no ciclo, show-up ≥65%, qualidade aceita ≥75%, CRM ≥95%, opt-out ≤3%. Pleno → Sênior: 2 ciclos consecutivos ≥24/mês, show-up ≥70%, qualidade ≥80%, atendimentos prioritários resolvidas ≥80%, QA da IA ≥95% e melhoria de roteiro implantada e medida. O bônus de fechamento não é critério de subida — subida mede o que o SDR controla. **24 reuniões/mês** alimenta 2 consultores Pleno e é o gatilho objetivo para subir o SDR ou abrir a segunda vaga.
 
 ### 9.4 Trilha de liderança — Supervisor, Coordenador, Gerente, Diretor
 
@@ -469,7 +469,7 @@ O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por 
 ### 10.2 O que adapta (manter corrigindo)
 
 - Roteiros SDR e closer → versões reestruturadas (seção 4), um modelo só.
-- Cadência → ligar até o lead dizer "chega": até 3 tentativas/dia em janelas diferentes + WhatsApp 1–2/dia, ciclo intensivo de 10 dias úteis, parada só na recusa explícita/opt-out.
+- Cadência → até 3 tentativas de ligação por dia em janelas diferentes, até o contato ou a recusa explícita + WhatsApp 1–2/dia, ciclo intensivo de 10 dias úteis, encerramento imediato na recusa explícita/opt-out.
 - Institucional → prova própria da Lopes Mundi no lugar de números da matriz; correção na imersão com o Oscar.
 - Simulações → IMT 7,5% do não residente, câmbio do dia, custo total além do preço.
 - Colchetes em script → dado pessoal preenche; preço/prova só com dono e validade; `[definir]` vira frase de ponte + registro.
@@ -492,7 +492,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 **Em uma frase:** a presença digital existe, mas vaza conversão — catálogo sem preço, formulário sem qualificação, blog parado e canais sem cadência; corrigir isso é parte da estruturação, não projeto paralelo.
 
-**Explicação breve:** diagnóstico conhecido do estudo de 09/12/2026 e do levantamento de catálogo de 11/12 — verificar atualidade antes de apresentar como fato. O institucional fica para a imersão com o Oscar, por decisão do Alex; aqui entram os furos operacionais que afetam o comercial diretamente: lead que chega sem preço para se autoqualificar, sem pergunta de objetivo/orçamento e sem resposta rápida vira base represada de novo.
+**Explicação breve:** diagnóstico conhecido do estudo de 09/12/2026 e do levantamento de catálogo de 11/12 — verificar atualidade antes de apresentar como fato. O institucional fica para a imersão com o Oscar, por decisão do Alex; aqui entram os furos operacionais que afetam o comercial diretamente: lead que chega sem preço para se autoqualificar, sem pergunta de objetivo/orçamento e sem resposta rápida vira base de leads não atendidos de novo.
 
 ### 11.1 Diagnóstico conhecido
 
@@ -517,7 +517,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 ## 12. Governança
 
-**Em uma frase:** imersão semanal com o Oscar decide o que só o sócio decide; o resto o coordenador executa com indicador na mesa.
+**Em uma frase:** imersão semanal com o Oscar decide o que só o sócio decide; o resto o coordenador executa com indicadores definidos.
 
 **Explicação breve:** estruturação morre de decisão represada, não de falta de ideia. Comissão, reserva, países à venda e preços "Consulte-nos" travam script, atendimento e fechamento ao mesmo tempo. A governança separa: decisão de sócio (Oscar, com Alex), decisão de coordenação (Alex) e execução (SDR, consultores, IA). Cada imersão sai com decisão registrada e dono — e este documento macro é atualizado com o que foi decidido.
 
@@ -562,8 +562,8 @@ Regra: uma MCI por fase. O que não é MCI é rotina importante, mas não compet
 
 | Função | MDs propostas | Por que prediz a MCI |
 |---|---|---|
-| SDR | Tentativas de ligação nas 3 janelas/dia (manhã, tarde, fim de tarde); conversas de qualificação/semana; reuniões agendadas/semana | Quem bate a porta todo dia gera conversa; conversa de qualificação gera reunião — é a matéria-prima de todas as fases |
-| Consultor | Reuniões realizadas/semana; propostas apresentadas/semana | Proposta na mesa é o passo imediatamente anterior à reserva; sem proposta, não há venda para cobrar |
+| SDR | Tentativas de ligação nas 3 janelas/dia (manhã, tarde, fim de tarde); conversas de qualificação/semana; reuniões agendadas/semana | A persistência diária nas tentativas gera conversas; conversas de qualificação geram reuniões — base de todas as fases |
+| Consultor | Reuniões realizadas/semana; propostas apresentadas/semana | A proposta apresentada é o passo imediatamente anterior à reserva; sem proposta, não há venda para cobrar |
 | Coordenador (Alex) | Decisões destravadas/semana (fila da seção 12.2); entregáveis da fase no prazo (%) | Decisão represada trava script, atendimento e fechamento ao mesmo tempo; destravar é a alavanca do coordenador |
 
 MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **influenciável** (quem executa controla o número com o próprio esforço da semana). Venda fechada é medida de resultado — importante, mas ninguém a controla diretamente; por isso ela é a MCI, não a MD. As metas numéricas semanais de cada MD se calibram nas primeiras semanas de operação e se registram aqui.
@@ -646,7 +646,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 
 - [ ] 6. **Modelo comercial decidido** — IA no volume, SDR humana supervisionando, consultor só na reunião; por que os dois modelos antigos não coexistem.
 - [ ] 7. **Reestruturação dos scripts SDR e Closer** — por que os atuais não servem; SDR identificando perfil × perfil de compra com score e cortes; closer em estrutura (diagnóstico → curadoria → conta aberta → esteira → objeções → reserva). Documentos completos como backup.
-- [ ] 8. **Cadência e regras de contato** — ligar até o lead dizer "chega": até 3 tentativas/dia em janelas diferentes, WhatsApp moderado 1–2/dia (número único sem API), recusa explícita para na hora, primeiro toque em 5 min, confirmação anti-no-show.
+- [ ] 8. **Cadência e regras de contato** — até 3 tentativas de ligação por dia em janelas diferentes, até o contato ou a recusa explícita, WhatsApp moderado 1–2/dia (número único sem API oficial), encerramento imediato na recusa explícita, primeiro toque em 5 min, confirmação anti-no-show.
 
 ### Funil, atendimento e base
 
@@ -657,7 +657,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 - [ ] 13. **HubSpot × CRM próprio** — recomendação de HubSpot na primeira fase e o que é preciso de acesso.
 - [ ] 14. **Mapa de ICP e roteamento** — os 7 perfis, orçamento completo, quem não é ICP.
 - [ ] 15. **Fluxo de atendimento no WhatsApp** — reativação com LGPD, qualificação, score, oferta de reunião, handoff.
-- [ ] 16. **Score e cortes** — 0–100, ≥70 reunião / 45–69 nutrir / <45 desqualificar, cortes duros.
+- [ ] 16. **Score e cortes** — 0–100, ≥70 reunião / 45–69 nutrir / <45 desqualificar, critérios eliminatórios.
 - [ ] 17. **Ritmo pela capacidade** — fórmula do lote, piloto de 50–100 leads, fila saudável, proteção do número.
 - [ ] 18. **Especificação técnica** — API oficial do WhatsApp como entregável da Fase 1 (hoje só número comercial, sem API), templates, HubSpot, guardrails, métricas e QA semanal.
 

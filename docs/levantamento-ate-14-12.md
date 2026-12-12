@@ -46,7 +46,7 @@
 - Parcerias por país formalizadas (financiamento, jurídico, gestão, câmbio)
 
 ### Fase 3 — até 24/03/2027 (D100): escala e autonomia
-- Equipe no tamanho que os gatilhos mandarem (supervisor se a célula crescer)
+- Equipe dimensionada por indicadores de demanda (supervisor se a célula crescer)
 - Processo de IA ampliado (marketing, follow-up, pós-venda)
 - Revisão do PCCS com dados reais de conversão e ticket
 - Plano do próximo ciclo apresentado

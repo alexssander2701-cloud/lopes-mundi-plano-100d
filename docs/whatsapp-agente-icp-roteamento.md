@@ -14,7 +14,7 @@
 - **Não faz:** fechar venda, prometer rentabilidade/valorização/visto/financiamento,
   dar consultoria jurídica ou tributária, inventar preço/condição fora do catálogo aprovado,
   se passar por humano. Dúvida complexa ou sinal de compra → SDR humana assume.
-- **Modelo:** IA no volume + SDR humana supervisionando e assumindo conversa quente;
+- **Modelo:** IA no volume + SDR humana supervisionando e assumindo atendimento prioritário;
   consultor entra só na reunião (decisão a confirmar com o Oscar).
 
 ## 2. ICP — personas e sinais
@@ -60,7 +60,7 @@ Quem não qualifica sai com próximo passo claro (conteúdo, retorno em data com
 
 ## 4. Cadência e compliance
 
-- Máximo de 5 toques em 10 dias para lead frio (1 ligação + WhatsApp por dia de cadência,
+- Máximo de 5 toques em 10 dias para leads não qualificados (1 ligação + WhatsApp por dia de cadência,
   horários variados) — não a cadência atual de 3 ligações + WhatsApp por 5 dias.
 - Opt-out explícito na 1ª e na última mensagem; lista de supressão central no CRM,
   respeitada por IA, SDR e consultores.

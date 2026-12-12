@@ -19,7 +19,7 @@ Consequência direta: **não existe SDR humano neste desenho.** O papel de SDR �
 | 5. Diagnóstico e fechamento | Humano (Alex, depois closers) | Reunião, proposta, negociação, objeções, fechamento | Venda ou motivo da perda registrado |
 | 6. Pós-venda | IA + humano | IA cobra documentos, lembra prazos, pede indicação; humano no relacionamento | Cliente ativo e indicação |
 
-**Ponto de partida do funil (Fase 1): a base represada.** Antes de prospectar em volume, a cadência de reativação roda sobre quem já está na base — quem tem perfil + orçamento + prazo definidos vai para o diagnóstico primeiro. São as primeiras vendas possíveis sem gastar em anúncio.
+**Ponto de partida do funil (Fase 1): a base de leads não atendidos.** Antes de prospectar em volume, a cadência de reativação roda sobre quem já está na base — quem tem perfil + orçamento + prazo definidos vai para o diagnóstico primeiro. São as primeiras vendas possíveis sem gastar em anúncio.
 
 ## 2. Processos com IA — o que a IA faz e o que fica com o humano
 
@@ -54,7 +54,7 @@ Nada aqui tem data. Cada estágio só começa quando o gatilho do anterior é at
 - **Gatilho de saída:** ficha preenchida + perguntas respondidas. Sem isso, nenhum estágio começa.
 
 ### Estágio 1 — Base de MKT + atendimento 24/7 + agendamento (Alex sozinho)
-- Manual da marca mínimo (a partir do que já existe), jornada do lead desenhada, 1 cadência de reativação da base represada.
+- Manual da marca mínimo (a partir do que já existe), jornada do lead desenhada, 1 cadência de reativação da base de leads não atendidos.
 - Atendimento IA no WhatsApp **da empresa** (API oficial) + agendamento automático.
 - Alex é o único closer: atende as reuniões, fecha, registra os motivos de perda.
 - **Gatilho de saída:** 5 reuniões qualificadas/semana de forma estável, OU fila de diagnósticos maior do que o Alex consegue atender em 48h.
@@ -78,7 +78,7 @@ Nada aqui tem data. Cada estágio só começa quando o gatilho do anterior é at
 
 - **Humano decide, IA sugere.** Nada de IA se passando por humano no fechamento. A IA atende e qualifica; quem fecha é gente.
 - **WhatsApp oficial, número da empresa.** O atendimento 24/7 roda na API oficial do WhatsApp Business, no número da empresa. Não usar automação não-oficial (ex.: Evolution API) no WhatsApp pessoal do vendedor — risco de banimento da conta.
-- **LGPD na base represada.** Reativação só com consentimento. Sem consentimento, a base não entra na cadência.
+- **LGPD na base de leads não atendidos.** Reativação só com consentimento. Sem consentimento, a base não entra na cadência.
 - **Métricas que importam:** reuniões qualificadas/semana, show-up, taxa de fechamento, VGV, ticket médio. "Texto bonito" não é métrica.
 - **Não prometer sem validar:** ciclo curto, "retorno garantido", rentabilidade Airbtics (€ 31–38 mil/ano), selo "Empresa Destaque 2026", "fundada há 10 anos" para a marca Lopes Mundi (a marca imobiliária é de 2026).
 - **Preço em reais sempre com o câmbio do dia.** Nunca usar o câmbio fixo antigo (R$ 6,44/€) em material para cliente.
@@ -87,7 +87,7 @@ Nada aqui tem data. Cada estágio só começa quando o gatilho do anterior é at
 
 - Número de WhatsApp da empresa: existe? Quem é o dono? Está na API oficial?
 - CRM atual (ou planilha?) e quem alimenta.
-- Tamanho e estado da base represada + consentimento LGPD.
+- Tamanho e estado da base de leads não atendidos + consentimento LGPD.
 - Comissão por país e por tipo (pronto / na planta / retrofit) — e quem paga.
 - Ticket médio real e VGV vendido em 2026.
 - As 2 perguntas do plano de carreira (seção 3, Estágio 0).

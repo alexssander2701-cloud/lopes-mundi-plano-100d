@@ -2,7 +2,7 @@
 
 **Versão:** 2.1 — 11/12/2026 (correção salarial de Alex: fixos oficiais por cargo/nível; supervisor também em Júnior/Pleno/Sênior; comissões, bonificações e overrides entre parênteses para definir em reunião)
 **Nota de versão (11/12/2026):** os **fixos PJ foram definidos por Alex** — SDR R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 5.000; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo anteriores foram considerados superdimensionados por Alex e ficam só como referência dentro dos parênteses. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado para definir em reunião. Única exceção: o plano de carreiras do coordenador, que é de Alex e permanece como está.
-**Contexto:** plano de 100 dias (D1 = 15/12/2026; entregável de estruturação em 15/01/2027, com 2 consultores integrados + 1 SDR). Modelo: **IA no volume, humano de alto nível no fechamento**; SDR humana supervisiona a IA e assume conversas quentes. Até janeiro/2027, Alex (coordenador) recebe reuniões sozinho.
+**Contexto:** plano de 100 dias (D1 = 15/12/2026; entregável de estruturação em 15/01/2027, com 2 consultores integrados + 1 SDR). Modelo: **IA no volume, humano de alto nível no fechamento**; SDR humana supervisiona a IA e assume atendimentos prioritários. Até janeiro/2027, Alex (coordenador) recebe reuniões sozinho.
 **Status:** desenho para os primeiros 30 dias. Números de mercado têm fonte e data; números de desenho são proposta a validar no Passo 0. **A comissão da Lopes Mundi não é publicada e não foi inventada aqui** — onde ela importa, trabalhamos com cenários explícitos (3%, 4%, 5%, 6% sobre o VGV).
 
 **O que mudou da v1 para a v2:**
@@ -154,9 +154,9 @@ Mapeamento com o plano do coordenador: Júnior≈L0/L1, Pleno≈L1/L2, Sênior�
 **Saída:** abaixo de 50% do resultado por 2 ciclos seguidos, ou falta grave de registro/conduta — encerramento do contrato PJ conforme cláusula. Ramp-up (90 dias) não conta para rebaixamento/saída, só para atividade.
 **Acelerador:** ciclo acima de 120% da meta (proposta de estudo: paga +5 p.p. de split sobre as vendas do ciclo — definir em reunião), sem mudar o nível — premia o ciclo excepcional sem inflar o fixo para sempre. Subida de nível vale a partir do ciclo seguinte, sem retroativo.
 
-### 3.2 SDR — Júnior, Pleno, Sênior (supervisão de IA e conversas quentes)
+### 3.2 SDR — Júnior, Pleno, Sênior (supervisão de IA e atendimentos prioritários)
 
-Papel: supervisionar o agente de IA (qualidade das conversas, correção de roteiro, exceções), assumir conversa quente/complexa, garantir show-up (confirmação, lembrete humano nos casos-chave) e higiene do CRM. Não é discadora: o volume é da IA.
+Papel: supervisionar o agente de IA (qualidade das conversas, correção de roteiro, exceções), assumir atendimento prioritário/complexa, garantir show-up (confirmação, lembrete humano nos casos-chave) e higiene do CRM. Não executa contato em volume: essa etapa é da IA.
 
 | Nível | Fixo PJ/mês | Bonificação não habitual por fechamento | Bônus na meta* | Total na meta* |
 |---|---:|---:|---:|---:|
@@ -197,7 +197,7 @@ A meta de reuniões do SDR é a soma da necessidade dos consultores: 2 consultor
 #### Critérios objetivos de subida de nível
 
 **Júnior → Pleno** (mínimo 1 ciclo completo): ≥100% das reuniões realizadas da faixa (16/mês de média no ciclo) com show-up ≥65% e qualidade aceita ≥75% em 3 de 4 meses, CRM ≥95% e opt-out ≤3%.
-**Pleno → Sênior** (mínimo 2 ciclos no nível): ≥100% da faixa (24/mês) em 2 ciclos consecutivos, show-up ≥70%, qualidade ≥80%, conversas quentes resolvidas ≥80%, QA da IA ≥95% e pelo menos uma melhoria de roteiro/fluxo implantada e medida.
+**Pleno → Sênior** (mínimo 2 ciclos no nível): ≥100% da faixa (24/mês) em 2 ciclos consecutivos, show-up ≥70%, qualidade ≥80%, atendimentos prioritários resolvidas ≥80%, QA da IA ≥95% e pelo menos uma melhoria de roteiro/fluxo implantada e medida.
 **Permanência:** 70–99% com gates cumpridos. **Rebaixamento:** abaixo de 70% por 2 ciclos ou gate de qualidade descumprido por 2 ciclos. **Saída:** abaixo de 50% por 2 ciclos ou falta grave (ex.: contato fora da cadência/LGPD, registro falso). O bônus de fechamento **não** é critério de subida — subida mede o que o SDR controla; o bônus já premia a venda.
 
 ---
@@ -311,7 +311,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.1 SDR Júnior
 
 - **Missão:** garantir que nenhum lead fique sem resposta e que a IA converse dentro do roteiro, aprendendo a qualificar com supervisão.
-- **Responsabilidades:** monitorar as conversas da IA em tempo real e corrigir desvios; responder exceções simples; confirmar reuniões (lembrete e remarcação); manter o CRM limpo (etapa, próximo passo, motivo de perda); escalar conversa quente/complexa para o SDR Pleno/Sênior ou coordenador.
+- **Responsabilidades:** monitorar as conversas da IA em tempo real e corrigir desvios; responder exceções simples; confirmar reuniões (lembrete e remarcação); manter o CRM limpo (etapa, próximo passo, motivo de perda); escalar atendimento prioritário/complexa para o SDR Pleno/Sênior ou coordenador.
 - **Rotina típica:** dia — fila de conversas da IA, confirmações do dia seguinte, higiene de CRM; semana — revisão de QA com o coordenador, estudo de roteiro/objeções/esteira.
 - **Entregáveis:** reuniões confirmadas, CRM atualizado, lista diária de exceções e escalações, relatório de opt-outs.
 - **Interfaces:** agente de IA (supervisiona e corrige); SDR Pleno/Sênior (recebe orientação, escala); consultores (entrega reunião confirmada com briefing); coordenador (recebe metas e feedback de QA).
@@ -321,12 +321,12 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.2 SDR Pleno
 
 - **Missão:** transformar a base e os leads novos em reuniões qualificadas que o consultor aceita — supervisionando a IA e assumindo as conversas que importam.
-- **Responsabilidades:** tudo do Júnior, mais: assumir conversa quente/complexa até o agendamento; qualificar perfil × perfil de compra nas exceções que a IA não resolve; cuidar da cadência de reativação e follow-up; garantir o briefing completo de cada reunião; propor ajustes de roteiro a partir das conversas reais.
-- **Rotina típica:** dia — conversas quentes, confirmações críticas, fila de reativação por lote; semana — QA amostral das conversas da IA, reunião de funil com coordenador, análise de motivos de perda/opt-out.
+- **Responsabilidades:** tudo do Júnior, mais: assumir atendimento prioritário/complexa até o agendamento; qualificar perfil × perfil de compra nas exceções que a IA não resolve; cuidar da cadência de reativação e follow-up; garantir o briefing completo de cada reunião; propor ajustes de roteiro a partir das conversas reais.
+- **Rotina típica:** dia — atendimentos prioritários, confirmações críticas, fila de reativação por lote; semana — QA amostral das conversas da IA, reunião de funil com coordenador, análise de motivos de perda/opt-out.
 - **Entregáveis:** ~24 reuniões realizadas/mês da equipe com briefing, cadências executadas, relatório semanal de funil (resposta, qualificação, show-up, opt-out), sugestões de roteiro testadas.
 - **Interfaces:** agente de IA (supervisiona, corrige, alimenta roteiro); consultores (entrega reunião + briefing, recebe feedback de qualidade); coordenador (metas, QA, destrave); SDR Júnior (orienta no dia a dia).
 - **Competências/perfil:** qualificação consultiva (perguntar sem interrogatório), leitura de perfil de compra, escrita persuasiva curta, disciplina de CRM, noções de esteira de compra internacional e LGPD.
-- **Indicadores:** reuniões realizadas ≥24/mês, show-up ≥70%, qualidade aceita ≥80%, lead→agendada ≥10%, opt-out ≤2%, conversas quentes resolvidas sem escalação ≥80%, CRM ≥95%, QA ≥95%.
+- **Indicadores:** reuniões realizadas ≥24/mês, show-up ≥70%, qualidade aceita ≥80%, lead→agendada ≥10%, opt-out ≤2%, atendimentos prioritários resolvidas sem escalação ≥80%, CRM ≥95%, QA ≥95%.
 - **Diferença para o Júnior:** autonomia para assumir conversa e decidir exceção sem escalar; responde pelo número da equipe, não só pela própria fila; começa a orientar o Júnior.
 
 ### 6.3 SDR Sênior
@@ -337,7 +337,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 - **Entregáveis:** ~32 reuniões realizadas/mês da equipe, roteiros versionados e testados, equipe de SDR treinada, relatório de experimentos com resultado.
 - **Interfaces:** agente de IA (dono do roteiro e dos guardrails); SDR Júnior/Pleno (treina e audita); consultores (qualidade da reunião); coordenador/supervisor (performance e experimentos).
 - **Competências/perfil:** tudo do Pleno, mais: pensamento analítico de funil, capacidade de treinar outros, repertório de objeções e esteira por país, critério para dizer "este lead não é perfil" mesmo sob pressão de volume.
-- **Indicadores:** reuniões realizadas ≥32/mês, show-up ≥75%, qualidade aceita ≥85%, lead→agendada ≥12%, opt-out ≤2%, conversas quentes resolvidas ≥90%, CRM ≥98%, QA ≥95% + melhoria de roteiro implantada e medida por ciclo.
+- **Indicadores:** reuniões realizadas ≥32/mês, show-up ≥75%, qualidade aceita ≥85%, lead→agendada ≥12%, opt-out ≤2%, atendimentos prioritários resolvidas ≥90%, CRM ≥98%, QA ≥95% + melhoria de roteiro implantada e medida por ciclo.
 - **Diferença para o Pleno:** deixa de ser executor sênior e vira multiplicador — o resultado dele é o resultado do topo do funil inteiro; é o candidato natural a Supervisor quando a célula nascer.
 
 ### 6.4 Consultor Júnior
@@ -429,7 +429,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 1. **Comissão da Lopes Mundi por país** (PT/IT/EUA), quem paga e quando recebe — define split e bônus em reais, breakeven real e se o fixo proposto é sustentável.
 2. **Ticket médio real e VGV 2026** — valida ou derruba o ticket de referência de €175 mil.
 3. **"Faturamento efetivado" do plano do coordenador** e se as metas são mensais — sem isso, L0–L4 não conversam com a régua do consultor (seção 2).
-4. **Base represada:** tamanho, estado, consentimento LGPD — define quantas reuniões/mês o SDR+IA consegue entregar nos primeiros 30 dias e se a meta de 24 reuniões é realista já no D31.
+4. **Base de leads não atendidos:** tamanho, estado, consentimento LGPD — define quantas reuniões/mês o SDR+IA consegue entregar nos primeiros 30 dias e se a meta de 24 reuniões é realista já no D31.
 5. **CRM e WhatsApp oficial:** existem? Custo real de ferramentas/IA (a estimativa de R$ 2.000/mês precisa virar número).
 6. **Perfil dos 2 consultores e do SDR já contratados:** nível de entrada real (o desenho assume Pleno), CRECI, carteira própria, contrato atual.
 7. **Ciclo real de venda internacional** (da reunião à escritura/recebimento) — define o caixa: comissão que só entra em 6 meses exige capital de giro para os fixos, e isso precisa estar no plano de 100 dias. Também define quando o primeiro bônus não habitual do SDR aparece.

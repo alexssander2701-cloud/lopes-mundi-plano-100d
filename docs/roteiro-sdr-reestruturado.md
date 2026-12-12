@@ -1,6 +1,6 @@
 # Lopes Mundi — Roteiro SDR reestruturado
 
-**Versão:** 1.0 · 11/12/2026 · **Uso:** WhatsApp e ligação · **Modelo aprovado:** agente de IA no volume + SDR humana supervisionando e assumindo conversas quentes; SDR qualifica e agenda; consultor entra somente na reunião e fecha. Até janeiro/2027, as reuniões são com Alex; depois, com Alex e os dois consultores.
+**Versão:** 1.0 · 11/12/2026 · **Uso:** WhatsApp e ligação · **Modelo aprovado:** agente de IA no volume + SDR humana supervisionando e assumindo atendimentos prioritários; SDR qualifica e agenda; consultor entra somente na reunião e fecha. Até janeiro/2027, as reuniões são com Alex; depois, com Alex e os dois consultores.
 
 > **Função do SDR:** descobrir, por perguntas, **quem é o cliente (perfil)** e **se ele tem condições reais de comprar (perfil de compra)**. Só então agenda. O SDR não apresenta catálogo, não negocia, não promete condição e não substitui o consultor.
 
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | Lead novo fora do horário | Responde, identifica origem, inicia qualificação | Revisa no próximo período | Recebe briefing se qualificado |
 | Reativação em lote | Executa template aprovado e conversa dentro da janela | Supervisiona, amostra conversas, assume exceções | Recebe reuniões e fila qualificada |
-| Qualificação padrão | Pergunta, ramifica, pontua e agenda | Assume conversa quente, confusa ou sensível | Não entra antes da reunião |
+| Qualificação padrão | Pergunta, ramifica, pontua e agenda | Assume atendimento prioritário, confusa ou sensível | Não entra antes da reunião |
 | Objeção de contato/material/tempo | Resolve | Apoia se houver resistência | Não entra |
 | Comissão, compra direta, impostos, liquidez, construtora | Uma frase de ponte, registra e agenda | Pode reforçar a ponte, sem improvisar | Trata na reunião |
 | Sinal de compra, reserva, desconto, contrato | Para e escala | Assume imediatamente | Decide e formaliza |
@@ -44,10 +44,10 @@ Se perguntarem se é robô/IA, responder com transparência:
 - Lead novo interrompe tarefas administrativas. Confirmações, follow-ups e nutrição ocupam os blocos seguintes.
 - Resposta dentro de conversa ativa: meta de até **1 hora comercial**; sinal de compra e pedido de humano têm prioridade imediata.
 - Reativação segue lote dimensionado pela agenda de reuniões, não pelo tamanho da base. Até janeiro, a capacidade é a do Alex.
-- **Cadência (decisão do Alex, 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): ligar até o lead dizer "chega".** Nas palavras dele: "o papel do vendedor é bater a porta, o papel do lead é abrir ou fechar, cada um no seu quadrado". Números explícitos e ajustáveis:
+- **Cadência (decisão de 11/12/2026, substituindo a anterior de 1 ligação + WhatsApp/dia): até 3 tentativas de ligação por dia, em janelas diferentes, até o contato ou a recusa explícita.** Parâmetros explícitos e ajustáveis:
   - **Ligação:** até **3 tentativas por dia**, em janelas diferentes (manhã, tarde, fim de tarde). Não atender de manhã não é recusa — liga de novo à tarde. Atendeu ocupado → reagenda para o horário que ele indicar ou tenta de novo no mesmo dia, mais tarde.
-  - **WhatsApp:** **1–2 mensagens por dia**, entre as ligações, sempre com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API — denúncia/bloqueio mata a operação. WhatsApp não vira metralhadora; quem bate a porta com insistência é a ligação.
-  - **Parada:** só para na recusa explícita/opt-out ("chega", SAIR, "não me ligue mais") — encerra na hora, registra supressão no HubSpot (LGPD) e confirma em uma frase. Silêncio não é recusa: é "ainda não abriu a porta".
+  - **WhatsApp:** **1–2 mensagens por dia**, entre as ligações, sempre com identificação e saída fácil. Guardrail técnico: o número é o único comercial e está sem API oficial — denúncia ou bloqueio compromete a operação. A persistência fica nas ligações; o WhatsApp permanece moderado.
+  - **Encerramento:** somente na recusa explícita/opt-out (por exemplo, SAIR ou "não me ligue mais") — encerra imediatamente, registra supressão no HubSpot (LGPD) e confirma em uma frase. Silêncio não é recusa.
   - **Teto do ciclo:** ciclo intensivo de **10 dias úteis** de tentativas. Sem contato ao fim: lead vai para nutrição com toque espaçado (quinzenal/mensal, com informação nova) ou desqualificação por inalcançável, conforme o sinal de origem — a fila anda, o SDR não gasta o mês num lead só.
   - **Lead novo ≠ reativação:** lead novo é velocidade (primeiro toque em minutos, §1.3); reativação de base segue o ciclo intensivo em lote dimensionado pela agenda.
 
@@ -502,7 +502,7 @@ Escalar para SDR humana/Alex quando houver sinal de compra, pedido de reserva/de
 
 | Estágio | Entrada | Campos mínimos |
 |---|---|---|
-| Base represada | Consentimento registrado, sem toque | Origem, data do consentimento, base Lopes/Gioppo |
+| Base de leads não atendidos | Consentimento registrado, sem toque | Origem, data do consentimento, base Lopes/Gioppo |
 | Em reativação | Primeiro toque enviado | Último toque, nº de toques, segmento |
 | Em qualificação | Respondeu | Objetivo, país, orçamento, prazo |
 | Qualificado/fila | Score ≥70 sem vaga | Score detalhado, produto roteado, prioridade |
@@ -529,7 +529,7 @@ Antes de agendar, confirmar:
 - [ ] Confirmei prazo, gatilho e condição prévia.
 - [ ] Identifiquei decisores e participação/compromisso.
 - [ ] Registrei medo, comparação e critério de decisão nas palavras do cliente.
-- [ ] Calculei score por componente e respeitei cortes duros.
+- [ ] Calculei score por componente e respeitei critérios eliminatórios.
 - [ ] Ofereci dois horários reais ou registrei fila/nutrição com data.
 - [ ] Enviei briefing completo e próxima ação com dono e data.
 - [ ] Não prometi preço, disponibilidade, renda, visto, financiamento ou condição não aprovada.

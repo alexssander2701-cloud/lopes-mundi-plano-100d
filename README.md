@@ -5,8 +5,8 @@ Sistema de apresentação web do plano de 100 dias da área comercial da Lopes M
 
 1. **Onde estamos?**
 2. **O que temos?**
-3. **Pra onde vamos?**
-4. **O que faremos pra chegar lá?**
+3. **Para onde vamos?**
+4. **O que faremos para chegar lá?**
 
 > ⚠️ **Conteúdo interno publicado por decisão do Alex Thomé em 11/12/2026**
 > (“Página pública completa, assumo a exposição”). O pacote contém salários do

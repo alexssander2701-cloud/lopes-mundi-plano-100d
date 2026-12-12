@@ -97,7 +97,7 @@ const TL=[
  {t:'D1 · 15/12/2026 — o plano começa',p:'Apresentação do plano, levantamento do ponto de partida e primeiras decisões na fila. Frente A e Frente B andando juntas desde o primeiro dia.'},
  {t:'D30 · 15/01/2027 — setor estruturado',p:'Comercial estruturado, 2 consultores integrados, SDR operando com a IA. PCCS, comissão e reserva definidos.'},
  {t:'D60 · fevereiro/2027 — vendendo com processo',p:'Reativação em ritmo, playbook próprio v1, site/redes corrigidos, indicadores medidos e metas revisadas com dado real.'},
- {t:'D100 · 24/03/2027 — escala e autonomia',p:'Equipe no tamanho dos gatilhos, IA ampliada, PCCS revisado com conversão real e plano do próximo ciclo apresentado.'}
+ {t:'D100 · 24/03/2027 — escala e autonomia',p:'Equipe dimensionada por indicadores de demanda, IA ampliada, PCCS revisado com conversão real e plano do próximo ciclo apresentado.'}
 ];
 const panel=document.getElementById('tl-panel');
 function setTL(n){

@@ -546,7 +546,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 ### 12.3 Execução — MCI e MD (FranklinCovey, 4 Disciplinas da Execução)
 
-**Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade — metodologia FranklinCovey pedida por Alex em 11/12/2026. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
+**Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade, com PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional — metodologia FranklinCovey pedida por Alex em 11/12/2026. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
 
 **Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Tudo abaixo é **proposta para validação de Alex/Oscar**: a operação parte do zero, sem histórico de vendas, então número de meta final se define em reunião — não se inventa.
 
@@ -577,9 +577,13 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 - **Quem atualiza:** a própria equipe, não o coordenador — placar de jogador, não de técnico. Alex confere e cobra o registro.
 - **Onde fica visível:** onde a equipe trabalha todo dia (fixado no canal da equipe e aberto no início da reunião semanal). Critério de qualidade: em 5 segundos, qualquer pessoa sabe se a semana está sendo ganha ou perdida.
 
-#### Disciplina 4 — Cadência de responsabilidade
+#### Disciplina 4 — Cadência de responsabilidade, PAS e PAD
 
-- **Reunião semanal de execução (30 min, equipe):** placar da semana, compromissos assumidos na semana anterior (feito/não feito, sem desculpa longa), compromissos da próxima semana — cada pessoa sai com 1–3 compromissos que movem a sua MD.
+MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem o planejamento operacional** (ações). MD é medida; PAS/PAD é ação — o PAS não duplica as metas numéricas das MDs, lista os compromissos que produzem o número.
+
+- **PAS — Plano de Ação Semanal:** compromisso de ação de cada pessoa na semana, definido para mover as suas MDs rumo à meta do mês (ex.: reativar um lote definido da base, revisar conversas de qualificação, preparar propostas das reuniões agendadas).
+- **PAD — Plano de Ação Diário:** o PAS cascateado para o dia — as ações de hoje, de cada pessoa, que movimentam o placar. Cada ação do PAD deriva de um compromisso do PAS; o registro no HubSpot ao fim do dia alimenta as MDs do placar.
+- **Reunião semanal de execução (30 min, equipe):** placar da semana, prestação de contas do PAS anterior (feito/não feito) e definição do PAS da semana — cada pessoa sai com 1–3 compromissos de ação que movem a sua MD.
 - **Separação de cadências:** a reunião de alinhamento semanal com a diretoria (seção 12.1) é a cadência de **decisão**; esta reunião é a cadência de **execução** da equipe. Ela absorve a "reunião semanal de indicadores" prevista na seção 12.1 — indicador entra pelo placar, não por relatório separado. QA de conversas continua como pauta quinzenal ou anexo.
 - **Regra de ouro:** compromisso assumido é público no placar; não cumpriu, diz na reunião e reprograma com data. Cadência que vira reunião de status morre em um mês.
 
@@ -687,7 +691,7 @@ MD boa passa em dois testes: **preditiva** (se ela anda, a MCI anda depois) e **
 - [ ] 31. **Site e redes — diagnóstico** — "Consulte-nos", formulário sem qualificação, blog parado, canais sem cadência.
 - [ ] 32. **Site e redes — correções** — preço aprovado, formulário qualificador, página de custo total, prova própria, padronização de contatos.
 - [ ] 33. **Governança** — reunião de alinhamento semanal com a diretoria, reunião de indicadores, QA de conversas.
-- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas a definir em reunião), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
+- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas a definir em reunião), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
 - [ ] 34. **Fila de decisão do sócio** — comissão, reserva, países/preços, número/API, HubSpot, SDR supervisora e demais itens.
 - [ ] 35. **Incógnitas do Passo 0** — lista consolidada do que ainda não sabemos, com o impacto de cada uma.
 - [ ] 36. **Riscos e guardrails** — nunca prometer rentabilidade/visto/financiamento; imóvel em Portugal não dá visto; prova da matriz não é prova da franquia.

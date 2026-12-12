@@ -387,3 +387,10 @@ h2.iros-title{margin-bottom:.9rem}
   text-transform:uppercase;color:var(--red-dark)}
 .gloss-group:first-of-type{margin-top:0}
 @media(max-width:860px){.gloss{grid-template-columns:1fr}.gloss>div{grid-template-columns:118px 1fr}}
+
+/* Fontes discretas */
+.src-note{margin-top:.9rem;color:var(--muted);font-size:.82rem;line-height:1.5;max-width:78ch}
+#explain-body .ex-sources{font-size:.92rem;color:var(--muted)}
+#explain-body .ex-sources a{color:var(--red-dark);text-decoration:underline;text-underline-offset:2px}
+#explain-body .ex-src-note{color:var(--muted);font-size:.9rem}
+@media print{.src-note{color:#555}}

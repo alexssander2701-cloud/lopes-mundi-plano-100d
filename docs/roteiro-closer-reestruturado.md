@@ -73,6 +73,8 @@ Referências operacionais da esteira pesquisada em 11/12/2026, sempre validar no
 | Itália | Usado ~8–12%; novo de construtora ~14–17%; luxo pode ser maior | Compromesso, caparra 10–20% | À vista 2–4 meses; financiado 3–5 meses |
 | EUA | Closing costs (custos) ~2–5% do preço | Earnest money (sinal) 1–3% em escrow (custódia) | À vista 10–21 dias; financiado 30–45 dias |
 
+Fontes da tabela (verificadas em 12/12/2026): Portugal — Decreto-Lei n.º 97/2026 (IMT 7,5%) e Autoridade Tributária (Imposto do Selo 0,8%); custo total é cálculo próprio a partir dessas taxas. Itália — Agenzia delle Entrate (registro 9% sobre valor catastale; IVA 10%/22%); custos são cálculo próprio com mediazione e notaio. EUA — IRS (FIRPTA 15%; estate tax com isenção de US$ 60 mil) e faixas de prática de mercado CFPB/Freddie Mac (earnest 1–3%; closing costs 2–5%). Sinal, prazos e financiamento são prática de mercado de guias de 2026, não lei. Detalhes e links em `esteira-compra-imovel-exterior.md`.
+
 EUA só entra como produto apresentado se houver oferta real confirmada **[definir: países/produtos ativos]**. O catálogo visível levantado em 11/12/2026 era Portugal + Itália, sem imóvel nos EUA localizado.
 
 ### 2.4 Materiais e ambiente

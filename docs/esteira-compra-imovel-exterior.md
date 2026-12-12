@@ -246,6 +246,14 @@ Fontes: CIRS art. 72.º; DL 97/2026 art. 45.º-C EBF; guias set–out/2026.
 ### Fontes principais (consultadas 11/12/2026)
 Portal das Finanças/AT (folheto NIF não residentes; representante fiscal; Ofício Circulado 40129/2026); Decreto-Lei n.º 97/2026, de 20/05 (DRE) + Andersen/Araújo Associados 2026; Lei n.º 56/2023 (Golden Visa/mais-valias); Banco de Portugal Recomendação Macroprudencial 1/2026; Código Civil arts. 410.º–442.º, 830.º; CIRS arts. 41.º, 43.º, 72.º; DL 76/2024 (AL) e regulamentos municipais Lisboa/Porto; Santander/Casa Pronta-IRN (custos 2026); guias de mercado 2026 (Southbank, CAFIMO, Conexão Europa Imóveis) para práticas de LTV/sinal/prazos — práticas de mercado, não lei.
 
+**Links das fontes primárias (verificados em 12/12/2026):**
+- Decreto-Lei n.º 97/2026 (IMT 7,5% do não residente): https://diariodarepublica.pt/dr/analise-juridica/outros-tipos/decreto-lei/97-2026-1124493227
+- Autoridade Tributária — folheto "Os meus direitos e deveres na aquisição de um prédio" (IMT e Imposto do Selo 0,8%, verba 1.1): https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Direitos_deveres_imoveis.pdf
+- Código Civil, art. 442.º (sinal — perda/dobro): https://pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=784A0001&nid=784&tabela=lei_velhas&pagina=1&ficha=1&so_miolo=&nversao=1
+- Faixa usual do sinal no CPCV (10–20%, prática de mercado): https://www.abanca.pt/pt/radar/cpcv-o-que-e/
+- Custo total ~8,5–9,5% é cálculo próprio: IMT 7,5% + Imposto do Selo 0,8% = 8,3%, mais escritura/registo e advogado (exemplo de €300.000 no §2.4).
+
+
 ---
 
 # Esteira completa de compra de imóvel na Itália — cliente brasileiro não residente
@@ -476,6 +484,12 @@ Benefício (registro 2% ou IVA 4%) exige, entre outros: imóvel não-luxo (fora 
 - Normas citadas: DPR 131/1986 (registro/prezzo-valore L. 266/2005), DPR 633/1972 art. 10 (IVA), D.Lgs. 231/2007 (antirriciclaggio, limite €5.000), D.Lgs. 122/2005 + 14/2019 (na planta/fideiussione), D.Lgs. 139/2024 + Circular Agenzia 2/E 14/03/2025 (registro do preliminar 0,5%), L. 431/1998 (4+4/3+2), L. 199/2025 (affitti brevi, limite de 2 imóveis em 2026), art. 67 TUIR (plusvalenza 5 anos/26%), art. 63 disp. att. c.c. (condomínio), art. 1755 c.c. (mediazione), art. 1385 c.c. (caparra).
 - Prática de mercado 2026 (faixas, não lei): caparra 10%–20%; mediazione 2%–4% + IVA/parte; honorário notaio €1.500–€3.500 + IVA; mutuo não residente LTV 50%–60% e 8–12 semanas; IMU segunda casa 0,76%–1,06%; cedolare 21%/10%/26%. Levantamentos de escritórios, brokers e portais imobiliários italianos atualizados entre jul e dez/2026 — reconfirmar a cada operação.
 
+**Links das fontes primárias (verificados em 12/12/2026):**
+- Agenzia delle Entrate — impostos e benefícios na compra da casa (registro 9%, IVA 10%/22%, prezzo-valore): https://www.agenziaentrate.gov.it/portale/aree-tematiche/casa/acquisto/imposte-e-agevolazioni
+- Codice civile, art. 1385 (caparra confirmatoria — perda/dobro): https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.progressivo=0&art.idArticolo=1385&art.versione=1&art.codiceRedazionale=042U0262&art.dataPubblicazioneGazzetta=1942-04-04&art.idGruppo=172&art.idSottoArticolo1=10&art.idSottoArticolo=1&art.flagTipoArticolo=2
+- Custos usado ~8–12% / novo ~14–17% são cálculo próprio a partir das alíquotas oficiais, somando mediazione (2–4% + IVA) e notaio nas faixas de mercado de 2026 (§2.5).
+
+
 ---
 
 # Esteira completa de compra de imóvel nos EUA — cliente brasileiro não residente
@@ -704,5 +718,11 @@ Na planta: etapas 4–8 se alongam pelo cronograma da obra; depósitos escalonad
 - Custos Flórida — Tax Foundation 2026 (property tax efetivo ~0,78%); FL OIR out/2026 (seguro médio); Hometap/Insurify 2025–2026 (HOA, flood, custo de propriedade).
 - Management/STR — guias Flórida/Miami/Sarasota nov–dez/2026; DBPR vacation rental.
 - LLC/estate — Miami Inmobiliario (22/11/2026), Deloitte estate/gift jan/2026, Mount Bonnell 2026.
+
+
+**Links das fontes primárias (verificados em 12/12/2026):**
+- IRS — FIRPTA withholding (15% do amount realized): https://www.irs.gov/individuals/international-taxpayers/firpta-withholding
+- Estate tax do não residente: isenção equivalente a US$ 60 mil (crédito unificado de US$ 13 mil, IRC §2102(b)), alíquota máxima de 40% (IRC §2001(c)), declaração no Form 706-NA — IRS, estate tax for nonresidents not citizens.
+- Earnest money 1–3% e closing costs 2–5%: faixas de prática de mercado (CFPB/Freddie Mac e guias de 2026), não regra legal.
 
 *Revisar percentuais, taxas e regras com parceiro local a cada operação; mercado e lei mudam.*

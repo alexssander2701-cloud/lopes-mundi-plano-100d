@@ -15,17 +15,22 @@ Sistema de apresentação web do plano de 100 dias da área comercial da Lopes M
 ## Como apresentar
 
 - Abra `index.html` no navegador (ou a URL do GitHub Pages).
-- **Setas ← →** ou barra de espaço: navegar · **F**: tela cheia ·
+- **Passador de slides, setas ← →, PageUp/PageDown, espaço ou clique**:
+  avançar e voltar, com zoom entre quadros e blocos (estilo Prezi).
+  Shift+clique ou botão direito volta. **O**: mapa geral · **F**: tela cheia ·
   **M**: menu de capítulos · **P**: imprimir / salvar em PDF.
-- A barra superior navega por capítulo; a linha do tempo (capítulo 3) é clicável.
+- Depois da capa e antes de cada bloco principal, o passador abre o mapa
+  (geral ou do capítulo) e em seguida dá zoom no quadro. No mapa, clicar
+  num quadro vai direto a ele. Nada depende de passar o mouse: painéis
+  clicáveis são opcionais e o passador nunca fica preso neles.
 - Funciona em projetor e celular, sem internet e sem build — HTML/CSS/JS puro.
 
 ## Estrutura
 
 ```
-index.html          apresentação (29 slides: capa, 4 capítulos, fechamento, apêndice)
+index.html          apresentação (42 slides: capa, 4 capítulos, fechamento, apêndice)
 assets/style.css    identidade visual
-assets/app.js       navegação, capítulos, linha do tempo
+assets/app.js       navegação com zoom/mapa (Prezi), capítulos, linha do tempo
 docs/               todos os documentos de trabalho (.md)
 ```
 

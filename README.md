@@ -28,7 +28,7 @@ Sistema de apresentação web do plano de 100 dias da área comercial da Lopes M
 ## Estrutura
 
 ```
-index.html          apresentação (42 slides: capa, 4 capítulos, fechamento, apêndice)
+index.html          apresentação (44 slides: capa, 4 capítulos, fechamento, apêndice)
 assets/style.css    identidade visual
 assets/app.js       navegação com zoom/mapa (Prezi), capítulos, linha do tempo
 docs/               todos os documentos de trabalho (.md)
@@ -44,6 +44,8 @@ docs/               todos os documentos de trabalho (.md)
 | `roteiro-sdr-reestruturado.md` | Script (roteiro) do SDR (qualificador) — qualificação: perfil × perfil de compra |
 | `roteiro-closer-reestruturado.md` | Script do consultor/closer |
 | `plano-cargos-carreira-salarios.md` | PCCS: cargos, carreira, salários, job descriptions (cargos) |
+| `planos-carreira-consultor-sdr-lopes.md` | Resumo e premissas dos planos de carreira do consultor e do SDR |
+| `planos-carreira/*.pptx` | Planos de carreira editáveis do consultor e do SDR |
 | `playbook-objecoes.md` | 45 objeções por momento da jornada |
 | `esteira-compra-imovel-exterior.md` | Como compro/pago/escrituro/acesso — Portugal, Itália, EUA |
 | `atendimento-whatsapp-icp-fluxo.md` | ICP, fluxo, score (pontuação) e especificação do agente de WhatsApp |

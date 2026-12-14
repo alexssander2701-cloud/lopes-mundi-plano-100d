@@ -85,6 +85,8 @@ Plano da Gioppo & Conti: meta por consultor R$ 80 mil (L0) → R$ 500 mil (L4), 
 
 ---
 
+Planos editáveis em apresentação: `planos-carreira/Plano-de-Carreira-Consultor-Lopes-Mundi.pptx` e `planos-carreira/Plano-de-Carreira-SDR-Lopes-Mundi.pptx`; resumo em `planos-carreira-consultor-sdr-lopes.md`.
+
 ## 3. Trilha de especialistas — Consultor e SDR (Júnior / Pleno / Sênior)
 
 Princípios do PCCS:

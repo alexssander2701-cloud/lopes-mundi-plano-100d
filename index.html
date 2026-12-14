@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lopes Mundi — Plano de 100 Dias</title>
 <meta name="description" content="Plano de 100 dias da área comercial da Lopes Mundi: onde estamos, o que temos, para onde vamos e o que faremos para chegar lá.">
-<link rel="stylesheet" href="assets/style.css?v=20261214-1415">
+<link rel="stylesheet" href="assets/style.css?v=20261214-1420">
 </head>
 <body>
 <div id="progress"></div>
@@ -288,7 +288,7 @@
     <li>Ficha de reserva definida</li>
     <li>Scripts implantados, equipe treinada</li>
     <li>HubSpot com dicionário aplicado</li>
-    <li>Triagem da carteira aprovada: contato em lote para separar interesse real, interesse futuro e saídas; CRM enxuto só com oportunidades reais</li>
+    <li data-explain="triagem-carteira"><strong>Triagem da carteira aprovada:</strong> contato em lote para separar interesse real, interesse futuro e saídas; CRM enxuto só com oportunidades reais <span class="copy-open">Ver copy ›</span></li>
     <li>API oficial do WhatsApp contratada/migrada + agente em piloto (50–100 leads)</li>
     <li>Preços aprovados e catálogo limpo</li>
     <li>2 consultores integrados, SDR operando</li>
@@ -685,6 +685,54 @@
 <p class="ex-alert">Nunca prometemos rentabilidade, valorização, visto ou financiamento. E nunca vendemos imóvel como “pode Airbnb” sem checar endereço e condomínio por escrito.</p>
 </article>
 
+<article class="explain-src" id="ex-triagem-carteira" data-kicker="" data-title="Copy da triagem da carteira">
+<p class="ex-lead">Contato em lote para separar interesse real, interesse futuro e saídas. O CRM termina enxuto, só com oportunidades reais, próximo passo e data.</p>
+
+<h4>WhatsApp</h4>
+<div class="copy-block">
+<p>Olá, {{nome}}. Aqui é da Lopes Mundi. Você demonstrou interesse em imóveis no exterior{{contexto}} e estamos atualizando nossa carteira para falar somente com quem ainda quer receber oportunidades.</p>
+<p>Para não ocupar seu tempo: hoje, qual opção combina com você?</p>
+<p><strong>1</strong> — Quero avaliar agora<br>
+<strong>2</strong> — Tenho interesse, mas para depois<br>
+<strong>3</strong> — Não tenho mais interesse</p>
+<p>Responda com o número. Se preferir não receber mais mensagens, responda <strong>SAIR</strong>.</p>
+</div>
+<p class="copy-note">O contexto só entra quando país ou empreendimento estiverem confirmados no HubSpot. Sem contexto confiável, a variável é retirada.</p>
+
+<h4>Respostas por escolha</h4>
+<dl>
+<dt>1 — Quero avaliar agora</dt>
+<dd>Perfeito. Para direcionar você ao consultor certo, qual país está no seu radar hoje: Portugal, Itália, Estados Unidos ou ainda está comparando?</dd>
+<dt>2 — Interesse para depois</dt>
+<dd>Entendido. Em qual horizonte faz sentido retomarmos: até 3 meses, de 3 a 6 meses ou depois de 6 meses?</dd>
+<dt>3 — Não tenho mais interesse</dt>
+<dd>Obrigado por responder. Vou encerrar seu cadastro na carteira ativa e você não receberá novas abordagens sobre imóveis no exterior.</dd>
+<dt>SAIR</dt>
+<dd>Entendido. Seu contato foi removido das nossas abordagens.</dd>
+</dl>
+
+<h4>E-mail</h4>
+<p><strong>Assunto:</strong> Ainda faz sentido falarmos de imóvel no exterior?<br>
+<strong>Pré-cabeçalho:</strong> Uma resposta rápida evita mensagens fora do seu momento.</p>
+<div class="copy-block">
+<p>Olá, {{nome}}.</p>
+<p>Você demonstrou interesse em imóveis no exterior{{contexto}} e estamos atualizando a carteira da Lopes Mundi para falar somente com quem ainda quer receber oportunidades.</p>
+<p>Qual opção combina com você hoje?</p>
+<p><strong>[Quero avaliar agora]</strong><br>
+<strong>[Tenho interesse, mas para depois]</strong><br>
+<strong>[Não tenho mais interesse]</strong></p>
+<p>Se nenhuma opção fizer sentido, você pode [descadastrar seu e-mail] e não receber novas mensagens.</p>
+<p>Lopes Mundi<br>Imóveis no exterior para brasileiros</p>
+</div>
+
+<h4>Lembrete único</h4>
+<p><strong>WhatsApp:</strong> {{nome}}, só confirmando para não insistirmos fora do seu momento: você quer avaliar imóvel no exterior agora, prefere deixar para depois ou não tem mais interesse? Responda <strong>1</strong>, <strong>2</strong> ou <strong>3</strong>. Para sair, responda <strong>SAIR</strong>.</p>
+<p><strong>E-mail — assunto:</strong> Prefere agora, depois ou encerrar?</p>
+<div class="copy-block">
+<p>{{nome}}, estamos fechando a atualização da carteira da Lopes Mundi. Se imóvel no exterior ainda estiver nos seus planos, responda <strong>agora</strong> ou <strong>depois</strong>. Se não estiver, responda <strong>encerrar</strong> — ou use o link de descadastro abaixo. Sem resposta, retiraremos seu contato da carteira ativa ao fim desta triagem.</p>
+</div>
+</article>
+
 <article class="explain-src" id="ex-carteira-sem-proximo-passo" data-kicker="" data-title="Carteira sem próximo passo">
 <p class="ex-lead">A carteira Lopes Mundi exportada do HubSpot em 14/12/2026 traz 475 negócios: 294 abertos (61,9%) e 181 perdidos (38,1%), sem nenhum ganho na exportação.</p>
 <ul>
@@ -1056,6 +1104,6 @@
   <span id="counter"></span>
   <button id="btn-next">Próximo →</button>
 </footer>
-<script src="assets/app.js?v=20261214-1415"></script>
+<script src="assets/app.js?v=20261214-1420"></script>
 </body>
 </html>

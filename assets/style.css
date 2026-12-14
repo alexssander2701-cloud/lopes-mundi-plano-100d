@@ -648,3 +648,19 @@ body.is-map #deck .slide.map-current{box-shadow:0 22px 65px rgba(20,20,20,.24),0
   .module-card{box-shadow:none;break-inside:avoid}
   .module-card::after{content:none}
 }
+
+/* triagem da carteira: item clicável abre a copy */
+.checks li.explainable{cursor:pointer;border-radius:12px;padding-right:1rem;
+  transition:background .18s ease,box-shadow .18s ease}
+.checks li.explainable:hover{background:var(--tint-rose);box-shadow:none}
+.copy-open{display:inline-block;margin-left:.45rem;padding:.14rem .55rem;border:1.5px solid var(--red);
+  border-radius:999px;color:var(--red);background:#fff;font-size:.72rem;font-weight:800;
+  letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;vertical-align:middle}
+.copy-block{border:1px solid #eadede;border-left:6px solid var(--red);border-radius:14px;
+  background:#fffafa;padding:1rem 1.15rem;margin:.7rem 0 1rem}
+.copy-block p{margin:.55rem 0}
+.copy-block p:first-child{margin-top:0}
+.copy-block p:last-child{margin-bottom:0}
+.copy-note{color:var(--muted);font-size:.94rem}
+@media(prefers-reduced-motion:reduce){.checks li.explainable{transition:none}}
+@media print{.copy-open{display:none}}

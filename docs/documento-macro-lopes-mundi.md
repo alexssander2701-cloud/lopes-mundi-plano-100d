@@ -548,15 +548,17 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 **Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade, com PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional — metodologia FranklinCovey pedida por Alex em 11/12/2026. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
 
-**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Tudo abaixo é **proposta para validação de Alex/Oscar**: a operação parte do zero, sem histórico de vendas, então número de meta final se define em reunião — não se inventa.
+**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. A meta de vendas abaixo é **proporcional aos parâmetros do plano de carreira do coordenador** (decisão de Alex em 14/12/2026): nível de rampagem de R$ 80 mil/consultor/mês; a régua cheia do plano (R$ 800 mil/mês) pressupõe 10 consultores e **não é meta dos 100 dias**. Com a estrutura inicial de 2 consultores, a régua proporcional é R$ 160 mil/mês, com ramp-up de 30% no D60 e 60% no D100. “Faturamento efetivado” segue a definição do plano, a confirmar em reunião; sem conversão para número de vendas enquanto ticket e comissão não estiverem definidos.
 
 #### Disciplina 1 — MCI por fase (de X para Y até quando)
 
 | Fase | MCI proposta |
 |---|---|
 | D30 · 15/01/2027 | De estrutura inexistente para **setor comercial estruturado e SDR operando** com a IA (2 consultores integrados, PCCS/comissão/reserva definidos, piloto do agente rodando) |
-| D60 · fevereiro/2027 | De piloto para **reuniões qualificadas toda semana em ritmo estável** — meta de reuniões/semana `[definir em reunião]` |
-| D100 · 24/03/2027 | De **0 vendas** para **`[definir em reunião]` vendas fechadas**, com operação medida |
+| D60 · fevereiro/2027 | De piloto para **reuniões qualificadas toda semana em ritmo estável** e **R$ 48 mil de faturamento efetivado no período** (rampa de 30% da régua proporcional de R$ 160 mil/mês) |
+| D100 · 24/03/2027 | De **0** para **~R$ 170 mil acumulados de faturamento efetivado**, saindo a **R$ 96 mil/mês** (60% da régua proporcional), com operação medida — sem atingir a régua cheia do plano nos 100 dias |
+
+Conta da rampa: D60 = 30% × R$ 160 mil = R$ 48 mil no período; D61–D100 = ritmo de 60% × R$ 160 mil = R$ 96 mil/mês (~R$ 122 mil em 39 dias); acumulado ≈ R$ 170 mil. Por consultor, ~R$ 85 mil acumulados no período. A rampa completa (100% da régua proporcional) e os níveis seguintes do plano são do próximo ciclo.
 
 Regra: uma MCI por fase. O que não é MCI é rotina importante, mas não compete pelo foco da semana. A MCI da fase seguinte só vira foco quando a anterior fecha.
 
@@ -691,7 +693,7 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 - [ ] 31. **Site e redes — diagnóstico** — "Consulte-nos", formulário sem qualificação, blog parado, canais sem cadência.
 - [ ] 32. **Site e redes — correções** — preço aprovado, formulário qualificador, página de custo total, prova própria, padronização de contatos.
 - [ ] 33. **Governança** — reunião de alinhamento semanal com a diretoria, reunião de indicadores, QA de conversas.
-- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas a definir em reunião), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
+- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas proporcional ao plano de carreira do coordenador, em rampa: R$ 48 mil no D60 e ~R$ 170 mil acumulados no D100, saindo a R$ 96 mil/mês), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
 - [ ] 34. **Fila de decisão do sócio** — comissão, reserva, países/preços, número/API, HubSpot, SDR supervisora e demais itens.
 - [ ] 35. **Incógnitas do Passo 0** — lista consolidada do que ainda não sabemos, com o impacto de cada uma.
 - [ ] 36. **Riscos e guardrails** — nunca prometer rentabilidade/visto/financiamento; imóvel em Portugal não dá visto; prova da matriz não é prova da franquia.

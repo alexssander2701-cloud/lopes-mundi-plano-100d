@@ -8,7 +8,7 @@
 - Número sem fonte não entra. Premissa aparece rotulada como premissa; incógnita aparece como incógnita.
 - Nunca prometer rentabilidade, valorização, visto/residência ou financiamento garantido. Imóvel em Portugal **não dá visto** (Golden Visa imobiliário acabou em outubro/2023).
 - Não transferir números da matriz LPS Brasil (90 anos, B3, VGV do grupo) como se fossem da Lopes Mundi. A rede é respaldo; a prova da franquia ainda está em construção.
-- Ticket de referência de € 175 mil ≈ R$ 1,09 milhão (câmbio ~R$ 6,20/€ em 09/12/2026) é **premissa declarada** — confirmado por Alex em 11/12/2026 que não houve vendas: a operação é do zero, sem histórico nem ticket médio real. Metas e breakeven (equilíbrio) partem dessa premissa; a primeira venda é marco da operação e primeira calibragem real.
+- Ticket de planejamento de **€ 110 mil por venda** (≈ R$ 681 mil a R$ 6,1919/€, PTAX de venda de 11/12/2026), calculado do catálogo público e de mix de vendas equilibrado entre Portugal e Itália. Não é ticket médio realizado: a operação parte sem histórico de vendas e a primeira venda calibra a régua.
 - Preço em reais sempre com o câmbio do dia. Nunca usar câmbio fixo antigo (R$ 6,44/€) em material para cliente.
 
 **Fontes deste documento** (todas de dezembro/2026, na pasta do plano): manual de identidade da marca (usado só como especificação visual do anexo — não é conteúdo deste documento); anotações da reunião com Oscar Conti (11/12); análise crítica dos playbooks/roteiros/institucional; plano de cargos, carreira e salários; playbook de objeções (45 objeções); esteira completa de compra por país; desenho do atendimento no WhatsApp (ICP, fluxo, score); desenho do funil com IA; checklist do dia 1 e ficha de apropriação do Passo 0; estudo comercial de 09/12. Documentos originais da empresa: playbook de treinamento SDR (37 pp.), playbook de treinamento consultores (22 pp., set/2026), institucional (12 pp.), roteiro SDR e roteiro closer (HTML interativos).
@@ -81,7 +81,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 **Fases:**
 - **Fase 1 — Fundação (15/12/2026 a 15/01/2027):** mapear estrutura e diagnóstico do comercial (indicadores, equipe); decidir modelo; dicionário do funil; script de reativação com LGPD e piloto do atendimento; playbook v1; plano de cargos/carreira/salários; diagnóstico de site e redes; pesquisa do mercado europeu e mapa de regiões como base do discurso; vídeos do Oscar virando insumo de processo/pitch `[acesso ao material pendente]`.
-- **Fase 2 — Operação com cobrança (16/01 a 12/02/2027):** funil rodando com base + prospecção, reunião semanal de indicadores, ajuste de roteiros e cadências com dado real, consultores operando para a meta do primeiro mês de vendas: R$ 800.000 de faturamento efetivado da equipe.
+- **Fase 2 — Operação com cobrança (16/01 a 12/02/2027):** funil rodando com base + prospecção, reunião semanal de indicadores, ajuste de roteiros e cadências com dado real, consultores operando para a meta do primeiro mês de vendas: 2 vendas da equipe, 1 por consultor, com € 220 mil de VGV contratado planejado.
 - **Fase 3 — Escala (13/02 a 24/03/2027):** prospecção ativa em volume, meta de equipe subindo de faixa, próximo closer só pelo gatilho (agenda cheia + pipeline acima da capacidade de um), base Gioppo & Conti em ritmo se a Lopes estiver estável.
 
 **Tensão que precisa ser gerenciada:** o desenho original do funil era por estágios com gatilhos, sem data fixa; o plano de 100 dias impõe datas. A reconciliação: **data é marco de entrega e cobrança; gatilho é critério de contratação e escala**. Contratar por calendário, sem agenda cheia, queima caixa. Entregar estrutura sem data, sem cobrança, vira projeto infinito.
@@ -451,7 +451,7 @@ Regras: override sempre da parte da casa, nunca do split do consultor; máximo d
 
 ### 9.6 ⚠️ Alerta: as metas do plano do coordenador não fecham com o ticket
 
-O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por consultor de R$ 80 mil → R$ 500 mil, meta de equipe 10x (implica 10 consultores), fixo PJ de R$ 7.500 → R$ 13.000, variável de 0,20% → 0,35% sobre o faturamento efetivado da equipe, ciclo de 4 meses com meta batida em 3 de 4. O problema: **em nenhuma leitura essas metas reconciliam com o ticket de referência de R$ 1,09 mi**. Se a meta é VGV mensal, uma única venda paga ~13 meses da meta L0 por consultor (meta trivial). Se é comissão da casa, (cenário de estudo: a 4–5% de comissão) o L4 exigiria ~9–11 vendas/mês por consultor (meta impossível). É provável que o plano tenha sido desenhado para outro ticket — cidadania, por exemplo. A meta de equipe do nível inicial é de R$ 800.000/mês. A definição operacional de "faturamento efetivado" — VGV assinado, comissão recebida ou escritura — é decisão da diretoria. Sem histórico de vendas, a primeira venda estabelece a primeira régua real.
+O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por consultor de R$ 80 mil → R$ 500 mil, meta de equipe 10x (implica 10 consultores), fixo PJ de R$ 7.500 → R$ 13.000, variável de 0,20% → 0,35% sobre o faturamento efetivado da equipe, ciclo de 4 meses com meta batida em 3 de 4. O problema: **em nenhuma leitura essas metas reconciliam com o ticket de referência de R$ 1,09 mi**. Se a meta é VGV mensal, uma única venda paga ~13 meses da meta L0 por consultor (meta trivial). Se é comissão da casa, (cenário de estudo: a 4–5% de comissão) o L4 exigiria ~9–11 vendas/mês por consultor (meta impossível). É provável que o plano tenha sido desenhado para outro ticket — cidadania, por exemplo. Esses parâmetros pertencem à operação Gioppo & Conti e não definem a meta comercial da Lopes Mundi, dimensionada por vendas, ticket de planejamento e capacidade dos 2 consultores. A definição operacional de "faturamento efetivado" para a remuneração do coordenador — VGV assinado, comissão recebida ou escritura — permanece decisão da diretoria. Sem histórico de vendas, a primeira venda estabelece a primeira régua real.
 
 `[IMERSÃO OSCAR — acrescentar aqui: comissão real por país, definição em reunião dos percentuais de split/bônus/override (hoje entre parênteses), esclarecimento das metas do coordenador sem histórico de vendas para calibrar, capital de giro para o custo fixo]`
 
@@ -548,16 +548,29 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 **Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade, com PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
 
-**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Metas de vendas: **R$ 800.000 no primeiro mês** e **R$ 1.600.000 acumulados até o D100**, saindo a **R$ 800.000/mês**.
+**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Metas de vendas: **2 vendas no primeiro mês** e **5 vendas acumuladas até o D100**, com € 550 mil de VGV contratado planejado.
 
 #### Disciplina 1 — MCI por fase (de X para Y até quando)
 
 | Fase | MCI proposta |
 |---|---|
-| D30 · 15/01/2027 | De estrutura inexistente para **setor comercial estruturado e SDR operando** com a IA (2 consultores integrados, PCCS/comissão/reserva definidos, piloto do agente rodando) |
-| D60 · fevereiro/2027 | De piloto para **reuniões qualificadas toda semana em ritmo estável** e **R$ 800.000 de faturamento efetivado no primeiro mês de vendas** (D31–D60) |
-| D100 · 24/03/2027 | De **0** para **R$ 1.600.000 acumulados de faturamento efetivado** nos dois meses de vendas, saindo a **R$ 800.000/mês**, com operação medida |
+| D30 · 15/01/2027 | De estrutura inexistente para **setor comercial estruturado e SDR operando** com a IA; 2 consultores integrados e **pipeline qualificado de € 330 mil** |
+| D60 · fevereiro/2027 | De piloto para **reuniões qualificadas toda semana em ritmo estável** e **2 vendas da equipe** no primeiro mês de vendas, 1 por consultor, com **€ 220 mil de VGV contratado planejado** |
+| D100 · 24/03/2027 | De **0** para **5 vendas acumuladas** e **€ 550 mil de VGV contratado planejado**, com ritmo de saída de **2 a 3 vendas/mês** e operação medida |
 
+
+#### Plano de metas de vendas da Lopes Mundi
+
+| Marco | Equipe (2 consultores) | Por consultor | VGV contratado planejado |
+|---|---:|---:|---:|
+| D30 · 15/01/2027 | Pipeline qualificado de € 330 mil | € 165 mil em pipeline | — |
+| D60 · fevereiro/2027 | 2 vendas no primeiro mês | 1 venda | € 220 mil no período |
+| D61–D100 | 3 vendas adicionais | 1,5 venda em média | € 330 mil no período |
+| D100 · 24/03/2027 | 5 vendas acumuladas | 2,5 vendas em média | € 550 mil acumulados |
+
+Ticket de planejamento: **€ 110 mil por venda**. Leitura do catálogo público em 14/12/2026: 13 preços públicos localizados somam € 1,507 milhão, com média de € 115,9 mil e mediana de € 55 mil; a média é puxada pelo imóvel de € 770 mil em Lisboa e não representa o mix esperado. Na Itália, 11 preços públicos vão de € 27 mil a € 74 mil, com média de € 51,1 mil e mediana de € 52 mil. Em Portugal, só 2 preços estão públicos — € 175 mil no produto de entrada em destaque e € 770 mil em Lisboa — enquanto os demais imóveis aparecem como “Consulte-nos”. Para planejar, o ticket usa mix equilibrado de vendas: 50% Portugal no patamar público de entrada (€ 175 mil) e 50% Itália na média pública (€ 51,1 mil), resultado de € 113,0 mil, arredondado para baixo para **€ 110 mil**. A meta principal é em **número de vendas**; o VGV é consequência do mix. VGV contratado é o valor dos imóveis vendidos, não comissão nem receita da casa.
+
+Capacidade do funil: com 24 reuniões realizadas no primeiro mês, 40% virando proposta e 30% das propostas fechando, o funil indica 2,9 vendas esperadas; a meta de 2 vendas fica abaixo dessa capacidade teórica. Entre D61 e D100, 32 reuniões no mesmo padrão indicam 3,8 vendas esperadas; a meta de 3 vendas adicionais preserva folga para ramp-up, ciclo de decisão e mix de países.
 
 Regra: uma MCI por fase. O que não é MCI é rotina importante, mas não compete pelo foco da semana. A MCI da fase seguinte só vira foco quando a anterior fecha.
 
@@ -692,7 +705,7 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 - [ ] 31. **Site e redes — diagnóstico** — "Consulte-nos", formulário sem qualificação, blog parado, canais sem cadência.
 - [ ] 32. **Site e redes — correções** — preço aprovado, formulário qualificador, página de custo total, prova própria, padronização de contatos.
 - [ ] 33. **Governança** — reunião de alinhamento semanal com a diretoria, reunião de indicadores, QA de conversas.
-- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas: R$ 800.000 no primeiro mês até o D60 e R$ 1.600.000 acumulados até o D100, saindo a R$ 800.000/mês), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
+- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas: 2 vendas até o D60 e 5 vendas acumuladas até o D100, com € 550 mil de VGV contratado planejado), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
 - [ ] 34. **Fila de decisão do sócio** — comissão, reserva, países/preços, número/API, HubSpot, SDR supervisora e demais itens.
 - [ ] 35. **Incógnitas do Passo 0** — lista consolidada do que ainda não sabemos, com o impacto de cada uma.
 - [ ] 36. **Riscos e guardrails** — nunca prometer rentabilidade/visto/financiamento; imóvel em Portugal não dá visto; prova da matriz não é prova da franquia.

@@ -77,7 +77,7 @@ Ciclo alto padrão é longo: **meta mensal de VGV por consultor é estatisticame
 
 ## 2. Alerta de coerência: as metas do plano do coordenador
 
-Plano vigente (Gioppo & Conti): meta por consultor R$ 80 mil (L0) → R$ 500 mil (L4), equipe = 10x, ciclo de 4 meses. Ticket de referência (não confirmado): €175 mil ≈ R$ 1,09 mi.
+Plano da Gioppo & Conti: meta por consultor R$ 80 mil (L0) → R$ 500 mil (L4), equipe = 10x, ciclo de 4 meses. Esses parâmetros não são a régua da Lopes Mundi. Ticket de planejamento Lopes Mundi: € 110 mil por venda, calculado do catálogo público e de mix equilibrado Portugal–Itália.
 
 - **Se a meta for VGV mensal:** L0 = 0,07 venda/mês e L4 = 0,46 venda/mês. Uma única venda paga ~13 meses de meta L0. Meta sem sentido como régua de consultor.
 - **Se a meta for faturamento (comissão da casa) mensal:** (cenário de estudo, comissão da casa ainda não definida: a 4% de comissão, L0 exige VGV de R$ 2,0 mi/consultor/mês — ~1,8 venda — e L4 exige R$ 12,5 mi — ~11,5 vendas/mês/consultor; a 5%: L0 = 1,5 venda/mês e L4 = 9,2 vendas/mês) — inviável em alto padrão internacional em qualquer dos cenários.
@@ -128,13 +128,13 @@ Resultado esperado do funil: reuniões realizadas × 40% (→proposta) × 30% (�
 | Reunião → proposta | ≥ 35% | ≥ 40% | ≥ 45% |
 | Proposta → fechamento | ≥ 25% | ≥ 30% | ≥ 35% |
 | **Vendas/ciclo (4 meses)** | **2** | **4** | **8** |
-| VGV/ciclo no ticket de referência | ~R$ 2,2 mi | ~R$ 4,4 mi | ~R$ 8,7 mi |
+| VGV/ciclo no ticket de planejamento de € 110 mil | € 220 mil | € 440 mil | € 880 mil |
 | Pipeline ativo (cobertura) | ≥ 3x a meta do ciclo | ≥ 3x | ≥ 3x |
 | Higiene de CRM (etapas, motivo de perda, próximo passo) | ≥ 95% | ≥ 95% | ≥ 95% |
 | Tempo de resposta a lead quente repassado | ≤ 1h útil | ≤ 1h útil | ≤ 30 min |
 | Mentoria e padrão | — | apoia Júnior em reunião quando pedido | mentora Júnior/Pleno; referência de esteira e objeções |
 
-Mapeamento com o plano do coordenador: Júnior≈L0/L1, Pleno≈L1/L2, Sênior≈L3/L4 em **exigência**, mas os valores de faturamento por consultor (R$ 80 mil→500 mil) só fecham quando a comissão real e o ticket real forem conhecidos (seção 2). Até lá, a régua oficial do consultor é **vendas/ciclo + gates de conversão**; a régua do coordenador continua a do plano dele.
+A régua oficial do consultor Lopes Mundi é **vendas/ciclo + gates de conversão**. Nos primeiros 100 dias, com 2 consultores: D60 com 2 vendas da equipe (1 por consultor) e D100 com 5 vendas acumuladas (2,5 por consultor em média), equivalentes a € 550 mil de VGV contratado planejado no ticket de € 110 mil.
 
 #### Critérios objetivos de subida de nível
 

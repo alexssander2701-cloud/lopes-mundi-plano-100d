@@ -32,7 +32,7 @@
 - Regra de comissão por país concluída e conta aberta no script
 - Ficha de reserva definida (valor, prazo, reembolso)
 - Scripts SDR/Closer implantados e equipe treinada
-- Dicionário do HubSpot aplicado (estágios, campos, SLAs) e base higienizada com consentimento
+- Dicionário do HubSpot aplicado (estágios, campos, SLAs) e carteira classificada por status, com perdidos aproveitáveis resgatados, abertos na esteira e consentimento
 - API oficial do WhatsApp contratada/migrada (dono e prazo definidos; hoje só número comercial, sem API) e, na sequência, agente especificado/configurado com piloto rodando (50–100 leads) — o piloto depende da API
 - Preços "Consulte-nos" aprovados com dono e validade; catálogo limpo
 - Diagnóstico de site/redes concluído e correções priorizadas

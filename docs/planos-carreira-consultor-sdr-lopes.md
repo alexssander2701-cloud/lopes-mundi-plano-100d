@@ -12,7 +12,7 @@ Estrutura adaptada dos modelos apresentados: mentalidade, diário de bordo/capac
 
 - Estrutura inicial: 1 SDR + 2 consultores.
 - Ticket de planejamento: **€ 110 mil por venda**, calculado do catálogo público e de mix equilibrado Portugal–Itália.
-- Metas: D30 pipeline qualificado de **€ 330 mil**; D60 **2 vendas / € 220 mil** de VGV contratado planejado; D100 **5 vendas acumuladas / € 550 mil**.
+- Metas: D30 pipeline qualificado de **€ 330 mil**; D60 **2 vendas / € 220 mil** de VGV contratado planejado; D100 **4 vendas acumuladas / € 440 mil**.
 - Ciclo de avaliação de senioridade: **4 meses**.
 - Comissão do consultor e bônus do SDR: percentuais entre parênteses, **(definir em reunião)**.
 - Cenários de ganho: ticket de € 110 mil ≈ R$ 681 mil e comissão da casa de 4%, apenas como estudo.
@@ -23,7 +23,7 @@ Estrutura adaptada dos modelos apresentados: mentalidade, diário de bordo/capac
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Júnior | 6–8 | ≥ 65% | ≥ 35% | ≥ 25% | 2 | € 220 mil | R$ 3.500 |
 | Pleno | 10–12 | ≥ 70% | ≥ 40% | ≥ 30% | 4 | € 440 mil | R$ 4.000 |
-| Sênior | 16–20 | ≥ 75% | ≥ 45% | ≥ 35% | 8 | € 880 mil | R$ 5.000 |
+| Sênior | 16–20 | ≥ 75% | ≥ 45% | ≥ 35% | 8 | € 880 mil | R$ 4.500 |
 
 Comissão por percentual da comissão líquida da casa (split), paga quando a casa recebe. Cenário de estudo: splits de 25% / 30% / 40%, equivalentes a R$ 6.811 / R$ 8.173 / R$ 10.898 por venda nas premissas acima.
 

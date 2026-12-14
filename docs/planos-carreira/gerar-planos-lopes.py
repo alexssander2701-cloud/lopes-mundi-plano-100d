@@ -84,14 +84,14 @@ def consultor():
     s=blank(prs); header(s,'DIÁRIO DE BORDO','Capacidade com qualidade','A agenda protege reunião, proposta, acompanhamento e CRM. Volume sem preparo não vira venda internacional.',2)
     rows=[['Horário','Rotina'],['9h','Retornos, negociações prioritárias e confirmação de agenda'],['9h45','Daily comercial'],['10h–12h','Reuniões e propostas'],['14h','Acompanhamento de propostas e documentos'],['15h–17h','Reuniões e propostas'],['18h','CRM, próximos passos e esteira']]
     table(s,.62,2.15,7.0,rows,[1.45,5.55],.58,14)
-    for i,(v,l) in enumerate([('2','consultores na estrutura inicial'),('10–12','reuniões realizadas/mês · Pleno'),('40%','reunião → proposta · Pleno'),('30%','proposta → fechamento · Pleno')]):
+    for i,(v,l) in enumerate([('2','consultores na estrutura inicial'),('10–12','reuniões realizadas/mês · II'),('40%','reunião → proposta · Pleno'),('30%','proposta → fechamento · Pleno')]):
         x=8.0+(i%2)*2.42; y=2.15+(i//2)*1.55; shape(s,x,y,2.25,1.32,INK); text(s,x+.2,y+.14,1.85,.5,v,28,True,WHITE,SERIF); text(s,x+.2,y+.72,1.85,.45,l,11.5,False,WHITE,leading=1.05)
     note(s,'Capacidade de referência: 24 reuniões realizadas/mês para a equipe de 2 consultores Pleno.',6.15)
     s=blank(prs); header(s,'SENIORIDADE','Plano de carreira do consultor','Ticket de planejamento: € 110 mil por venda. A régua principal é venda por ciclo; VGV é consequência do mix Portugal–Itália.',3)
     rows=[['Nível','Reuniões/mês','Comparec.','Reunião → proposta','Proposta → fecha','Vendas/ciclo','VGV/ciclo','Fixo PJ'],
     ['Júnior','6–8','≥ 65%','≥ 35%','≥ 25%','2','€ 220 mil','R$ 3.500'],
     ['Pleno','10–12','≥ 70%','≥ 40%','≥ 30%','4','€ 440 mil','R$ 4.000'],
-    ['Sênior','16–20','≥ 75%','≥ 45%','≥ 35%','8','€ 880 mil','R$ 5.000']]
+    ['Sênior','16–20','≥ 75%','≥ 45%','≥ 35%','8','€ 880 mil','R$ 4.500']]
     table(s,.62,2.25,12.1,rows,[1.35,1.55,1.75,1.85,1.7,1.35,1.35,1.2],.72,14)
     note(s,'Comissão: percentual da comissão líquida da casa (split), por nível — (definir em reunião). Ciclo de avaliação: 4 meses.',5.75)
     s=blank(prs); header(s,'EVOLUÇÃO','Critérios para subir de nível','Resultado e qualidade caminham juntos. Uma venda isolada não promove.',4)
@@ -104,15 +104,15 @@ def consultor():
     rows=[['Marco','Equipe (2 consultores)','Por consultor','VGV planejado'],
     ['D30 · 15/01/2027','Pipeline qualificado','€ 165 mil em pipeline','€ 330 mil em pipeline'],
     ['D60 · fev/2027','2 vendas','1 venda','€ 220 mil contratado'],
-    ['D61–D100','+ 3 vendas','1,5 venda em média','€ 330 mil contratado'],
-    ['D100 · 24/03/2027','5 vendas acumuladas','2,5 vendas em média','€ 550 mil contratado']]
+    ['D61–D100','+ 2 vendas','1 venda em média','€ 220 mil contratado'],
+    ['D100 · 24/03/2027','4 vendas acumuladas','2 vendas em média','€ 440 mil contratado']]
     table(s,.62,2.2,12.1,rows,[2.5,3.6,3.0,3.0],.68,15)
-    note(s,'Ritmo de saída no D100: 2 a 3 vendas/mês da equipe. VGV contratado não é comissão nem receita da casa.',6.0)
+    note(s,'Ritmo de saída no D100: 2 vendas/mês da equipe. VGV contratado não é comissão nem receita da casa.',6.0)
     s=blank(prs); header(s,'REMUNERAÇÃO','Potencial de ganho — cenário de estudo','Cenário entre parênteses: ticket de € 110 mil ≈ R$ 681 mil, comissão da casa de 4% e splits de estudo. Valores a definir em reunião.',6)
     rows=[['Nível','Fixo PJ','(Split de estudo)','(Comissão/venda)','Ritmo do nível','(Total mensal médio)'],
     ['Júnior','R$ 3.500','(25%)','(R$ 6.811)','0,5 venda/mês','(R$ 6.906)'],
     ['Pleno','R$ 4.000','(30%)','(R$ 8.173)','1 venda/mês','(R$ 12.173)'],
-    ['Sênior','R$ 5.000','(40%)','(R$ 10.898)','2 vendas/mês','(R$ 26.795)']]
+    ['Sênior','R$ 4.500','(40%)','(R$ 10.898)','2 vendas/mês','(R$ 26.296)']]
     table(s,.62,2.3,12.1,rows,[1.6,1.6,2.1,2.3,2.1,2.4],.72,14)
     note(s,'Comissão paga quando a casa recebe, proporcional ao recebido; distrato com devolução gera estorno proporcional.',5.85)
     s=blank(prs); header(s,'RECONHECIMENTO DA VENDA','Do aceite à comissão recebida','A meta comercial e a remuneração usam marcos diferentes para não confundir contrato com caixa.',7)
@@ -132,35 +132,35 @@ def sdr():
     s=blank(prs); header(s,'DIÁRIO DE BORDO','Capacidade com qualidade','A IA executa o volume. O SDR supervisiona, assume exceções e garante comparecimento e registro.',2)
     rows=[['Horário','Rotina'],['9h','Fila da IA, conversas prioritárias e confirmações'],['9h45','Daily comercial'],['10h–12h','Qualificação e agendamento'],['14h','Retornos e recuperação de não comparecimento'],['15h–17h','Qualificação, agendamento e exceções'],['18h','CRM, QA das conversas e próximos passos']]
     table(s,.62,2.15,7.0,rows,[1.45,5.55],.58,14)
-    for i,(v,l) in enumerate([('24','reuniões realizadas/mês · Pleno'),('70%','comparecimento · Pleno'),('80%','qualidade aceita · Pleno'),('2','consultores atendidos')]):
+    for i,(v,l) in enumerate([('24','reuniões realizadas/mês · II'),('70%','comparecimento · II'),('80%','qualidade aceita · II'),('2','consultores atendidos')]):
         x=8.0+(i%2)*2.42; y=2.15+(i//2)*1.55; shape(s,x,y,2.25,1.32,INK); text(s,x+.2,y+.14,1.85,.5,v,28,True,WHITE,SERIF); text(s,x+.2,y+.72,1.85,.45,l,11.5,False,WHITE,leading=1.05)
-    note(s,'SDR Pleno é o nível de referência da estrutura inicial: 24 reuniões/mês atendem 2 consultores Pleno.',6.15)
+    note(s,'SDR II é o nível de referência da estrutura inicial: 24 reuniões/mês atendem 2 consultores Pleno.',6.15)
     s=blank(prs); header(s,'SENIORIDADE','Plano de carreira do SDR','Senioridade é qualidade e previsibilidade da reunião entregue — não volume de mensagens.',3)
     rows=[['Nível','Reuniões/mês','Comparec.','Qualidade aceita','Lead → reunião','Fixo PJ','Bônus por fechamento'],
-    ['Júnior','16','≥ 65%','≥ 75%','≥ 8%','R$ 2.500','(2% da comissão bruta)'],
-    ['Pleno','24','≥ 70%','≥ 80%','≥ 10%','R$ 3.000','(3% da comissão bruta)'],
-    ['Sênior','32','≥ 75%','≥ 85%','≥ 12%','R$ 3.500','(4% da comissão bruta)']]
+    ['I','16','≥ 65%','≥ 75%','≥ 8%','R$ 2.500','(2% da comissão bruta)'],
+    ['II','24','≥ 70%','≥ 80%','≥ 10%','R$ 3.000','(3% da comissão bruta)'],
+    ['III','32','≥ 75%','≥ 85%','≥ 12%','R$ 3.500','(4% da comissão bruta)']]
     table(s,.62,2.25,12.1,rows,[1.35,1.55,1.75,1.75,1.55,1.35,2.8],.72,13.5)
     note(s,'Percentuais do bônus entre parênteses — (definir em reunião). Bônus atrelado somente ao fechamento.',5.75)
     s=blank(prs); header(s,'EVOLUÇÃO','Critérios para subir de nível','A evolução mede o que o SDR controla: reunião realizada, comparecimento, qualidade e processo.',4)
     cards(s,[('1','Uso do CRM','Etapa, qualificação, próximo passo e motivo de perda registrados com disciplina.'),
-             ('2','Júnior → Pleno','1 ciclo completo com 16 reuniões/mês, comparecimento ≥ 65% e qualidade ≥ 75% em 3 dos 4 meses.'),
-             ('3','Pleno → Sênior','24 reuniões/mês em 2 ciclos, qualidade ≥ 80%, QA da IA ≥ 95% e melhoria de roteiro implantada.'),
+             ('2','I → II','1 ciclo completo com 16 reuniões/mês, comparecimento ≥ 65% e qualidade ≥ 75% em 3 dos 4 meses.'),
+             ('3','II → III','24 reuniões/mês em 2 ciclos, qualidade ≥ 80%, QA da IA ≥ 95% e melhoria de roteiro implantada.'),
              ('4','Permanência','70–99% mantém o nível. Abaixo de 70% em 2 ciclos: rebaixamento.')],2.25,3.0)
     note(s,'O bônus de fechamento remunera a venda; não é critério isolado de promoção.',5.65)
     s=blank(prs); header(s,'METAS','Metas dos primeiros 100 dias','O SDR sustenta a agenda dos 2 consultores e a formação do pipeline qualificado.',5)
     rows=[['Marco','Entrega do SDR','Equipe','Leitura'],
     ['D30 · 15/01/2027','Operação IA + SDR rodando','Pipeline de € 330 mil','Qualificação e agenda estáveis'],
     ['D60 · fev/2027','24 reuniões realizadas/mês','2 vendas','1 venda por consultor'],
-    ['D61–D100','24 reuniões realizadas/mês','+ 3 vendas','Ritmo de saída consistente'],
-    ['D100 · 24/03/2027','Agenda previsível','5 vendas acumuladas','€ 550 mil de VGV planejado']]
+    ['D61–D100','24 reuniões realizadas/mês','+ 2 vendas','Ritmo de saída consistente'],
+    ['D100 · 24/03/2027','Agenda previsível','4 vendas acumuladas','€ 440 mil de VGV planejado']]
     table(s,.62,2.2,12.1,rows,[2.4,3.7,2.7,3.3],.68,14.5)
     note(s,'Ticket de planejamento: € 110 mil por venda. A meta do SDR é reunião qualificada realizada; venda é resultado da equipe.',6.0)
     s=blank(prs); header(s,'REMUNERAÇÃO','Potencial de ganho — cenário de estudo','Cenário entre parênteses: 2 vendas/mês da equipe, ticket de € 110 mil ≈ R$ 681 mil e comissão da casa de 4%.',6)
     rows=[['Nível','Fixo PJ','(Bônus/venda)','(Bônus em 2 vendas)','(Total no mês)'],
-    ['Júnior','R$ 2.500','(R$ 545)','(R$ 1.090)','(R$ 3.590)'],
-    ['Pleno','R$ 3.000','(R$ 817)','(R$ 1.635)','(R$ 4.635)'],
-    ['Sênior','R$ 3.500','(R$ 1.090)','(R$ 2.180)','(R$ 5.680)']]
+    ['I','R$ 2.500','(R$ 545)','(R$ 1.090)','(R$ 3.590)'],
+    ['II','R$ 3.000','(R$ 817)','(R$ 1.635)','(R$ 4.635)'],
+    ['III','R$ 3.500','(R$ 1.090)','(R$ 2.180)','(R$ 5.680)']]
     table(s,.62,2.3,12.1,rows,[2.2,2.2,2.5,2.6,2.6],.72,15)
     note(s,'Bonificação não habitual por venda originada, paga quando a casa recebe a comissão. Percentuais a definir em reunião.',5.85)
     s=blank(prs); header(s,'ATRIBUIÇÃO','Quando o bônus é devido','Origem e qualificação registradas no HubSpot protegem SDR, consultor e casa.',7)
@@ -169,7 +169,7 @@ def sdr():
              ('3','Venda originada','Fechamento em até 12 meses da reunião realizada, com origem preservada no CRM.')],2.25,2.8)
     note(s,'Lead de carteira própria do consultor não gera bônus do SDR. Distrato com devolução gera estorno proporcional.',5.45)
     s=blank(prs); header(s,'GOVERNANÇA','Painel do SDR','Leitura semanal para corrigir rota; julgamento de nível no ciclo de 4 meses.',8)
-    rows=[['Indicador','Júnior','Pleno','Sênior'],['Reuniões realizadas/mês','16','24','32'],['Comparec.','≥ 65%','≥ 70%','≥ 75%'],['Qualidade aceita','≥ 75%','≥ 80%','≥ 85%'],['Lead → reunião agendada','≥ 8%','≥ 10%','≥ 12%'],['CRM e qualificação completos','≥ 95%','≥ 95%','≥ 98%'],['QA das conversas da IA','≥ 90%','≥ 95%','≥ 95%'],['Opt-out em reativações','≤ 3%','≤ 2%','≤ 2%']]
+    rows=[['Indicador','I','II','III'],['Reuniões realizadas/mês','16','24','32'],['Comparec.','≥ 65%','≥ 70%','≥ 75%'],['Qualidade aceita','≥ 75%','≥ 80%','≥ 85%'],['Lead → reunião agendada','≥ 8%','≥ 10%','≥ 12%'],['CRM e qualificação completos','≥ 95%','≥ 95%','≥ 98%'],['QA das conversas da IA','≥ 90%','≥ 95%','≥ 95%'],['Opt-out em reativações','≤ 3%','≤ 2%','≤ 2%']]
     table(s,.62,2.05,12.1,rows,[5.2,2.3,2.3,2.3],.52,14)
     note(s,'Critérios qualitativos: organização, aderência ao processo, postura profissional e colaboração com o time.',6.35)
     prs.save(OUT/'Plano-de-Carreira-SDR-Lopes-Mundi.pptx')

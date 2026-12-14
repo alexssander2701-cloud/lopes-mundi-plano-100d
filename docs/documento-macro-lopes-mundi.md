@@ -62,14 +62,13 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 **Frente A — Vendas na carteira existente**
 - Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti (cliente de cidadania, intenção migratória alta, cuidado redobrado para não colar imóvel a visto).
-- Carteira Lopes Mundi medida em 14/12/2026 (exportação HubSpot): 475 negócios — 294 abertos, 181 perdidos, nenhum ganho na exportação. Dos abertos, 251 em etapas de cadência (FUP 84, Dia 5 83, Dia 3 80, Dia 4 4), nenhum com próxima atividade agendada e 178 (60,5%) com usuário desativado como proprietário. Valor do negócio vazio/zerado em toda a carteira. A exportação não traz origem, consentimento, telefone/e-mail, país, orçamento, prazo nem motivo de perda. Consentimento: leads vieram de impulsionamento nas redes sociais; reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
+- Carteira Lopes Mundi medida em 14/12/2026 (exportação HubSpot): 475 negócios — 294 abertos, 181 perdidos, nenhum ganho registrado. Nenhum dos abertos com próxima atividade agendada e 178 (60,5%) com usuário desativado como proprietário. Valor do negócio vazio/zerado em toda a carteira. Não é possível identificar no HubSpot origem, consentimento, telefone/e-mail, país, orçamento, prazo nem motivo de perda. Consentimento: leads vieram de impulsionamento nas redes sociais; reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
 
 **Carteira Lopes Mundi — características (prioridade no plano):**
 
 | Característica | Número | Leitura |
 |---|---:|---|
 | Negócios na carteira | 475 | 294 abertos (61,9%) · 181 perdidos (38,1%) · nenhum ganho registrado |
-| Em etapas de cadência | 251 de 294 (85,4%) | FUP 84 · Dia 5: 83 · Dia 3: 80 · Dia 4: 4 |
 | Fora da cadência | 43 de 294 | Atendimento WhatsApp 23 · No-show 8 · Mandar apresentação 8 · Em qualificação 4 |
 | Com próxima atividade agendada | 0 de 294 | Cadência como nome de etapa, sem compromisso com data |
 | Sem dono ativo | 178 de 294 (60,5%) | Proprietário é usuário desativado |
@@ -288,7 +287,7 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 
 ### 5.2 Fluxo de atendimento
 
-1. **Preparação da base (antes do primeiro toque):** higienizar no HubSpot (deduplicar, validar telefone, separar Lopes × Gioppo, registrar origem e data do consentimento por lead; sem origem/consentimento registrado, não entra no lote); segmentar por recência e sinal (pediu empreendimento/país específico primeiro, mais recentes primeiro); supressão prévia de quem já pediu remoção, já está em atendimento ou já tem reunião; template de abertura aprovado na Meta.
+1. **Preparação da base (antes do primeiro toque):** classificar a carteira por status no HubSpot (resgatar os perdidos aproveitáveis, posicionar os abertos na esteira, separar Lopes × Gioppo e registrar origem e data do consentimento; sem origem/consentimento registrado, não entra no lote); segmentar por recência e sinal (pediu empreendimento/país específico primeiro, mais recentes primeiro); supressão prévia de quem já pediu remoção, já está em atendimento ou já tem reunião; template de abertura aprovado na Meta.
 2. **Reativação:** template com identificação, origem do contato, reconhecimento da demora e saída fácil. Quem responde abre a janela de 24h e cai na qualificação. Quem pede SAIR é suprimido e confirmado em uma frase. Silêncio segue cadência de 5 toques/10 dias, cada toque com motivo novo, último com saída explícita. Lead novo não espera lote: primeiro toque em até 5 minutos.
 3. **Qualificação consultiva (ordem das perguntas):** objetivo → país/região e o porquê → **intenção migratória cedo** (pretende morar lá? cidadania/visto/processo em andamento? — descobrir na reunião queima agenda) → perfil do imóvel e eliminatórios → orçamento completo (entrada + custos hoje, fluxo mensal na obra, real ou euro, financiamento pretendido sem promessa) → prazo e condição prévia → decisores → triagem fiscal/origem em nível raso (viabilidade e prazo, sem consultoria).
 4. **Score 0–100:** orçamento compatível 30 · objetivo claro e atendível 20 · prazo de decisão 20 (≤90 dias = 20) · decisores acessíveis 15 · condição prévia resolvida 15. **Cortes:** ≥70 reunião agora; 45–69 nutrir com próximo passo datado e re-score a cada interação; <45 desqualificar com elegância e motivo padronizado. Critério eliminatório independente de score: objetivo = visto via imóvel, orçamento abaixo do piso da Itália com custos, opt-out.
@@ -302,7 +301,7 @@ Persona principal + secundária (cliente real mistura: moradia futura + renda at
 - **Fórmula do lote semanal** = (capacidade de reuniões/semana ÷ show-up) ÷ (taxa de resposta × taxa de qualificação). Exemplo com premissas declaradas (capacidade 10/semana, show-up 70%, resposta 20%, qualificação 30%): ~240 leads/semana. São estimativas de desenho, não dados da operação.
 - **Piloto primeiro:** 50–100 leads do segmento mais recente por 1 semana para medir resposta e qualificação reais antes de fixar o lote.
 - **Fila saudável:** qualificado sem vaga ordenado por score × prazo, toque a cada 7–10 dias, teto de ~2 semanas de agenda. Fila maior: pausar lote novo e só nutrir.
-- **Com os 2 consultores (janeiro):** capacidade triplica; meta de ~20–24 reuniões realizadas/mês (SDR Pleno no PCCS); lote recalcula pela mesma fórmula; Alex sai da fila comum para contas-chave, coordenação e QA. Base Gioppo entra como segundo lote só com a Lopes em ritmo estável (show-up ≥70% por 2 semanas).
+- **Com os 2 consultores (janeiro):** capacidade triplica; meta de ~20–24 reuniões realizadas/mês (SDR II no PCCS); lote recalcula pela mesma fórmula; Alex sai da fila comum para contas-chave, coordenação e QA. Base Gioppo entra como segundo lote só com a Lopes em ritmo estável (show-up ≥70% por 2 semanas).
 - **Proteção do número:** volume gradual respeitando o tier da Meta; disparo em horário comercial estendido (9h–19h); opt-out/bloqueio acima de ~2–3% no lote = pausar e revisar template e segmentação.
 
 ### 5.4 Especificação técnica
@@ -409,9 +408,9 @@ Nove decisões da casa estão marcadas no playbook e, enquanto não existirem, a
 ---
 ## 9. PCCS — cargos, carreira e salários
 
-**Em uma frase:** consultor, SDR e supervisor sobem de nível (Júnior → Pleno → Sênior) por resultado medido em ciclo de 4 meses, com fixos PJ definidos por Alex; a liderança (Supervisor → Coordenador → Gerente → Diretor) só nasce por gatilho de tamanho de equipe — e comissões, bonificações e overrides estão entre parênteses, para definir em reunião.
+**Em uma frase:** consultor e supervisor sobem de nível (Júnior → Pleno → Sênior) e o SDR, de I para II e III por resultado medido em ciclo de 4 meses, com fixos PJ definidos por Alex; a liderança (Supervisor → Coordenador → Gerente → Diretor) só nasce por gatilho de tamanho de equipe — e comissões, bonificações e overrides estão entre parênteses, para definir em reunião.
 
-**Explicação breve:** o comparador certo importa. Como a Lopes Mundi entrega reunião qualificada na agenda do consultor, ele não é corretor de plantão (comissão pura) nem SDR: é closer/AE B2B, com fixo PJ + fatia da comissão da casa. O SDR humano supervisiona a IA, então o fixo dele é de quem garante qualidade e show-up, não de quem disca — e o variável dele, a pedido do Alex, é **bonificação não habitual por fechamento do closer**: só ganha quando a casa ganha. Tudo PJ, e PJ precisa ganhar nominalmente 30–40% a mais que o CLT equivalente para empatar o ano (sem 13º, férias, FGTS). **Fixos definidos por Alex em 11/12/2026:** SDR R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 5.000; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo foram considerados superdimensionados por Alex. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado. Planos de carreira editáveis do consultor e do SDR em `planos-carreira/`; resumo em `planos-carreira-consultor-sdr-lopes.md`. Documento completo: `plano-cargos-carreira-salarios.md` (PCCS v2.1, com job description de cada cargo e nível).
+**Explicação breve:** o comparador certo importa. Como a Lopes Mundi entrega reunião qualificada na agenda do consultor, ele não é corretor de plantão (comissão pura) nem SDR: é closer/AE B2B, com fixo PJ + fatia da comissão da casa. O SDR humano supervisiona a IA, então o fixo dele é de quem garante qualidade e show-up, não de quem disca — e o variável dele, a pedido do Alex, é **bonificação não habitual por fechamento do closer**: só ganha quando a casa ganha. Tudo PJ, e PJ precisa ganhar nominalmente 30–40% a mais que o CLT equivalente para empatar o ano (sem 13º, férias, FGTS). **Fixos definidos por Alex em 11/12/2026:** SDR R$ 2.500 / R$ 3.000 / R$ 3.500; Consultor R$ 3.500 / R$ 4.000 / R$ 4.500; Supervisor R$ 5.000 / R$ 5.500 / R$ 6.000 (Júnior/Pleno/Sênior); Coordenador R$ 7.500 inicial e conforme o plano de carreiras do coordenador (L0–L4, inalterado). **Comissões, bonificações e overrides aparecem entre parênteses, marcados "(definir em reunião)"** — os valores de estudo foram considerados superdimensionados por Alex. Gerente e Diretor: salários e variáveis também entre parênteses, como referência de mercado. Planos de carreira editáveis do consultor e do SDR em `planos-carreira/`; resumo em `planos-carreira-consultor-sdr-lopes.md`. Documento completo: `plano-cargos-carreira-salarios.md` (PCCS v2.1, com job description de cada cargo e nível).
 
 ### 9.1 Mercado (pesquisa 11/12/2026)
 
@@ -426,7 +425,7 @@ Nove decisões da casa estão marcadas no playbook e, enquanto não existirem, a
 |---|---|---|---|---|
 | Júnior | R$ 3.500 | (proposta de estudo: 25% — definir em reunião) | 6–8 | 2 |
 | Pleno | R$ 4.000 | (proposta de estudo: 30% — definir em reunião) | 10–12 | 4 |
-| Sênior | R$ 5.000 | (proposta de estudo: 40% — definir em reunião) | 16–20 | 8 |
+| Sênior | R$ 4.500 | (proposta de estudo: 40% — definir em reunião) | 16–20 | 8 |
 
 Split é **sobre a comissão da casa, não sobre o VGV** (percentual a definir em reunião). (Cenário de estudo entre parênteses: com ticket de referência de R$ 1,09 mi e comissão da casa de 5%, a casa receberia ~R$ 54,5 mil por venda e um split de estudo de 30% valeria ~R$ 16,4 mil ao Pleno, mais o fixo; acelerador de estudo: +5 p.p. acima da meta do ciclo — definir em reunião.) Ramp-up individual de 90 dias (meta 30%/60%/100% para avaliação do consultor), sem contar para rebaixamento e sem reduzir a meta mensal da equipe. Comissão paga quando a casa recebe, com estorno proporcional em cancelamento. Em venda de ticket baixo (Itália € 27–74 mil), o split percentual gera valor pequeno — avaliar piso por venda fechada.
 
@@ -434,7 +433,7 @@ Split é **sobre a comissão da casa, não sobre o VGV** (percentual a definir e
 
 **Critérios de subida:** Júnior → Pleno exige mínimo 1 ciclo completo, ≥2 vendas no ciclo, gates (critérios) de qualidade (show-up, conversões, CRM ≥95%) em 3 de 4 meses e pipeline ≥3x a próxima meta. Pleno → Sênior exige 2 ciclos consecutivos ≥100% da meta (4 vendas/ciclo), gates cumpridos, mentoria comprovada e domínio da esteira — Sênior é o topo da trilha, então exige consistência, não um ciclo bom. Permanência: 70–99%. Rebaixamento: abaixo de 70% em 2 ciclos ou falha repetida de qualidade. Saída: abaixo de 50% em 2 ciclos ou falta grave.
 
-### 9.3 SDR — Júnior, Pleno, Sênior, com bonificação não habitual por fechamento
+### 9.3 SDR — I, II, III, com bonificação não habitual por fechamento
 
 | Nível | Fixo PJ (definido por Alex) | Bônus não habitual por venda originada | Reuniões realizadas/mês (equipe) |
 |---|---|---|---|
@@ -444,7 +443,7 @@ Split é **sobre a comissão da casa, não sobre o VGV** (percentual a definir e
 
 O bônus é **não habitual**: pago por evento de fechamento, quando a casa recebe, sem valor garantido nem periodicidade — em mês sem venda, é zero. (Cenário de estudo entre parênteses: na meta desenhada de 2 vendas/mês, com comissão da casa de 4% no ticket de referência e os percentuais de estudo da tabela, o bônus valeria ~R$ 1.744 / 2.616 / 3.488 por nível, para totais de ~R$ 4.244 / 5.616 / 6.988.) Atribuição registrada no HubSpot, janela de 12 meses da reunião ao fechamento; lead de carteira do consultor não gera bônus. **Trade-off honesto:** alinhamento total com venda e qualificação séria, contra renda variável dependente do fechamento e do ciclo longo (o primeiro bônus pode demorar um trimestre) — com os fixos definidos no piso/abaixo da faixa de mercado de SDR, o percentual do bônus (a definir em reunião) tem peso maior na renda total. A opção B (componente por reunião + bônus reduzido) foi **descartada em 11/12/2026**: o bônus fica atrelado somente ao fechamento da venda.
 
-**Critérios de subida:** Júnior → Pleno: ≥16 reuniões realizadas/mês de média no ciclo, show-up ≥65%, qualidade aceita ≥75%, CRM ≥95%, opt-out ≤3%. Pleno → Sênior: 2 ciclos consecutivos ≥24/mês, show-up ≥70%, qualidade ≥80%, atendimentos prioritários resolvidas ≥80%, QA da IA ≥95% e melhoria de roteiro implantada e medida. O bônus de fechamento não é critério de subida — subida mede o que o SDR controla. **24 reuniões/mês** alimenta 2 consultores Pleno e é o gatilho objetivo para subir o SDR ou abrir a segunda vaga.
+**Critérios de subida:** I → II: ≥16 reuniões realizadas/mês de média no ciclo, show-up ≥65%, qualidade aceita ≥75%, CRM ≥95%, opt-out ≤3%. II → III: 2 ciclos consecutivos ≥24/mês, show-up ≥70%, qualidade ≥80%, atendimentos prioritários resolvidas ≥80%, QA da IA ≥95% e melhoria de roteiro implantada e medida. O bônus de fechamento não é critério de subida — subida mede o que o SDR controla. **24 reuniões/mês** alimenta 2 consultores Pleno e é o gatilho objetivo para subir o SDR ou abrir a segunda vaga.
 
 ### 9.4 Trilha de liderança — Supervisor, Coordenador, Gerente, Diretor
 
@@ -461,7 +460,7 @@ Regras: override sempre da parte da casa, nunca do split do consultor; máximo d
 
 ### 9.5 Custo da estrutura e breakeven
 
-- Estrutura inicial (1 SDR + 2 consultores, todos assumidos no nível Pleno, com os fixos oficiais de Alex): **custo fixo de R$ 13.900/mês sem o coordenador; R$ 21.400/mês com o fixo L0 do Alex**. Premissas: SDR Pleno R$ 3.000, 2 consultores Pleno R$ 4.000, ajudas de custo R$ 900, ferramentas/IA estimadas R$ 2.000. Supervisor/gerente/diretor custam zero agora — só nascem nos gatilhos.
+- Estrutura inicial (1 SDR + 2 consultores, todos assumidos no nível Pleno, com os fixos oficiais de Alex): **custo fixo de R$ 13.900/mês sem o coordenador; R$ 21.400/mês com o fixo L0 do Alex**. Premissas: SDR II R$ 3.000, 2 consultores Pleno R$ 4.000, ajudas de custo R$ 900, ferramentas/IA estimadas R$ 2.000. Supervisor/gerente/diretor custam zero agora — só nascem nos gatilhos.
 - (Cenário de estudo entre parênteses, porque depende de comissão e bônus ainda não definidos: com bônus do SDR de estudo de 3% e 2 vendas na meta, comissão da casa de 4% no ticket de referência, o custo na meta seria ~R$ 16.516/mês sem o coordenador e ~R$ 24.016/mês com ele; a casa ficaria com 67% da comissão bruta — 100% menos split de estudo de 30% do Pleno e bônus de estudo de 3% do SDR — e o breakeven, a 4–5% de comissão da casa e ticket de referência, seria de ~1 venda a cada 1,2–1,5 mês para a estrutura completa, contra meta desenhada de 2 vendas/mês, ou seja, 2,4–3,0x o breakeven. Em mês sem venda, o custo cai pelo bônus que some.) Com mix pesado de Itália (ticket baixo), o breakeven exige mais vendas: não há ticket médio real (operação do zero, sem vendas — confirmado 11/12/2026) e a comissão por país segue incógnita crítica: o breakeven é cenário sobre premissa declarada até a primeira venda.
 
 ### 9.6 ⚠️ Alerta: as metas do plano do coordenador não fecham com o ticket
@@ -563,7 +562,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 **Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade, com PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
 
-**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Metas de vendas: **2 vendas no primeiro mês** e **5 vendas acumuladas até o D100**, com € 550 mil de VGV contratado planejado.
+**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Metas de vendas: **2 vendas no primeiro mês** e **4 vendas acumuladas até o D100**, com € 440 mil de VGV contratado planejado.
 
 #### Disciplina 1 — MCI por fase (de X para Y até quando)
 
@@ -571,7 +570,7 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 |---|---|
 | D30 · 15/01/2027 | De estrutura inexistente para **setor comercial estruturado e SDR operando** com a IA; 2 consultores integrados e **pipeline qualificado de € 330 mil** |
 | D60 · fevereiro/2027 | De piloto para **reuniões qualificadas toda semana em ritmo estável** e **2 vendas da equipe** no primeiro mês de vendas, 1 por consultor, com **€ 220 mil de VGV contratado planejado** |
-| D100 · 24/03/2027 | De **0** para **5 vendas acumuladas** e **€ 550 mil de VGV contratado planejado**, com ritmo de saída de **2 a 3 vendas/mês** e operação medida |
+| D100 · 24/03/2027 | De **0** para **4 vendas acumuladas** e **€ 440 mil de VGV contratado planejado**, com ritmo de saída de **2 vendas/mês** e operação medida |
 
 
 #### Plano de metas de vendas da Lopes Mundi
@@ -580,8 +579,8 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 |---|---:|---:|---:|
 | D30 · 15/01/2027 | Pipeline qualificado de € 330 mil | € 165 mil em pipeline | — |
 | D60 · fevereiro/2027 | 2 vendas no primeiro mês | 1 venda | € 220 mil no período |
-| D61–D100 | 3 vendas adicionais | 1,5 venda em média | € 330 mil no período |
-| D100 · 24/03/2027 | 5 vendas acumuladas | 2,5 vendas em média | € 550 mil acumulados |
+| D61–D100 | 2 vendas adicionais | 1 venda em média | € 220 mil no período |
+| D100 · 24/03/2027 | 4 vendas acumuladas | 2 vendas em média | € 440 mil acumulados |
 
 Ticket de planejamento: **€ 110 mil por venda**. Leitura do catálogo público em 14/12/2026: 13 preços públicos localizados somam € 1,507 milhão, com média de € 115,9 mil e mediana de € 55 mil; a média é puxada pelo imóvel de € 770 mil em Lisboa e não representa o mix esperado. Na Itália, 11 preços públicos vão de € 27 mil a € 74 mil, com média de € 51,1 mil e mediana de € 52 mil. Em Portugal, só 2 preços estão públicos — € 175 mil no produto de entrada em destaque e € 770 mil em Lisboa — enquanto os demais imóveis aparecem como “Consulte-nos”. Para planejar, o ticket usa mix equilibrado de vendas: 50% Portugal no patamar público de entrada (€ 175 mil) e 50% Itália na média pública (€ 51,1 mil), resultado de € 113,0 mil, arredondado para baixo para **€ 110 mil**. A meta principal é em **número de vendas**; o VGV é consequência do mix. VGV contratado é o valor dos imóveis vendidos, não comissão nem receita da casa.
 
@@ -707,11 +706,11 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 ### Pessoas e dinheiro
 
 - [ ] 24. **Mercado de remuneração** — SDR e closer PJ, comparador certo, comissão de referência.
-- [ ] 25. **PCCS — SDR Júnior/Pleno/Sênior** — fixo PJ definido por Alex (R$ 2.500 / 3.000 / 3.500) + bonificação não habitual por fechamento do closer (proposta de estudo: 2%/3%/4% da comissão bruta — definir em reunião) — decisão de Alex em 11/12/2026, sem componente por reunião.
-- [ ] 26. **PCCS — Consultor Júnior/Pleno/Sênior** — fixo PJ definido por Alex (R$ 3.500 / 4.000 / 5.000); split da comissão da casa por nível (proposta de estudo: 25%/30%/40% — definir em reunião), acelerador (definir em reunião), ramp-up.
+- [ ] 25. **PCCS — SDR I/II/III** — fixo PJ definido por Alex (R$ 2.500 / 3.000 / 3.500) + bonificação não habitual por fechamento do closer (proposta de estudo: 2%/3%/4% da comissão bruta — definir em reunião) — decisão de Alex em 11/12/2026, sem componente por reunião.
+- [ ] 26. **PCCS — Consultor Júnior/Pleno/Sênior** — fixo PJ (R$ 3.500 / 4.000 / 4.500); split da comissão da casa por nível (proposta de estudo: 25%/30%/40% — definir em reunião), acelerador (definir em reunião), ramp-up.
 - [ ] 27. **Indicadores e critérios de subida de nível** — ciclo de 4 meses, gates de qualidade, promoção/manutenção/rebaixamento/saída de consultor e SDR.
 - [ ] 27-A. **Trilha de liderança e job descriptions** — Supervisor Júnior/Pleno/Sênior (fixo PJ definido por Alex: R$ 5.000 / 5.500 / 6.000) → Coordenador (R$ 7.500 e plano de carreiras L0–L4) → Gerente → Diretor (salários e variáveis entre parênteses, referência de mercado para definir em reunião), com gatilho de criação de cada cargo; ficha de job description de cada função e nível (missão, rotina, entregáveis, interfaces, competências).
-- [ ] 28. **Custo da estrutura e breakeven** — custo fixo de R$ 13,9 mil/mês sem o coordenador e R$ 21,4 mil com o fixo L0 (1 SDR Pleno + 2 consultores Pleno, fixos oficiais de Alex); (cenário de estudo entre parênteses: na meta, ~R$ 16,5 mil / ~R$ 24,0 mil e ~1 venda a cada 1,2–1,5 mês paga a estrutura completa — depende de comissão/bônus a definir em reunião); meta de 2/mês; liderança futura só nasce por gatilho.
+- [ ] 28. **Custo da estrutura e breakeven** — custo fixo de R$ 13,9 mil/mês sem o coordenador e R$ 21,4 mil com o fixo L0 (1 SDR II + 2 consultores Pleno, fixos oficiais de Alex); (cenário de estudo entre parênteses: na meta, ~R$ 16,5 mil / ~R$ 24,0 mil e ~1 venda a cada 1,2–1,5 mês paga a estrutura completa — depende de comissão/bônus a definir em reunião); meta de 2/mês; liderança futura só nasce por gatilho.
 - [ ] 29. **Alerta das metas do coordenador** — metas atuais não reconciliam com o ticket de referência; o que esclarecer com o Oscar.
 
 ### Playbook, canais e governança
@@ -720,7 +719,7 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 - [ ] 31. **Site e redes — diagnóstico** — "Consulte-nos", formulário sem qualificação, blog parado, canais sem cadência.
 - [ ] 32. **Site e redes — correções** — preço aprovado, formulário qualificador, página de custo total, prova própria, padronização de contatos.
 - [ ] 33. **Governança** — reunião de alinhamento semanal com a diretoria, reunião de indicadores, QA de conversas.
-- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas: 2 vendas até o D60 e 5 vendas acumuladas até o D100, com € 550 mil de VGV contratado planejado), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
+- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas: 2 vendas até o D60 e 4 vendas acumuladas até o D100, com € 440 mil de VGV contratado planejado), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
 - [ ] 34. **Fila de decisão do sócio** — comissão, reserva, países/preços, número/API, HubSpot, SDR supervisora e demais itens.
 - [ ] 35. **Incógnitas do Passo 0** — lista consolidada do que ainda não sabemos, com o impacto de cada uma.
 - [ ] 36. **Riscos e guardrails** — nunca prometer rentabilidade/visto/financiamento; imóvel em Portugal não dá visto; prova da matriz não é prova da franquia.

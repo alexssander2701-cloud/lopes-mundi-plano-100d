@@ -62,7 +62,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 **Frente A — Vendas na base parada**
 - Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti (cliente de cidadania, intenção migratória alta, cuidado redobrado para não colar imóvel a visto).
-- Tamanho da base: desconhecido `[Passo 0]`. Consentimento: existe — leads vieram de impulsionamento nas redes sociais. Mesmo assim, reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
+- Carteira Lopes Mundi medida em 14/12/2026 (exportação HubSpot): 475 negócios — 294 abertos, 181 perdidos, nenhum ganho na exportação. Dos abertos, 251 em etapas de cadência (FUP 84, Dia 5 83, Dia 3 80, Dia 4 4), nenhum com próxima atividade agendada e 178 (60,5%) com usuário desativado como proprietário. Valor do negócio vazio/zerado em toda a carteira. A exportação não traz origem, consentimento, telefone/e-mail, país, orçamento, prazo nem motivo de perda. Consentimento: leads vieram de impulsionamento nas redes sociais; reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
 - Quem recebe reuniões até janeiro/2027: **somente o coordenador** (os 2 consultores chegam em janeiro). A capacidade dele dimensiona o ritmo de reativação (seção 6).
 
 **Frente B — Estruturar tudo do zero (organizar, estruturar e criar)**
@@ -618,7 +618,7 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 
 ### 13.3 Base, CRM e atendimento
 
-- Tamanho, idade e origem da base Lopes e da base Gioppo; registro de consentimento por lead; lista de supressão.
+- Origem, idade e registro de consentimento por lead da carteira Lopes (475 negócios medidos em 14/12/2026) e da base Gioppo; lista de supressão; motivo de perda dos 181 negócios perdidos.
 - HubSpot: acesso confirmado por Alex em 11/12/2026; análise do estado (estágios e campos atuais, automações, usuários) em andamento via conector, pendente de conexão. Permissão de configuração do dicionário a confirmar após a análise.
 - ~~Status de API do WhatsApp~~ **Respondido em 11/12/2026: não há API — só o número comercial em aplicativo comum.** Contratação/migração para a API oficial vira entregável explícito da Fase 1, com dono e prazo; o piloto do agente depende disso. Dono da conta Meta Business segue a definir.
 - Onde vivem as agendas; capacidade semanal real de reuniões do Alex até janeiro; duração padrão da reunião.

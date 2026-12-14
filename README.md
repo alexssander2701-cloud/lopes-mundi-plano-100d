@@ -19,16 +19,18 @@ Sistema de apresentação web do plano de 100 dias da área comercial da Lopes M
   avançar e voltar, com zoom entre quadros e blocos (estilo Prezi).
   Shift+clique ou botão direito volta. **O**: mapa geral · **F**: tela cheia ·
   **M**: menu de capítulos · **P**: imprimir / salvar em PDF.
-- Depois da capa e antes de cada bloco principal, o passador abre o mapa
-  (geral ou do capítulo) e em seguida dá zoom no quadro. No mapa, clicar
-  num quadro vai direto a ele. Nada depende de passar o mouse: painéis
-  clicáveis são opcionais e o passador nunca fica preso neles.
+- Logo depois da capa vem o **sumário em nove módulos clicáveis**; cada cartão
+  salta para o primeiro slide do módulo. Na sequência do passador, depois do
+  sumário abre o mapa geral e, antes de cada bloco principal, o mapa do
+  capítulo, seguido do zoom no quadro. No mapa, clicar num quadro vai direto
+  a ele. Nada depende de passar o mouse: painéis clicáveis são opcionais e o
+  passador nunca fica preso neles.
 - Funciona em projetor e celular, sem internet e sem build — HTML/CSS/JS puro.
 
 ## Estrutura
 
 ```
-index.html          apresentação (44 slides: capa, 4 capítulos, fechamento, apêndice)
+index.html          apresentação (47 slides: capa, sumário modular, 4 capítulos, fechamento, apêndice)
 assets/style.css    identidade visual
 assets/app.js       navegação com zoom/mapa (Prezi), capítulos, linha do tempo
 docs/               todos os documentos de trabalho (.md)

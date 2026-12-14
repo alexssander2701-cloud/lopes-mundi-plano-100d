@@ -56,12 +56,12 @@ function layout(){
   world.style.width=worldW+'px';world.style.height=worldH+'px';
 }
 
-// Paradas do passador: capa → mapa geral → slides, com mapa do capítulo
-// antes de cada bloco principal (zoom out, depois zoom in no bloco).
+// Paradas do passador: capa → sumário → mapa geral → slides, com mapa do
+// capítulo antes de cada bloco principal (zoom out, depois zoom in no bloco).
 const MAP_CHAPTERS=new Set(['1 · Onde estamos?','2 · O que temos?','3 · Para onde vamos?','4 · O que faremos?','Apêndice','Considerações finais']);
 const stops=[];
 slides.forEach((s,idx)=>{
-  if(idx===1)stops.push({type:'overview'});
+  if(idx===2)stops.push({type:'overview'});
   if(MAP_CHAPTERS.has(s.dataset.chapter)&&slides[idx-1]?.dataset.chapter!==s.dataset.chapter)
     stops.push({type:'chapter',chapter:s.dataset.chapter,idx});
   stops.push({type:'slide',idx});
@@ -143,6 +143,15 @@ function go(idx){const n=stopOfSlide(idx);if(n>=0)goStop(n);}
 const next=()=>goStop(stopIndex+1), prev=()=>goStop(stopIndex-1);
 const showMap=()=>goStop(overviewStop);
 
+// Sumário modular: cada cartão salta para o primeiro slide do módulo,
+// sem alterar a ordem das paradas do passador.
+document.querySelectorAll('[data-goto]').forEach(el=>{
+  el.addEventListener('click',e=>{
+    e.stopPropagation();
+    go(Number(el.dataset.goto));
+  });
+});
+
 document.getElementById('btn-next').onclick=next;
 document.getElementById('btn-prev').onclick=prev;
 document.getElementById('btn-map').onclick=showMap;
@@ -184,6 +193,8 @@ document.addEventListener('keydown',e=>{
   if((e.key==='Enter'||e.key===' ')&&focused?.dataset?.explain&&stops[stopIndex].type==='slide'){
     e.preventDefault();openExplain(focused.dataset.explain,focused);return;
   }
+  // Botões e links focados mantêm Enter/Espaço próprios (sumário, linha do tempo).
+  if((e.key==='Enter'||e.key===' ')&&focused?.closest?.('button,a,input,select,textarea'))return;
   if(['ArrowRight','ArrowDown',' ','PageDown'].includes(e.key)){e.preventDefault();next();}
   else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();prev();}
   else if(e.key==='Home')goStop(0);

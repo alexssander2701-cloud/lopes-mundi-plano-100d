@@ -115,7 +115,7 @@ Fixos definidos por Alex em 11/12/2026 (R$ 3.500 / R$ 4.000 / R$ 5.000). Ancorag
 
 Regras de pagamento (proposta): comissão paga **quando a casa recebe** (não na assinatura, se o recebimento for parcelado — repasse proporcional ao recebido); distrato/cancelamento com devolução da comissão da casa gera estorno proporcional do split; venda com dois consultores divide o split meio a meio salvo registro prévio no CRM; lead de carteira própria do consultor (origem comprovada fora do funil) (proposta de estudo: ganha +5 p.p. de split — definir em reunião). Em venda de ticket baixo (Itália €27–74 mil), o split percentual gera valor pequeno — avaliar piso por venda fechada no Passo 0.
 
-**Ramp-up:** primeiros 90 dias com meta de resultado proporcional (30%/60%/100%) e meta de atividade integral desde o mês 1. Fixo integral desde o dia 1 — é o preço de atrair closer de alto nível sem ele precisar de outro emprego.
+**Ramp-up individual:** primeiros 90 dias com meta de resultado proporcional (30%/60%/100%) para avaliação do consultor e meta de atividade integral desde o mês 1; esse ramp-up não reduz a meta mensal da equipe definida no plano de 100 dias (R$ 800.000/mês nos dois meses de vendas). Fixo integral desde o dia 1 — é o preço de atrair closer de alto nível sem ele precisar de outro emprego.
 
 #### Indicadores por nível (ciclo de 4 meses)
 

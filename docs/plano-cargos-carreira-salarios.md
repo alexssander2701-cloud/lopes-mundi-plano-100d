@@ -106,6 +106,8 @@ Princípios do PCCS:
 
 Fixos definidos por Alex em 11/12/2026 (R$ 3.500 / R$ 4.000 / R$ 5.000). Ancoragem de mercado, só como contexto: ajuda de custo imobiliária R$ 1.200–2.000; closer/AE B2B com fixo PJ R$ 4.000–5.000 inside e AE típico R$ 7.700 — ou seja, os fixos definidos ficam na faixa do closer inside, abaixo do AE típico. O split de comissão fica entre parênteses para definir em reunião (a lógica de estudo era: Júnior menor porque a casa entrega lead, IA, SDR, marca Lopes e estrutura, subindo com o nível). O Sênior é o topo da trilha de especialista.
 
+**Consultor Sênior como field trainer:** além da própria carteira, o Sênior acompanha em campo até **2 consultores Júniores** — reuniões, revisão de propostas, próximo passo registrado no CRM e ramp-up — como atribuição formal do nível. Por essa função recebe percentual pequeno sobre as vendas dos seus treináveis (proposta de estudo: **2% da comissão bruta da casa** sobre cada venda do treinável — definir em reunião), pago pela casa, sem sair do split do Júnior e somente quando a casa recebe. O field trainer não substitui supervisor nem coordenador: forma em campo; gestão, meta e disciplina seguem com a liderança.
+
 **Quanto valeria uma venda** (cenário de estudo entre parênteses — ticket de referência R$ 1,09 mi, comissão da casa e splits ainda não definidos, tudo para definir em reunião):
 
 | (Comissão da casa — cenário) | (Comissão bruta/venda) | (Júnior — split de estudo) | (Pleno — split de estudo) | (Sênior — split de estudo) |
@@ -366,7 +368,7 @@ Fichas reutilizáveis para contratação, integração e avaliação. Cada ficha
 ### 6.6 Consultor Sênior
 
 - **Missão:** ser a referência de fechamento da casa — maior carteira, clientes de alto patrimônio e o padrão que os outros consultores copiam.
-- **Responsabilidades:** tudo do Pleno, mais: atender alto patrimônio e casos complexos (estrutura, múltiplos países, decisores múltiplos); mentorar Júnior/Pleno (acompanhar reunião, revisar proposta, destrave); alimentar o playbook com o que funciona; representar a Lopes Mundi em eventos/parcerias quando designado.
+- **Responsabilidades:** tudo do Pleno, mais: atender alto patrimônio e casos complexos (estrutura, múltiplos países, decisores múltiplos); atuar como **field trainer de até 2 consultores Júniores** (acompanhar reunião em campo, revisar proposta, destrave e próximo passo no CRM), com percentual pequeno sobre as vendas dos treináveis (proposta de estudo: 2% da comissão bruta da casa — definir em reunião); alimentar o playbook com o que funciona; representar a Lopes Mundi em eventos/parcerias quando designado.
 - **Rotina típica:** dia — reuniões de alto valor e negociações finais; semana — mentoria, pipeline review da própria carteira, contribuição ao playbook/treinamento.
 - **Entregáveis:** 16–20 reuniões realizadas/mês, 8 vendas/ciclo, mentorados evoluindo de nível, casos complexos fechados sem ruído jurídico/comercial.
 - **Interfaces:** SDR Sênior (qualidade e roteamento de alto valor); coordenador/supervisor (forecast, alçada ampliada, estratégia de carteira); Júnior/Pleno (mentoria); parceiros estratégicos.

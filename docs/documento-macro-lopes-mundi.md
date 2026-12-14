@@ -63,6 +63,19 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 **Frente A — Vendas na carteira existente**
 - Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti (cliente de cidadania, intenção migratória alta, cuidado redobrado para não colar imóvel a visto).
 - Carteira Lopes Mundi medida em 14/12/2026 (exportação HubSpot): 475 negócios — 294 abertos, 181 perdidos, nenhum ganho na exportação. Dos abertos, 251 em etapas de cadência (FUP 84, Dia 5 83, Dia 3 80, Dia 4 4), nenhum com próxima atividade agendada e 178 (60,5%) com usuário desativado como proprietário. Valor do negócio vazio/zerado em toda a carteira. A exportação não traz origem, consentimento, telefone/e-mail, país, orçamento, prazo nem motivo de perda. Consentimento: leads vieram de impulsionamento nas redes sociais; reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
+
+**Carteira Lopes Mundi — características (prioridade no plano):**
+
+| Característica | Número | Leitura |
+|---|---:|---|
+| Negócios na carteira | 475 | 294 abertos (61,9%) · 181 perdidos (38,1%) · nenhum ganho registrado |
+| Em etapas de cadência | 251 de 294 (85,4%) | FUP 84 · Dia 5: 83 · Dia 3: 80 · Dia 4: 4 |
+| Fora da cadência | 43 de 294 | Atendimento WhatsApp 23 · No-show 8 · Mandar apresentação 8 · Em qualificação 4 |
+| Com próxima atividade agendada | 0 de 294 | Cadência como nome de etapa, sem compromisso com data |
+| Sem dono ativo | 178 de 294 (60,5%) | Proprietário é usuário desativado |
+| Valor do pipeline | — | Valor do negócio vazio ou zerado em toda a carteira |
+
+**Base Gioppo & Conti — segundo plano:** 33.637 contatos (94,0% com telefone preenchido, 63,4% com e-mail preenchido; exportação HubSpot de 14/12/2026). Número macro como potencial de base para prospecção em escala, depois da carteira Lopes Mundi. Não é carteira Lopes, não entra na meta dos 100 dias e o uso depende de validação de consentimento/base legal, segmentação e opt-out. As duas bases não se misturam em nenhum indicador do plano.
 - Quem recebe reuniões até janeiro/2027: **somente o coordenador** (os 2 consultores chegam em janeiro). A capacidade dele dimensiona o ritmo de reativação (seção 6).
 
 **Frente B — Estruturar tudo do zero (organizar, estruturar e criar)**
@@ -416,6 +429,8 @@ Nove decisões da casa estão marcadas no playbook e, enquanto não existirem, a
 | Sênior | R$ 5.000 | (proposta de estudo: 40% — definir em reunião) | 16–20 | 8 |
 
 Split é **sobre a comissão da casa, não sobre o VGV** (percentual a definir em reunião). (Cenário de estudo entre parênteses: com ticket de referência de R$ 1,09 mi e comissão da casa de 5%, a casa receberia ~R$ 54,5 mil por venda e um split de estudo de 30% valeria ~R$ 16,4 mil ao Pleno, mais o fixo; acelerador de estudo: +5 p.p. acima da meta do ciclo — definir em reunião.) Ramp-up individual de 90 dias (meta 30%/60%/100% para avaliação do consultor), sem contar para rebaixamento e sem reduzir a meta mensal da equipe. Comissão paga quando a casa recebe, com estorno proporcional em cancelamento. Em venda de ticket baixo (Itália € 27–74 mil), o split percentual gera valor pequeno — avaliar piso por venda fechada.
+
+**Consultor Sênior como field trainer:** o Sênior acompanha em campo até 2 consultores Júniores (reuniões, propostas, próximo passo no CRM e ramp-up) como atribuição formal do nível, com percentual pequeno sobre as vendas dos treináveis (proposta de estudo: 2% da comissão bruta da casa — definir em reunião), pago pela casa e sem sair do split do Júnior. Não substitui supervisor nem coordenador.
 
 **Critérios de subida:** Júnior → Pleno exige mínimo 1 ciclo completo, ≥2 vendas no ciclo, gates (critérios) de qualidade (show-up, conversões, CRM ≥95%) em 3 de 4 meses e pipeline ≥3x a próxima meta. Pleno → Sênior exige 2 ciclos consecutivos ≥100% da meta (4 vendas/ciclo), gates cumpridos, mentoria comprovada e domínio da esteira — Sênior é o topo da trilha, então exige consistência, não um ciclo bom. Permanência: 70–99%. Rebaixamento: abaixo de 70% em 2 ciclos ou falha repetida de qualidade. Saída: abaixo de 50% em 2 ciclos ou falta grave.
 

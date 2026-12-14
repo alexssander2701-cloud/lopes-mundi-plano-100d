@@ -60,7 +60,7 @@ Não é o imóvel — é a **esteira segura**: curadoria entre incorporadoras, s
 
 ### 2.1 As duas frentes
 
-**Frente A — Vendas na base parada**
+**Frente A — Vendas na carteira existente**
 - Base prioritária: Lopes Mundi. Secundária: Gioppo & Conti (cliente de cidadania, intenção migratória alta, cuidado redobrado para não colar imóvel a visto).
 - Carteira Lopes Mundi medida em 14/12/2026 (exportação HubSpot): 475 negócios — 294 abertos, 181 perdidos, nenhum ganho na exportação. Dos abertos, 251 em etapas de cadência (FUP 84, Dia 5 83, Dia 3 80, Dia 4 4), nenhum com próxima atividade agendada e 178 (60,5%) com usuário desativado como proprietário. Valor do negócio vazio/zerado em toda a carteira. A exportação não traz origem, consentimento, telefone/e-mail, país, orçamento, prazo nem motivo de perda. Consentimento: leads vieram de impulsionamento nas redes sociais; reativação exige identificação, contexto e opt-out (recusa) claro (LGPD e proteção do número).
 - Quem recebe reuniões até janeiro/2027: **somente o coordenador** (os 2 consultores chegam em janeiro). A capacidade dele dimensiona o ritmo de reativação (seção 6).
@@ -451,7 +451,7 @@ Regras: override sempre da parte da casa, nunca do split do consultor; máximo d
 
 ### 9.6 ⚠️ Alerta: as metas do plano do coordenador não fecham com o ticket
 
-O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por consultor de R$ 80 mil → R$ 500 mil, meta de equipe 10x (implica 10 consultores), fixo PJ de R$ 7.500 → R$ 13.000, variável de 0,20% → 0,35% sobre o faturamento efetivado da equipe, ciclo de 4 meses com meta batida em 3 de 4. O problema: **em nenhuma leitura essas metas reconciliam com o ticket de referência de R$ 1,09 mi**. Se a meta é VGV mensal, uma única venda paga ~13 meses da meta L0 por consultor (meta trivial). Se é comissão da casa, (cenário de estudo: a 4–5% de comissão) o L4 exigiria ~9–11 vendas/mês por consultor (meta impossível). É provável que o plano tenha sido desenhado para outro ticket — cidadania, por exemplo. Alex confirmou em 14/12/2026 que a meta de equipe do nível inicial é mensal: R$ 800.000/mês. Resta esclarecer com o Oscar: "faturamento efetivado" é VGV assinado, comissão recebida ou escritura? E o alerta ganha força: confirmado em 11/12/2026 que não houve vendas — operação do zero, sem histórico para calibrar meta nenhuma; a primeira venda vira o marco e a primeira régua real.
+O plano de carreira do coordenador (Gioppo & Conti) tem níveis 0–4, meta por consultor de R$ 80 mil → R$ 500 mil, meta de equipe 10x (implica 10 consultores), fixo PJ de R$ 7.500 → R$ 13.000, variável de 0,20% → 0,35% sobre o faturamento efetivado da equipe, ciclo de 4 meses com meta batida em 3 de 4. O problema: **em nenhuma leitura essas metas reconciliam com o ticket de referência de R$ 1,09 mi**. Se a meta é VGV mensal, uma única venda paga ~13 meses da meta L0 por consultor (meta trivial). Se é comissão da casa, (cenário de estudo: a 4–5% de comissão) o L4 exigiria ~9–11 vendas/mês por consultor (meta impossível). É provável que o plano tenha sido desenhado para outro ticket — cidadania, por exemplo. A meta de equipe do nível inicial é de R$ 800.000/mês. A definição operacional de "faturamento efetivado" — VGV assinado, comissão recebida ou escritura — é decisão da diretoria. Sem histórico de vendas, a primeira venda estabelece a primeira régua real.
 
 `[IMERSÃO OSCAR — acrescentar aqui: comissão real por país, definição em reunião dos percentuais de split/bônus/override (hoje entre parênteses), esclarecimento das metas do coordenador sem histórico de vendas para calibrar, capital de giro para o custo fixo]`
 
@@ -546,9 +546,9 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 
 ### 12.3 Execução — MCI e MD (FranklinCovey, 4 Disciplinas da Execução)
 
-**Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade, com PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional — metodologia FranklinCovey pedida por Alex em 11/12/2026. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
+**Em uma frase:** o plano de 100 dias roda com uma Meta Crucialmente Importante (MCI) por fase, Medidas de Direção (MDs) semanais por função, placar visível e reunião semanal de responsabilidade, com PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional. Fonte: McChesney, Covey e Huling, *The 4 Disciplines of Execution* (FranklinCovey, 2012; 2ª ed. 2021) — MCI (Wildly Important Goal), MDs (lead measures), placar envolvente (leitura em 5 segundos) e cadência de responsabilidade semanal.
 
-**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. A meta de vendas abaixo usa os parâmetros do plano de carreira do coordenador (correção de Alex em 14/12/2026): **R$ 800.000 por mês para a equipe**. O D30 é estruturação; D60 e D100 fecham, respectivamente, o primeiro e o segundo mês de vendas — dois meses, no mínimo —, totalizando **R$ 1.600.000 acumulados**. Com a estrutura inicial de 2 consultores, a média aritmética é de R$ 400.000 por consultor/mês; não se reduz a meta da equipe para R$ 80 mil por consultor. “Faturamento efetivado” segue a definição do plano, a confirmar em reunião; sem conversão para número de vendas enquanto ticket e comissão não estiverem definidos.
+**Explicação breve:** plano bom morre no redemoinho do dia a dia. As 4 Disciplinas da Execução resolvem isso com foco brutal: (1) uma ou duas MCIs no formato "de X para Y até quando"; (2) agir sobre MDs — medidas preditivas e influenciáveis pela equipe, em vez de só cobrar o resultado final, que ninguém controla diretamente; (3) placar envolvente simples, atualizado pela própria equipe, onde em 5 segundos se sabe se está ganhando ou perdendo; (4) cadência de responsabilidade — reunião semanal curta de prestação de contas e novos compromissos. Metas de vendas: **R$ 800.000 no primeiro mês** e **R$ 1.600.000 acumulados até o D100**, saindo a **R$ 800.000/mês**.
 
 #### Disciplina 1 — MCI por fase (de X para Y até quando)
 
@@ -558,7 +558,6 @@ Entrega v1 dentro da Fase 1 (até 15/01/2027), junto com a estruturação; depoi
 | D60 · fevereiro/2027 | De piloto para **reuniões qualificadas toda semana em ritmo estável** e **R$ 800.000 de faturamento efetivado no primeiro mês de vendas** (D31–D60) |
 | D100 · 24/03/2027 | De **0** para **R$ 1.600.000 acumulados de faturamento efetivado** nos dois meses de vendas, saindo a **R$ 800.000/mês**, com operação medida |
 
-Conta da meta: D31–D60 = primeiro mês de vendas, R$ 800.000; D61–D100 = segundo mês de vendas, mais R$ 800.000; acumulado no D100 = **R$ 1.600.000**. São dois meses, no mínimo, a R$ 800.000/mês. Com 2 consultores, a média aritmética é de R$ 400.000 por consultor/mês e R$ 800.000 por consultor acumulados nos dois meses.
 
 Regra: uma MCI por fase. O que não é MCI é rotina importante, mas não compete pelo foco da semana. A MCI da fase seguinte só vira foco quando a anterior fecha.
 
@@ -647,7 +646,7 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 - [ ] 1. **A Lopes Mundi em uma página** — o que é, origem Gioppo & Conti, franquia da rede Lopes, posicionamento consultivo.
 - [ ] 2. **Catálogo real de hoje** — Portugal 22 / Itália 8 / EUA 0 visível, preços públicos × "Consulte-nos" e a leitura comercial dos dois produtos.
 - [ ] 3. **O desafio** — estruturar todo o comercial em todos os campos, vendendo ao mesmo tempo.
-- [ ] 4. **As duas frentes** — Frente A vendas na base parada; Frente B estruturação do zero; como uma alimenta a outra.
+- [ ] 4. **As duas frentes** — Frente A vendas na carteira existente; Frente B estruturação do zero; como uma alimenta a outra.
 - [ ] 5. **Plano de 100 dias** — D1 15/12/2026, entregável 15/01/2027, D100 24/03/2027, com as três fases.
 
 ### Modelo e scripts
@@ -693,7 +692,7 @@ MCI e MDs compõem o plano estratégico (metas e medidas); **PAS e PAD compõem 
 - [ ] 31. **Site e redes — diagnóstico** — "Consulte-nos", formulário sem qualificação, blog parado, canais sem cadência.
 - [ ] 32. **Site e redes — correções** — preço aprovado, formulário qualificador, página de custo total, prova própria, padronização de contatos.
 - [ ] 33. **Governança** — reunião de alinhamento semanal com a diretoria, reunião de indicadores, QA de conversas.
-- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas pelos parâmetros do plano de carreira do coordenador: R$ 800.000 no primeiro mês até o D60 e R$ 1.600.000 acumulados nos dois meses até o D100, saindo a R$ 800.000/mês), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
+- [ ] 33-A. **Execução — MCI e MD (FranklinCovey)** — uma MCI por fase (de X para Y até quando; Y de vendas: R$ 800.000 no primeiro mês até o D60 e R$ 1.600.000 acumulados até o D100, saindo a R$ 800.000/mês), MDs preditivas e influenciáveis por função (SDR, consultor, coordenador), placar envolvente semanal com fonte no HubSpot, PAS (Plano de Ação Semanal) e PAD (Plano de Ação Diário) como planejamento operacional e reunião semanal de responsabilidade de 30 min, separada da reunião de decisão com a diretoria.
 - [ ] 34. **Fila de decisão do sócio** — comissão, reserva, países/preços, número/API, HubSpot, SDR supervisora e demais itens.
 - [ ] 35. **Incógnitas do Passo 0** — lista consolidada do que ainda não sabemos, com o impacto de cada uma.
 - [ ] 36. **Riscos e guardrails** — nunca prometer rentabilidade/visto/financiamento; imóvel em Portugal não dá visto; prova da matriz não é prova da franquia.
